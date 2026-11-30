@@ -152,7 +152,10 @@ def main() -> int:
                 "license": payload["license"],
                 "dateModified": payload["dateModified"],
                 "creator": {
-                    "@id": "https://milos-timotijevic.github.io/#person"
+                    "@type": "Person",
+                    "@id": "https://milos-timotijevic.github.io/#person",
+                    "name": "Miloš Timotijević",
+                    "sameAs": "https://orcid.org/0000-0002-0457-6125"
                 },
                 "distribution": {
                     "@type": "DataDownload",
