@@ -24,8 +24,8 @@
       "path": "data/publications.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 206878,
-      "sha256": "569dfda34aeba6cf2ff82ab7e93b09001cfe594b8204e00c3dec349f766b1205",
+      "byteSize": 207003,
+      "sha256": "c02d64d25996dd77b1e61b6c475384e0592d1e1a5d00c27a33a2f5cd35ef5636",
       "recordCount": 119
     },
     {
@@ -48,8 +48,8 @@
       "path": "data/knowledge-graph.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 431090,
-      "sha256": "db70557727dbcd5882f831ac2fd493ad787635f0985843872052bde628651322",
+      "byteSize": 431590,
+      "sha256": "dd0af67b50e2cd1bcfffdd5cad1078d9c29b2fedc83caa1536b7850c617c0bee",
       "recordCount": 319
     }
   ]

@@ -70,7 +70,10 @@
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2026-11-26",
       "creator": {
-        "@id": "https://milos-timotijevic.github.io/#person"
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
       },
       "distribution": [
         {
@@ -7069,7 +7072,10 @@
       "description": "Структурисани прилог монографије са списком авијатичара евакуисаних 1944. године из Прањана, Коцељеве и Бољанића. У издању из 2020. именом је идентификовано 373 америчких и шест британских авијатичара; имена још једног америчког и два британска евакуисана авијатичара тада нису била утврђена.",
       "identifier": "Appendix 1",
       "creator": {
-        "@id": "https://milos-timotijevic.github.io/#person"
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
       },
       "datePublished": "2020",
       "inLanguage": [
@@ -7146,7 +7152,10 @@
       "description": "Структурисани прилог монографије са регистром авиона чије су посаде евакуисане 1944. године из Прањана, Коцељеве и Бољанића. У издању из 2020. пописан је 61 амерички и два британска авиона; један додатни амерички и један британски авион чији су авијатичари евакуисани тада нису били идентификовани.",
       "identifier": "Appendix 2",
       "creator": {
-        "@id": "https://milos-timotijevic.github.io/#person"
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
       },
       "datePublished": "2020",
       "inLanguage": [
@@ -9208,7 +9217,10 @@
       "datePublished": "2026-11-27",
       "version": "1.0",
       "creator": {
-        "@id": "https://milos-timotijevic.github.io/#person"
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
       },
       "publisher": {
         "@type": "Organization",
