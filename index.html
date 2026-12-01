@@ -1,10 +1,11 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="sr-Cyrl">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Милош Тимотијевић | Miloš Timotijević</title>
-<meta content="Академски профил историчара Милоша Тимотијевића: биографија, библиографија, изабрана дела, изложбе, јавни рад, граф знања, ентитетски граф и отворени подаци." name="description"/>
+<meta content="Научни и музејски рад историчара Милоша Тимотијевића: библиографија, истраживачке теме, изложбе, граф знања и отворени историјски подаци." name="description"/>
 <meta content="Miloš Timotijević" name="author"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://milos-timotijevic.github.io/" rel="canonical"/>
@@ -12,12 +13,12 @@
 <meta content="Милош Тимотијевић" name="DC.creator"/>
 <meta content="Miloš Timotijević" name="DC.creator"/>
 <meta content="history; historiography; museum work; Serbian history; local modernity; cultural memory; public history; knowledge graph" name="DC.subject"/>
-<meta content="Академски профил, биографија, библиографија, изабрани радови, јавни професионални рад и дигитална истраживачка инфраструктура историчара Милоша Тимотијевића." name="DC.description"/>
+<meta content="Научни и музејски рад историчара Милоша Тимотијевића: библиографија, истраживачке теме, изложбе, граф знања и отворени историјски подаци." name="DC.description"/>
 <meta content="Miloš Timotijević" name="DC.publisher"/>
 <meta content="sr-Cyrl" name="DC.language"/>
 <meta content="Text" name="DC.type"/>
 <meta content="Милош Тимотијевић | Miloš Timotijević" property="og:title"/>
-<meta content="Академски профил, биографија, библиографија, изабрана дела, јавни рад, граф знања, ентитетски граф и отворени подаци историчара Милоша Тимотијевића." property="og:description"/>
+<meta content="Научни и музејски рад историчара Милоша Тимотијевића: библиографија, истраживачке теме, изложбе, граф знања и отворени историјски подаци." property="og:description"/>
 <meta content="profile" property="og:type"/>
 <meta content="https://milos-timotijevic.github.io/" property="og:url"/>
 <meta content="Милош Тимотијевић | Miloš Timotijević" property="og:site_name"/>
@@ -355,7 +356,57 @@
       .site-search-form { display: none; }
       a { color: #111; text-decoration: underline; }
     }
-  </style>
+  
+    /* Homepage reconstruction — restrained academic design */
+    :root { --text:#202c33; --muted:#52616a; --line:#d9e0e2; --link:#174d68; --link-hover:#103449; --card-background:#f2f5f5; --card-border:#d5dfe1; --soft-background:#f6f8f8; }
+    body { max-width:1100px; padding:38px 36px 30px; line-height:1.6; }
+    .profile-header { border-top:5px solid #244c60; padding:1.4rem 0 1.15rem; }
+    h1 { font-size:2.35rem; letter-spacing:-.025em; }
+    h2 { font-size:1.6rem; letter-spacing:-.012em; }
+    h3 { line-height:1.35; }
+    .header-links { font-size:.9rem; }
+    .quick-nav { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:0; border-block:1px solid var(--line); margin-bottom:1.3rem; }
+    .quick-nav a { display:block; padding:.7rem .45rem; font-weight:bold; font-size:.92rem; text-align:center; }
+    .quick-nav a span { display:block; font-size:.74rem; font-weight:normal; color:var(--muted); }
+    .starting-point { border-top:0; padding-top:.45rem; }
+    .entry-point-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .entry-point-card { border-top:3px solid #658794; background:var(--soft-background); }
+    .entry-point-card h3 { font-size:1.03rem; }
+    .main-nav { grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; padding:.8rem 0 1rem; }
+    .nav-group { background:#fff; padding:.8rem; }
+    .main-nav a { font-size:.86rem; }
+    .topic-line { font-size:.88rem; padding:.7rem 0; }
+    .translation { display:block; font-size:.78em; font-weight:normal; color:var(--muted); margin-top:.18rem; }
+    .framework-lead { border-left:4px solid #244c60; background:#f2f6f7; padding:1rem 1.25rem; }
+    .framework-lead h3 { font-size:1.45rem; margin:.35rem 0; }
+    .eyebrow { color:var(--muted); font-size:.82rem; letter-spacing:.025em; }
+    .theme-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin-top:1rem; }
+    .theme-card { border:1px solid var(--line); padding:.9rem 1rem; }
+    .theme-card h3 { margin:0; font-size:1.08rem; }
+    .theme-card p { font-size:.91rem; color:var(--muted); }
+    .release-panel { background:#f1f5f6; border:1px solid #d5dfe1; border-left:4px solid #244c60; margin:1.2rem 0; padding:1.2rem 1.4rem; }
+    .dataset-title { font-size:1.2rem; font-weight:bold; }
+    a { text-decoration:underline; text-decoration-thickness:from-font; text-underline-offset:.16em; overflow-wrap:anywhere; }
+    a:focus-visible, summary:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid #b46b19; outline-offset:3px; }
+    .quick-nav a, .main-nav a, .header-links a { text-decoration:none; }
+    .quick-nav a:hover,.main-nav a:hover,.header-links a:hover { text-decoration:underline; }
+    @media (max-width:900px) { .main-nav { grid-template-columns:repeat(2,minmax(0,1fr)); } .quick-nav { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media (max-width:720px) { body { padding:20px 18px; font-size:16px; } h1 { font-size:1.9rem; } .entry-point-grid,.theme-grid,.main-nav { grid-template-columns:1fr; } .quick-nav { grid-template-columns:repeat(2,minmax(0,1fr)); } .release-panel,.framework-lead { padding:.9rem; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { .quick-nav,.main-nav { display:none; } }
+
+    /* Unified navigation: six routes, no second directory of links. */
+    .main-nav.entry-point-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; margin:0 0 1.25rem; padding:0; border:0; }
+    .main-nav .entry-point-card { padding:.75rem .85rem; min-width:0; border-top:3px solid #658794; }
+    .main-nav .route-title { margin:0 0 .35rem; font-size:1.02rem; line-height:1.3; font-weight:bold; }
+    .main-nav .route-title a { display:block; margin:0; font-size:inherit; }
+    .main-nav .route-links { color:var(--muted); font-size:.82rem; line-height:1.4; }
+    .main-nav .route-links a { display:inline; margin:0; font-size:inherit; text-decoration:underline; }
+    .main-nav .route-links a span { font-size:.86em; }
+    .starting-point { padding-top:.6rem; }
+    @media (max-width:720px) { .main-nav.entry-point-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem; } .main-nav .entry-point-card { padding:.65rem; } .main-nav .route-title { font-size:.94rem; } }
+    @media (max-width:340px) { .main-nav.entry-point-grid { grid-template-columns:1fr; } }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -365,12 +416,12 @@
       "@id": "https://milos-timotijevic.github.io/#webpage",
       "url": "https://milos-timotijevic.github.io/",
       "name": "Милош Тимотијевић | Miloš Timotijević",
-      "description": "Академски профил историчара Милоша Тимотијевића: биографија, библиографија, изабрана дела, изложбе, јавни рад, граф знања, ентитетски граф и отворени подаци.",
+      "description": "Научни и музејски рад историчара Милоша Тимотијевића: библиографија, истраживачке теме, изложбе, граф знања и отворени историјски подаци.",
       "inLanguage": [
         "sr-Cyrl",
         "en-GB"
       ],
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "mainEntity": {
         "@id": "https://www.wikidata.org/wiki/Q112514230"
       },
@@ -401,7 +452,8 @@
             "sameAs": [
               "https://orcid.org/0000-0002-0457-6125",
               "https://www.wikidata.org/wiki/Q112514230"
-            ]
+            ],
+            "@id": "https://www.wikidata.org/wiki/Q112514230"
           },
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "isAccessibleForFree": true
@@ -415,6 +467,53 @@
           "@type": "AboutPage",
           "name": "О пројекту дигиталне хуманистике",
           "url": "https://milos-timotijevic.github.io/knowledge-graph/o-projektu-digitalne-humanistike.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Чачак и локална модерност",
+          "alternateName": "Čačak and Local Modernity",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Политички ритуали и симболичка политика",
+          "alternateName": "Political Rituals and Symbolic Politics",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Национална идеологија и интелектуалне расправе",
+          "alternateName": "National Ideology and Intellectual Debates",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Рат, пропаганда и памћење",
+          "alternateName": "War, Propaganda and Memory",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Култура, национализам и симболичко представљање",
+          "alternateName": "Culture, Nationalism and Symbolic Representation",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Културно наслеђе, музеји и јавна историја",
+          "alternateName": "Cultural Heritage, Museums and Public History",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Религијски живот и друштвене праксе",
+          "alternateName": "Religious Life and Social Practices",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Локална модерност и симболичка моћ у Југоисточној Европи",
+          "url": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html"
         }
       ],
       "mentions": {
@@ -430,7 +529,8 @@
       "inLanguage": [
         "sr-Cyrl",
         "en-GB"
-      ]
+      ],
+      "description": "Academic profile, publications, museum work, research themes, knowledge graph and open historical data."
     },
     {
       "@context": "https://schema.org",
@@ -477,9 +577,20 @@
         "https://id.loc.gov/authorities/names/n2004043514.html",
         "https://plus-legacy.cobiss.net/cobiss/sr/en/conor/10053991",
         "https://plus-legacy.cobiss.net/cobiss/bg/en/conor/269669",
-        "https://zenodo.org/communities/milos-timotijevic-publications/"
+        "https://zenodo.org/communities/milos-timotijevic-publications/",
+        "https://milos-timotijevic.github.io/#person"
       ],
-      "@id": "https://www.wikidata.org/wiki/Q112514230"
+      "@id": "https://www.wikidata.org/wiki/Q112514230",
+      "knowsAbout": [
+        "Modern history of Serbia and Yugoslavia",
+        "Urban history and modernisation",
+        "Political culture",
+        "Second World War in Serbia",
+        "Cultural memory",
+        "Religious history",
+        "Cultural heritage and public history",
+        "Digital humanities"
+      ]
     },
     {
       "@id": "https://doi.org/10.7910/DVN/LYPAQH",
@@ -499,7 +610,10 @@
         "@type": "Person",
         "@id": "https://milos-timotijevic.github.io/#person",
         "name": "Miloš Timotijević",
-        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+        "sameAs": [
+          "https://orcid.org/0000-0002-0457-6125",
+          "https://www.wikidata.org/wiki/Q112514230"
+        ]
       },
       "publisher": {
         "@type": "Organization",
@@ -542,14 +656,14 @@
 </head>
 <body>
 <a id="top"></a>
-<a class="skip-link" href="#main-content">Прескочи на главни садржај / Skip to main content</a>
+<a class="skip-link" href="#main-content">Прескочи на главни садржај / <span lang="en-GB">Skip to main content</span></a>
 <header class="profile-header">
 <h1>Др Милош Тимотијевић</h1>
 <p class="name-latin">Dr Miloš Timotijević</p>
 <p class="subtitle">
       историчар · музејски саветник · виши научни сарадник<br/>
 <span lang="en-GB">historian · museum adviser · senior research associate</span><br/>
-<span class="affiliation">Народни музеј Чачак / National Museum Čačak, Serbia</span>
+<span class="affiliation">Народни музеј Чачак / <span lang="en-GB">National Museum Čačak, Serbia</span></span>
 </p>
 <nav aria-label="Основни профили / Primary profiles" class="header-links">
 <a href="https://orcid.org/0000-0002-0457-6125">ORCID</a>
@@ -558,107 +672,85 @@
 <a href="https://www.webofscience.com/wos/author/record/JZD-9668-2024">Web of Science</a>
 <a href="https://enauka.gov.rs/cris/rp/rp34884">eNauka</a>
 <a href="https://scholar.google.com/citations?user=dn3AZfkAAAAJ">Google Scholar</a>
-<a href="#kontakt">Контакт / Contact</a>
-</nav>
-</header>
-<nav aria-label="Главна навигација" class="main-nav">
-<div class="nav-group">
-<span class="nav-label">Профил / Profile</span>
-<a class="nav-primary" href="#biografija">Биографија / Biography</a>
-<a href="#profiles">Академски профили / Academic Profiles</a>
-<a href="#authority-identifiers">Идентификатори / Identifiers</a>
-<a href="https://www.cacakmuzej.org.rs/bio_mtimotijevic.html" id="official-profile">Службена страница / Official Profile</a>
-<a href="#awards">Награде / Awards</a>
-</div>
-<div class="nav-group">
-<span class="nav-label">Публикације / Publications</span>
-<a class="nav-primary" href="#selected-works">Изабрана дела / Selected Works</a>
-<a href="/bibliography/">Библиографија / Bibliography</a>
-<a href="/bibliography/#reviews-of-books">Рецепција књига и каталога / Reception of Books and Catalogues</a>
-<a href="/exhibitions/">Изложбе / Exhibitions</a>
-<a href="/professional-service/">Уреднички и стручни рад / Editorial and Professional Service</a>
-</div>
-<div class="nav-group">
-<span class="nav-label">Јавни рад / Public Activity</span>
-<a class="nav-primary" href="/public-activity/">Цела страница / Full Page</a>
-<a href="/public-activity/newspaper-articles/">Новински чланци / Newspaper Articles</a>
-<a href="/public-activity/serials/">Фељтони / Serials</a>
-<a href="/public-activity/interviews/">Интервјуи / Interviews</a>
-<a href="/public-activity/online-articles/">Интернет чланци / Online Articles</a>
-<a href="/public-activity/tv-radio-podcast/">ТВ, радио и подкаст / TV, Radio and Podcast</a>
-<a href="/public-activity/public-appearances/">Јавни наступи / Public Appearances</a>
-</div>
-<div class="nav-group">
-<span class="nav-label">Дигитална инфраструктура / Digital Infrastructure</span>
-<a class="nav-primary" href="/knowledge-graph/">Граф знања / Knowledge Graph</a><a href="/knowledge-graph/entities/">Ентитетски граф / Entity Graph</a>
-<a href="/data/">Подаци / Data</a>
-<a href="/knowledge-graph/method.html">Метод / Method</a>
-<a href="/knowledge-graph/o-projektu-digitalne-humanistike.html">О пројекту / About DH Project</a>
-</div>
-</nav>
-<main id="main-content">
-<section class="starting-point entry-points" id="entry-points">
-<h2>Истраживачки профил / Research Profile</h2>
-<p>
-  Овај сајт представља научни, музејски и јавни рад историчара Милоша
-  Тимотијевића као повезану целину. У средишту су истраживања модерне
-  историје Србије и Југославије, политичке и културне историје, рата,
-  религијског живота, културе сећања и културног наслеђа.
-</p>
-<p lang="en-GB">
-  This website presents the scholarly, museum and public work of historian
-  Miloš Timotijević as an interconnected whole. Its central fields include
-  the modern history of Serbia and Yugoslavia, political and cultural
-  history, war, religious life, memory culture and cultural heritage.
-</p>
-<p>Чачак и западна Србија нису представљени само као завичајне теме, већ као простор за истраживање ширих процеса модернизације, политичке културе, друштвених сукоба, јавног памћења и односа традиције и модерности. Публикације, изложбе, јавни рад, граф знања и отворени подаци представљају различите слојеве истог истраживачког и музејског рада.</p>
-<p lang="en-GB">Čačak and western Serbia are not presented merely as subjects of local history, but as a setting for examining broader processes of modernisation, political culture, social conflict, public memory and the relationship between tradition and modernity. Publications, exhibitions, public activity, the knowledge graph and open data represent different layers of the same scholarly and museum work.</p>
-<div class="entry-point-grid">
-<article class="entry-point-card">
-<h3>Библиографија / Bibliography</h3>
-<p>Пуна библиографија и брз приступ изабраним монографијама, чланцима и другим публикацијама.</p>
-<p>
-<a href="/bibliography/">Пуна библиографија / Full Bibliography</a> ·
-            <a href="/books/">Монографије / Books</a> ·
-            <a href="/articles/">Чланци / Articles</a>
-</p>
-</article>
-<article class="entry-point-card">
-<h3>Теме / Research Themes</h3>
-<p>Читање опуса кроз истраживачке кластере: локална модерност, рат, култура сећања, религија, наслеђе и јавна историја.</p>
-<p><a href="/knowledge-graph/">Граф знања / Knowledge Graph</a></p>
-</article>
-<article class="entry-point-card">
-<h3>Подаци / Data</h3>
-<p>Отворени и машински читљиви подаци о публикацијама, идентификаторима, ентитетима, историјским изворима и проверљивим односима.</p>
-<p><a href="/data/">Подаци / Data</a></p>
-</article>
-<article class="entry-point-card">
-<h3>Музејски рад / Museum Work</h3>
-<p>Преглед сталних поставки, повремених изложби, изложби на отвореном и других облика музејске јавне историје.</p>
-<p><a href="/exhibitions/">Изложбе / Exhibitions</a></p>
-</article>
-<article class="entry-point-card">
-<h3>Стручни рад / Professional Service</h3>
-<p>Уреднички, рецензентски и стручни рад: редакције, рецензије, комисије и други професионални ангажмани.</p>
-<p><a href="/professional-service/">Уреднички и стручни рад / Professional Service</a></p>
-</article>
-<article class="entry-point-card"><h3>Ентитети / Entity Graph</h3><p>Личности, установе, места, историјски извори и проверљиви односи повезани са публикацијама.</p><p><a href="/knowledge-graph/entities/">Ентитетски граф / Entity Graph</a></p></article></div>
+<a href="#kontakt">Контакт / <span lang="en-GB">Contact</span></a>
+<a href="#site-search">Претрага / <span lang="en-GB">Search</span></a></nav>
+</header><nav aria-label="Главна навигација / Main navigation" class="main-nav entry-point-grid" id="primary-navigation"><div class="entry-point-card" data-route="bibliography"><p class="route-title"><a href="/bibliography/">Библиографија<span class="translation" lang="en-GB">Bibliography</span></a></p><p class="route-links"><a href="#selected-works">Изабрана дела / <span lang="en-GB">Selected Works</span></a></p></div><div class="entry-point-card" data-route="museum"><p class="route-title"><a href="#museum-work">Музејски и стручни рад<span class="translation" lang="en-GB">Museum and Professional Work</span></a></p><p class="route-links"><a href="/exhibitions/">Изложбе / <span lang="en-GB">Exhibitions</span></a> · <a href="/professional-service/">Уреднички и стручни рад / <span lang="en-GB">Professional Service</span></a></p></div><div class="entry-point-card" data-route="public"><p class="route-title"><a href="/public-activity/">Јавни рад<span class="translation" lang="en-GB">Public Activity</span></a></p><p class="route-links"><a href="#public-activity">Облици јавног рада / <span lang="en-GB">Public Activities</span></a></p></div><div class="entry-point-card" data-route="research"><p class="route-title"><a href="#research-framework">Истраживачке теме<span class="translation" lang="en-GB">Research Themes</span></a></p><p class="route-links">Локална модерност и симболичка моћ</p></div><div class="entry-point-card" data-route="data"><p class="route-title"><a href="#digital-infrastructure">Граф знања и отворени подаци<span class="translation" lang="en-GB">Knowledge Graph and Open Data</span></a></p><p class="route-links"><a href="/knowledge-graph/">Граф знања / <span lang="en-GB">Knowledge Graph</span></a> · <a href="/data/">Подаци / <span lang="en-GB">Data</span></a></p></div><div class="entry-point-card" data-route="profile"><p class="route-title"><a href="#biografija">Биографија<span class="translation" lang="en-GB">Biography</span></a></p><p class="route-links"><a href="#profiles">Академски профили / <span lang="en-GB">Academic Profiles</span></a></p></div></nav>
+
+<main id="main-content"><section class="starting-point entry-points" id="entry-points">
+<h2>Научна интересовања / <span lang="en-GB">Research Interests</span></h2>
+<p>Главна подручја научног интересовања су историја Србије и Југославије у XIX и XX веку, модернизација градова, политичка култура, рат, религијски живот и култура сећања.</p>
+<p>Посебно место припада историји локалних средина, пре свега Чачка и западне Србије. Спуштање до микронивоа омогућава реконструкцију, анализу и тумачење многих историјских процеса чије поједине особености остају недовољно уочљиве када се прошлост сагледава на ширем плану.</p>
+<p>На сајту су, поред научних публикација, представљени музејски и јавни рад, граф знања и отворени истраживачки подаци.</p>
+<p lang="en-GB">The main areas of scholarly interest are the history of Serbia and Yugoslavia in the nineteenth and twentieth centuries, urban modernisation, political culture, war, religious life and cultural memory.</p>
+<p lang="en-GB">Particular attention is paid to local history, especially that of Čačak and western Serbia. Research at the micro level makes it possible to reconstruct, analyse and interpret historical processes whose distinctive features can be difficult to discern at a broader scale.</p>
+<p lang="en-GB">Alongside scholarly publications, the website presents museum work, public activity, the knowledge graph and open research data.</p>
+
 </section>
-<p class="topic-line">
-<strong>Главне теме / Main Topics:</strong>
-<span class="topic-links">
-<a href="/knowledge-graph/">модерна српска историја / Modern Serbian History</a> ·
-        <a href="/knowledge-graph/research/local-modernity-symbolic-power.html">локална модерност / Local Modernity</a> ·
-        <a href="/knowledge-graph/research/political-rituals-symbolic-politics.html">политичка култура / Political Culture</a> ·
-        <a href="/knowledge-graph/research/culture-nationalism-symbolic-representation.html">симболичке праксе / Symbolic Practices</a> ·
-        <a href="/knowledge-graph/research/war-propaganda-memory.html">култура сећања / Memory Culture</a> ·
-        <a href="/knowledge-graph/research/cultural-heritage-museums-public-history.html">јавна историја / Public History</a> ·
-        <a href="/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак и западна Србија / Čačak and Western Serbia</a>
-</span>
+<section class="research-framework" id="research-framework"><h2>Истраживачке теме <span class="translation" lang="en-GB">Research Themes</span></h2><div class="framework-lead"><p class="eyebrow">Заједнички истраживачки оквир <span lang="en-GB">/ Research Framework</span></p><h3><a href="/knowledge-graph/research/local-modernity-symbolic-power.html">Локална модерност и симболичка моћ у Југоисточној Европи</a></h3><p class="translation" lang="en-GB">Local Modernity and Symbolic Power in Southeast Europe</p><p>Знатан део објављених радова посвећен је модернизацији локалних средина, деловању власти и установа, као и улози културе у обликовању друштвеног живота. Радови су разврстани у седам тематских целина.</p><p lang="en-GB">A substantial part of the published work examines modernisation in local communities, the role of authorities and institutions, and the influence of culture on social life. These works are organised into seven thematic collections.</p></div><div class="theme-grid"><article class="theme-card"><h3><a href="/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак и локална модерност<span class="translation" lang="en-GB">Čačak and Local Modernity</span></a></h3><p>Град, друштво и преображај локалних средина.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/political-rituals-symbolic-politics.html">Политички ритуали и симболичка политика<span class="translation" lang="en-GB">Political Rituals and Symbolic Politics</span></a></h3><p>Власт, јавне свечаности и политички симболи.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/national-ideology-intellectual-debates.html">Национална идеологија и интелектуалне расправе<span class="translation" lang="en-GB">National Ideology and Intellectual Debates</span></a></h3><p>Политичке идеје и национално питање.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/war-propaganda-memory.html">Рат, пропаганда и памћење<span class="translation" lang="en-GB">War, Propaganda and Memory</span></a></h3><p>Ратно искуство, окупација и тумачења прошлости.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Култура, национализам и симболичко представљање<span class="translation" lang="en-GB">Culture, Nationalism and Symbolic Representation</span></a></h3><p>Уметност, култура и обликовање идентитета.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/cultural-heritage-museums-public-history.html">Културно наслеђе, музеји и јавна историја<span class="translation" lang="en-GB">Cultural Heritage, Museums and Public History</span></a></h3><p>Чување, тумачење и представљање наслеђа.</p></article><article class="theme-card"><h3><a href="/knowledge-graph/research/religious-life-social-practices.html">Религијски живот и друштвене праксе<span class="translation" lang="en-GB">Religious Life and Social Practices</span></a></h3><p>Верски живот, црква и друштво.</p></article></div></section>
+<section id="bibliografija">
+<h2>Библиографија / <span lang="en-GB">Bibliography</span></h2>
+<p>Библиографија обухвата монографије, каталоге, поглавља у књигама, радове са научних скупова, научне чланке, приређену грађу, друге стручне публикације и објављене скупове истраживачких података.</p>
+<p lang="en-GB">The bibliography includes monographs, catalogues, book chapters, conference papers, scholarly articles, edited source materials, other professional publications and published research datasets.</p>
+<p>У оквиру библиографије издвојен је и избор објављених приказа, осврта и критичких белешки о његовим књигама и каталозима.</p>
+<p lang="en-GB">The bibliography also includes a selected list of published reviews, critical notes and responses to his books and catalogues.</p>
+<p class="section-inline-links">
+<a href="/bibliography/">Пуна библиографија / <span lang="en-GB">Full Bibliography</span></a>
+<a href="/bibliography/#reviews-of-books">Рецепција књига и каталога / <span lang="en-GB">Reception of Books and Catalogues</span></a>
 </p>
+</section>
+<section class="boxed-section" id="selected-works">
+<h2>Изабрана дела / <span lang="en-GB">Selected Works</span></h2>
+<p>Изабране публикације представљене су на засебним страницама са библиографским подацима, идентификаторима, сажетком и везама ка другим научним изворима. Уз поједине публикације доступни су и истраживачки подаци и литература за упоредна истраживања.</p>
+<div class="works-grid">
+<article class="work-card"><h3><a href="/books/">Монографије / <span lang="en-GB">Monographs</span></a></h3><p>Изабране књиге и монографске студије.</p></article>
+<article class="work-card"><h3><a href="/catalogues/">Каталози / <span lang="en-GB">Catalogues</span></a></h3><p>Изложбени и музејски каталози са библиографским подацима.</p></article>
+<article class="work-card"><h3><a href="/book-chapters/">Поглавља књига / <span lang="en-GB">Book Chapters</span></a></h3><p>Поглавља и прилози у монографијама и зборницима.</p></article>
+<article class="work-card"><h3><a href="/conference-papers/">Радови са научних скупова / <span lang="en-GB">Conference Papers</span></a></h3><p>Објављени радови са научних и стручних скупова.</p></article>
+<article class="work-card"><h3><a href="/articles/">Научни чланци / <span lang="en-GB">Scholarly Articles</span></a></h3><p>Изабрани научни чланци и везе ка њиховим издањима.</p></article>
+<article class="work-card"><h3><a href="/book-reviews/">Прикази књига / <span lang="en-GB">Book Reviews</span></a></h3><p>Изабрани прикази књига, разврстани по темама, са библиографским подацима и везама ка издањима.</p></article>
+</div>
+<details id="recent-results"><summary>Примери из научног опуса / <span lang="en-GB">Examples of scholarly work</span></summary><ul><li><a href="/articles/heroizacija-nadezde-petrovic.html">Хероизација сликарке Надежде Петровић (1915–1941)</a> · 2026.</li><li><a href="/articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html">Сакрализација монархије: краљевско миропомазање и јавни политички ритуали у Србији 1889. године</a></li><li><a href="#harvard-dataverse-release">Прво објављено издање истраживачког графа знања</a> · 27. новембар 2026.</li></ul></details></section>
+<section id="museum-work"><h2>Музејски и стручни рад <span class="translation" lang="en-GB">Museum and Professional Work</span></h2><p>Музејски рад обухвата проучавање и обраду историјских збирки и документације, као и припрему изложби. Посебно су представљени изложбена делатност, уреднички, рецензентски и други стручни послови.</p><p lang="en-GB">Historical collections, museum documentation and exhibitions form an important part of this work. The following pages document exhibitions, editorial work, reviewing and other professional activities.</p><p class="section-inline-links"><a href="/exhibitions/">Изложбе / <span lang="en-GB">Exhibitions</span></a><a href="/professional-service/">Уреднички, рецензентски и стручни рад / <span lang="en-GB">Editorial, Reviewing and Professional Work</span></a></p></section>
+<section class="boxed-section" id="public-activity">
+<h2>Јавни рад / <span lang="en-GB">Public Activity</span></h2>
+<p>Јавни рад обухвата новинске и интернет текстове, фељтоне, интервјуе, телевизијска, радијска и подкаст гостовања, јавна предавања, промоције, представљања публикација, отварања изложби и друге облике јавног тумачења историје, културног наслеђа и музејског рада.</p>
+<p lang="en-GB">Public activity includes newspaper and online articles, serialised texts, interviews, television, radio and podcast appearances, public lectures, book presentations, exhibition openings and other forms of public interpretation of history, cultural heritage and museum work.</p>
+<p class="section-inline-links">
+<a href="/public-activity/">Преглед јавног рада / <span lang="en-GB">Public Activity Overview</span></a>
+<a href="/public-activity/newspaper-articles/">Новински чланци / <span lang="en-GB">Newspaper Articles</span></a>
+<a href="/public-activity/serials/">Фељтони / <span lang="en-GB">Serials</span></a>
+<a href="/public-activity/interviews/">Интервјуи / <span lang="en-GB">Interviews</span></a>
+<a href="/public-activity/online-articles/">Интернет чланци / <span lang="en-GB">Online Articles</span></a>
+<a href="/public-activity/tv-radio-podcast/">ТВ, радио и подкаст / <span lang="en-GB">TV, Radio and Podcast</span></a>
+<a href="/public-activity/public-appearances/">Јавни наступи / <span lang="en-GB">Public Appearances</span></a>
+</p>
+</section>
+<section class="boxed-section" id="digital-infrastructure">
+<h2>Дигитална инфраструктура / <span lang="en-GB">Digital Infrastructure</span></h2>
+<div class="digital-summary">
+<p>Примена метода дигиталне хуманистике омогућава повезивање публикација, историјских извора, научне литературе и истраживачких података. Подаци су доступни у машински читљивом облику, са трајним идентификаторима и наведеним изворима тамо где су документовани.</p>
+<p lang="en-GB">Digital humanities methods connect publications, historical sources, scholarly literature and research data. Machine-readable data include persistent identifiers and source references where documented.</p>
+</div>
+<p><strong>Граф знања / Knowledge Graph.</strong> Граф знања повезује публикације према истраживачким темама и појмовима, уз везе ка другим научним ресурсима. <a href="/knowledge-graph/">Граф знања и дигитална видљивост</a>.</p><p><strong>Ентитетски граф / Entity Graph.</strong> У ентитетском графу издвојене су личности, установе, места и историјски извори, као и њихове међусобне везе документоване изворима. <a href="/knowledge-graph/entities/">Ентитетски граф</a> · <a href="/knowledge-graph/entities/#downloads">Преузимање података</a>.</p>
+<p><strong>Подаци / Data.</strong> Доступни су отворени, машински читљиви подаци о публикацијама, идентификаторима, ентитетима, историјским изворима и документованим везама, са објашњењем типова односа. <a href="/data/">Подаци / <span lang="en-GB">Data</span></a>.</p>
+<p><strong>Метод / Method.</strong> Објашњени су поступци разликовања дела, издања и библиографских записа, тематског повезивања радова, упоредних истраживања, обраде ентитета и скупова података, бележења порекла података и разграничења између проверљивих података и историографског тумачења. <a href="/knowledge-graph/method.html">Метод / <span lang="en-GB">Method</span></a>.</p>
+<p><strong>О пројекту / About DH Project.</strong> Приказ пројекта дигиталне хуманистике, примењених метода и могућности даљег коришћења података, на српском и енглеском језику. <a href="/knowledge-graph/o-projektu-digitalne-humanistike.html">Српска верзија</a> · <a href="/knowledge-graph/about-digital-humanities-project.html">English version</a>.</p>
+<details>
+<summary><strong>Напомена о употреби алата вештачке интелигенције / Note on the use of artificial intelligence tools</strong></summary>
+<p>У припреми појединих дигиталних материјала на овом сајту алати вештачке интелигенције коришћени су као помоћно средство за језичко, структурно, библиографско и техничко обликовање текста, укључујући уређивање садржаја, припрему метаподатака и прилагођавање материјала за дигиталну видљивост. Сви историографски подаци, тумачења, избор извора, библиографске јединице, научни закључци и коначна редакција остају у ауторској одговорности Милоша Тимотијевића.</p>
+<p lang="en-GB">Some digital materials on this website have been prepared with the assistance of artificial intelligence tools, used as a supporting instrument for linguistic, structural, bibliographic and technical editing. All historiographical data, interpretations, source selection, bibliographic records, scholarly conclusions and final editorial decisions remain the responsibility of Miloš Timotijević.</p>
+</details>
+</section>
+<section aria-labelledby="harvard-dataverse-heading" class="release-panel" id="harvard-dataverse-release">
+<h2 id="harvard-dataverse-heading">Објављени скуп истраживачких података / <span lang="en-GB">Published Dataset</span></h2><p class="dataset-title" lang="en-GB">Local Modernity and Symbolic Power in Southeast Europe: A Historiography-Based Knowledge Graph</p><p>Локална модерност и симболичка моћ у Југоисточној Европи: граф знања заснован на историографији</p>
+<p lang="sr-Cyrl">У репозиторијуму Harvard Dataverse објављено је 27. новембра 2026. године прво издање скупа података (V1.0). Избор обухвата 108 библиографских записа, 1.454 релациона исказа и 143 везе публикација са седам тематских целина. То је засебно, архивирано издање, а не целокупан граф знања који се допуњује на сајту.</p>
+<p lang="en-GB">The first release (V1.0), published in Harvard Dataverse on 27 November 2026, contains 108 bibliographic records, 1,454 relational statements and 143 publication-to-cluster links. This is an archived selection, distinct from the evolving website graph.</p>
+<p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p><p><a href="/citation/">Навођење извора и начин цитирања / <span lang="en-GB">Citation</span></a></p>
+<p lang="sr-Cyrl">CC BY 4.0 за оригиналне податке; MIT за оригинални програмски код; садржај трећих страна задржава изворне услове.</p>
+<p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
+</section>
 <section id="biografija">
-<h2>Биографија</h2>
+<h2>Биографија</h2><p class="section-inline-links"><a href="#profiles">Академски профили / <span lang="en-GB">Academic Profiles</span></a><a href="#authority-identifiers">Идентификатори / <span lang="en-GB">Identifiers</span></a><a href="#awards">Награде / <span lang="en-GB">Awards</span></a></p>
 <div class="biography-lead">
 <p>
           Др Милош Тимотијевић је историчар, музејски саветник и виши научни сарадник у Народном музеју Чачак. Његов рад обухвата модерну српску историју, локалну историју Чачка и западне Србије, политичку културу, културу сећања и јавну историју.
@@ -719,7 +811,7 @@
 <p>Dr Miloš Timotijević is a historian, museum adviser and senior research associate at the National Museum Čačak. His work covers modern Serbian history, the local history of Čačak and western Serbia, political culture, memory culture and public history.</p>
 <p>He was born in Čačak on 27 September 1969. He studied history at the Faculty of Philosophy, University of Belgrade, where he graduated in 1996 and received his PhD in 2011. He has been employed at the National Museum Čačak since 1997. He was awarded the professional title of museum adviser in 2015 and the research title of senior research associate in 2022.</p>
 <p>His research focuses on modernisation, urban history, political and symbolic practices, the history of the Second World War in Serbia, public uses of the past and cultural heritage. His scholarly and museum work brings together historiographical research, museum collections, exhibition practice and the interpretation of the past in the public sphere.</p>
-<p>As of July 2026, he had published 32 monographs, 7 catalogues, 3 guidebooks and more than 150 scholarly papers in edited volumes and journals. He had authored 19 museum exhibitions, delivered more than 120 public lectures, book presentations and professional talks, and participated in 17 scholarly conferences.</p>
+<p>As of October 2026, he had published 32 monographs, 7 catalogues, 3 guidebooks and more than 150 scholarly papers in edited volumes and journals. He had authored 19 museum exhibitions, delivered more than 120 public lectures, book presentations and professional talks, and participated in 17 scholarly conferences.</p>
 <p>He has received several awards and distinctions for his scholarly, museum and publishing work.</p>
 <h3>Education, Titles and Professional Development</h3>
 <ul>
@@ -742,10 +834,9 @@
 <p>His main fields of scholarly interest include modernisation processes in the Balkans in the second half of the twentieth century, the social and cultural history of Serbia in the nineteenth and twentieth centuries, the military and political history of Serbia during the Second World War, the history of the Church and ecclesiastical art in western Serbia, memory culture, public history and political myths.</p>
 </details>
 </section>
-<p class="back-to-top"><a href="#top">↑ На врх / Back to top</a></p>
 <div class="identity-grid">
 <section id="profiles">
-<h2>Академски профили и репозиторијуми / Academic Profiles and Repositories</h2>
+<h2>Академски профили и репозиторијуми / <span lang="en-GB">Academic Profiles and Repositories</span></h2>
 <p class="profiles">
 <a href="https://orcid.org/0000-0002-0457-6125">ORCID</a>
 <a href="https://www.wikidata.org/wiki/Q112514230">Wikidata</a>
@@ -756,10 +847,10 @@
 <a href="https://enauka.gov.rs/cris/rp/rp34884">eNauka</a>
 <a href="https://zenodo.org/communities/milos-timotijevic-publications/">Zenodo</a>
 <a href="https://bg.academia.edu/Milo%C5%A1Timotijevi%C4%87">Academia.edu</a>
-</p>
+<a href="https://dataverse.harvard.edu/dataverse/milos-timotijevic">Harvard Dataverse</a></p>
 </section>
 <section id="authority-identifiers">
-<h2>Библиотечки и нормативни идентификатори / Library and Authority Identifiers</h2>
+<h2>Библиотечки и нормативни идентификатори / <span lang="en-GB">Library and Authority Identifiers</span></h2>
 <p class="profiles">
 <a href="https://viaf.org/en/viaf/61861797">VIAF</a>
 <a href="https://isni.org/isni/0000000109793615">ISNI</a>
@@ -771,111 +862,49 @@
 </section>
 </div>
 <section id="official-profile-section">
-<h2>Службена институционална страница / Official Institutional Profile</h2>
-<p>Службена биографија доступна је на сајту Народног музеја Чачак: <a href="https://www.cacakmuzej.org.rs/bio_mtimotijevic.html">Народни музеј Чачак — Милош Тимотијевић</a>.</p>
+<h2>Службена институционална страница / <span lang="en-GB">Official Institutional Profile</span></h2>
+<p>Службена биографија доступна је на сајту Народног музеја Чачак: <a href="https://www.cacakmuzej.org.rs/bio_mtimotijevic.html" id="official-profile">Народни музеј Чачак — Милош Тимотијевић</a>.</p>
 </section>
 <section id="awards">
-<h2>Награде и признања / Awards and Honours</h2>
+<h2>Награде и признања / <span lang="en-GB">Awards and Honours</span></h2>
 <p>За научни, музејски и издавачки рад Милош Тимотијевић добио је више награда и признања, углавном за монографска издања настала у оквиру историографских, музејских и завичајних истраживања. Награде су додељивале архивске, музејске, библиотечке, градске, струковне и културне установе у Србији и региону.</p>
 <details>
-<summary>Прикажи списак награда и признања / Show awards and honours</summary>
+<summary>Прикажи списак награда и признања / <span lang="en-GB">Show awards and honours</span></summary>
 <ol>
-<li>Награда „Ђурђе Јеленић” Архива Србије, 2002, за књигу Горана Давидовића и Милоша Тимотијевића, <em>Затамњена прошлост: историја равногораца чачанског краја. Књ. 1: У пламену устанка — ратна 1941. година</em>. <a href="https://arhivsrbije.rs/zaduzbine/zaduzbina/jelenic">О награди / Award information</a>.</li>
+<li>Награда „Ђурђе Јеленић” Архива Србије, 2002, за књигу Горана Давидовића и Милоша Тимотијевића, <em>Затамњена прошлост: историја равногораца чачанског краја. Књ. 1: У пламену устанка — ратна 1941. година</em>. <a href="https://arhivsrbije.rs/zaduzbine/zaduzbina/jelenic">О награди / <span lang="en-GB">Award information</span></a>.</li>
 <li>Награда Општине Чачак, 2004, за монографију Делфине Рајић и Милоша Тимотијевића, <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>.</li>
-<li>Награда „Михаило Валтровић” Музејског друштва Србије, 2004, за монографију <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>. <a href="https://www.mdsrbija.org/nagrade/">О награди / Award information</a>.</li>
+<li>Награда „Михаило Валтровић” Музејског друштва Србије, 2004, за монографију <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>. <a href="https://www.mdsrbija.org/nagrade/">О награди / <span lang="en-GB">Award information</span></a>.</li>
 <li>Награда „Даница Марковић” Градске библиотеке у Чачку за књигу године, 2004, за монографију <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>.</li>
-<li>Награда „Драгиша Кашиковић” за трилогију Горана Давидовића и Милоша Тимотијевића, <em>Затамњена прошлост: историја равногораца чачанског краја. Књ. 1–3</em>. <a href="https://sr.wikipedia.org/sr-el/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%E2%80%9E%D0%94%D1%80%D0%B0%D0%B3%D0%B8%D1%88%D0%B0_%D0%9A%D0%B0%D1%88%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%E2%80%9D">О награди / Award information</a>.</li>
-<li>Награда Националног комитета ICOM-а за Србију, 2008, за монографију <a href="/books/kulturna-riznica-cacka.html"><em>Културна ризница Чачка: од праисторије до савременог доба</em></a>. <a href="https://www.icomnagrada.com/istorijat">О награди / Award information</a>.</li>
-<li>Награда Националног комитета ICOM-а за Србију, 2012, за друго допуњено и измењено издање монографије <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>. <a href="https://www.icomnagrada.com/istorijat">О награди / Award information</a>.</li>
+<li>Награда „Драгиша Кашиковић” за трилогију Горана Давидовића и Милоша Тимотијевића, <em>Затамњена прошлост: историја равногораца чачанског краја. Књ. 1–3</em>. <a href="https://sr.wikipedia.org/sr-el/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%E2%80%9E%D0%94%D1%80%D0%B0%D0%B3%D0%B8%D1%88%D0%B0_%D0%9A%D0%B0%D1%88%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%E2%80%9D">О награди / <span lang="en-GB">Award information</span></a>.</li>
+<li>Награда Националног комитета ICOM-а за Србију, 2008, за монографију <a href="/books/kulturna-riznica-cacka.html"><em>Културна ризница Чачка: од праисторије до савременог доба</em></a>. <a href="https://www.icomnagrada.com/istorijat">О награди / <span lang="en-GB">Award information</span></a>.</li>
+<li>Награда Националног комитета ICOM-а за Србију, 2012, за друго допуњено и измењено издање монографије <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>. <a href="https://www.icomnagrada.com/istorijat">О награди / <span lang="en-GB">Award information</span></a>.</li>
 <li>Награда „Ступље” на Међународном сајму књига у Бањој Луци, 2012, за друго издање монографије <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>.</li>
 <li>Награда „Даница Марковић” за књигу године, 2012, за друго издање монографије <a href="/books/manastiri-ovcarsko-kablarske-klisure.html"><em>Манастири Овчарско-кабларске клисуре</em></a>.</li>
-<li>Награда „Даница Марковић” Градске библиотеке „Владислав Петковић Дис” у Чачку за књигу године, 2023, за монографију <a href="/books/kako-je-cacak-postao-grad-kosarke.html"><em>Како је Чачак постао град кошарке (1945–1969): спорт и идентитет</em></a>. <a href="https://cacak-dis.rs/vesti/stampana-rec-alhemija-izmedju-pisca-i-citaoca/">Вест о награди / Award announcement</a>.</li>
+<li>Награда „Даница Марковић” Градске библиотеке „Владислав Петковић Дис” у Чачку за књигу године, 2023, за монографију <a href="/books/kako-je-cacak-postao-grad-kosarke.html"><em>Како је Чачак постао град кошарке (1945–1969): спорт и идентитет</em></a>. <a href="https://cacak-dis.rs/vesti/stampana-rec-alhemija-izmedju-pisca-i-citaoca/">Вест о награди / <span lang="en-GB">Award announcement</span></a>.</li>
 </ol>
 </details>
-<p class="back-to-top"><a href="#top">↑ На врх / Back to top</a></p>
-</section>
-<section class="boxed-section" id="selected-works">
-<h2>Изабрана дела / Selected Works</h2>
-<p>Одељак води ка приступним странама за изабране монографије, каталоге, поглавља у књигама, радове са научних скупова, научне чланке и приказе књига. Приступне стране садрже библиографске податке, идентификаторе, сажетке и линкове ка релевантним спољним изворима, а код појединих публикација и структурисане истраживачке податке и компаративни научни контекст.</p>
-<div class="works-grid">
-<article class="work-card"><h3><a href="/books/">Монографије / Monographs</a></h3><p>Приступне стране за изабране књиге и монографске студије.</p></article>
-<article class="work-card"><h3><a href="/catalogues/">Каталози / Catalogues</a></h3><p>Изложбени и музејски каталози са библиографским подацима.</p></article>
-<article class="work-card"><h3><a href="/book-chapters/">Поглавља књига / Book Chapters</a></h3><p>Поглавља и прилози у монографијама и зборницима.</p></article>
-<article class="work-card"><h3><a href="/conference-papers/">Радови са научних скупова / Conference Papers</a></h3><p>Објављени радови са научних и стручних скупова.</p></article>
-<article class="work-card"><h3><a href="/articles/">Научни чланци / Scholarly Articles</a></h3><p>Изабрани научни чланци са приступним странама и спољним линковима.</p></article>
-<article class="work-card"><h3><a href="/book-reviews/">Прикази књига / Book Reviews</a></h3><p>Изабрани прикази књига, груписани по темама, са библиографским подацима и спољним линковима.</p></article>
-</div>
-</section>
-<p class="back-to-top"><a href="#top">↑ На врх / Back to top</a></p>
-<section id="bibliografija">
-<h2>Библиографија / Bibliography</h2>
-<p>Пуна библиографија Милоша Тимотијевића обухвата монографије, каталоге, поглавља у књигама, радове са научних скупова, научне чланке, приређену грађу и друге стручне публикације.</p>
-<p lang="en-GB">The full bibliography of Miloš Timotijević includes monographs, catalogues, book chapters, conference papers, scholarly articles, edited source materials and other professional publications.</p>
-<p>У оквиру библиографије издвојен је и избор објављених приказа, осврта и критичких белешки о његовим књигама и каталозима.</p>
-<p lang="en-GB">The bibliography also includes a selected list of published reviews, critical notes and responses to his books and catalogues.</p>
-<p class="section-inline-links">
-<a href="/bibliography/">Пуна библиографија / Full Bibliography</a>
-<a href="/bibliography/#reviews-of-books">Рецепција књига и каталога / Reception of Books and Catalogues</a>
-</p>
-</section>
-<section class="boxed-section" id="public-activity">
-<h2>Јавни рад / Public Activity</h2>
-<p>Јавни рад обухвата новинске и интернет текстове, фељтоне, интервјуе, телевизијска, радијска и подкаст гостовања, јавна предавања, промоције, представљања публикација, отварања изложби и друге облике јавног тумачења историје, културног наслеђа и музејског рада.</p>
-<p lang="en-GB">Public activity includes newspaper and online articles, serialised texts, interviews, television, radio and podcast appearances, public lectures, book presentations, exhibition openings and other forms of public interpretation of history, cultural heritage and museum work.</p>
-<p class="section-inline-links">
-<a href="/public-activity/">Цела страница / Full Page</a>
-<a href="/public-activity/newspaper-articles/">Новински чланци / Newspaper Articles</a>
-<a href="/public-activity/serials/">Фељтони / Serials</a>
-<a href="/public-activity/interviews/">Интервјуи / Interviews</a>
-<a href="/public-activity/online-articles/">Интернет чланци / Online Articles</a>
-<a href="/public-activity/tv-radio-podcast/">ТВ, радио и подкаст / TV, Radio and Podcast</a>
-<a href="/public-activity/public-appearances/">Јавни наступи / Public Appearances</a>
-</p>
-</section>
-
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading">
-<h2 id="harvard-dataverse-heading">Академско издање графа знања / Published Dataset</h2>
-<p lang="sr-Cyrl">Објављено издање података 1.0 (27. новембар 2026) представља селективан, фиксиран корпус, а не целокупан живи граф на сајту. Обухвата 108 библиографских записа, 1.454 релациона исказа и 143 везе публикација са седам кластера.</p>
-<p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. It contains 108 bibliographic records, 1,454 relational statements and 143 publication-to-cluster links across seven clusters.</p>
-<p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
-<p lang="sr-Cyrl">CC BY 4.0 за оригиналне податке; MIT за оригинални програмски код; садржај трећих страна задржава изворне услове.</p>
-<p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
-</section>
-<section class="boxed-section" id="digital-infrastructure">
-<h2>Дигитална инфраструктура / Digital Infrastructure</h2>
-<div class="digital-summary">
-<p>Дигитални слој сајта повезује публикације и издања са истраживачким кластерима, компаративном литературом, ентитетима, историјским изворима, трајним идентификаторима, структурисаним скуповима података и проверљивим односима.</p>
-<p lang="en-GB">The digital layer connects publications and editions with research clusters, comparative scholarship, entities, historical sources, persistent identifiers, structured datasets and provenance-aware relations.</p>
-</div>
-<p><strong>Граф знања / Knowledge Graph.</strong> Тематски и концептуални слој повезује публикације, истраживачке теме, кластере и спољне научне системе у једну истраживачку структуру. <a href="/knowledge-graph/">Граф знања и дигитална видљивост</a>.</p><p><strong>Ентитетски граф / Entity Graph.</strong> Посебан слој издваја личности, установе, места и историјске изворе и повезује их контролисаним, изворно заснованим односима. <a href="/knowledge-graph/entities/">Ентитетски граф</a> · <a href="/knowledge-graph/entities/#downloads">Преузимање података</a>.</p>
-<p><strong>Подаци / Data.</strong> Одељак садржи отворене и машински читљиве податке о публикацијама, идентификаторима, ентитетима, историјским изворима, контролисаним типовима односа и проверљивим релацијама. <a href="/data/">Подаци / Data</a>.</p>
-<p><strong>Метод / Method.</strong> Методска страна објашњава однос дела, издања и записа, истраживачке кластере, компаративне и контекстуалне научне односе, Dataset слој, ентитете, provenance и границу између проверљивих података и историографског тумачења. <a href="/knowledge-graph/method.html">Метод / Method</a>.</p>
-<p><strong>О пројекту / About DH Project.</strong> Српски и енглески преглед дигиталнохуманистичког пројекта, његове истраживачке инфраструктуре и начина поновне употребе података. <a href="/knowledge-graph/o-projektu-digitalne-humanistike.html">Српска верзија</a> · <a href="/knowledge-graph/about-digital-humanities-project.html">English version</a>.</p>
-<details>
-<summary><strong>Напомена о употреби алата вештачке интелигенције / Note on the use of artificial intelligence tools</strong></summary>
-<p>У припреми појединих дигиталних материјала на овом сајту алати вештачке интелигенције коришћени су као помоћно средство за језичко, структурно, библиографско и техничко обликовање текста, укључујући уређивање садржаја, припрему метаподатака и прилагођавање материјала за дигиталну видљивост. Сви историографски подаци, тумачења, избор извора, библиографске јединице, научни закључци и коначна редакција остају у ауторској одговорности Милоша Тимотијевића.</p>
-<p lang="en-GB">Some digital materials on this website have been prepared with the assistance of artificial intelligence tools, used as a supporting instrument for linguistic, structural, bibliographic and technical editing. All historiographical data, interpretations, source selection, bibliographic records, scholarly conclusions and final editorial decisions remain the responsibility of Miloš Timotijević.</p>
-</details>
+<p class="back-to-top"><a href="#top">↑ На врх / <span lang="en-GB">Back to top</span></a></p>
 </section>
 <section id="kontakt">
-<h2>Контакт / Contact</h2>
+<h2>Контакт / <span lang="en-GB">Contact</span></h2>
 <p>Ауторски контакт: <a href="mailto:slapovi@proton.me">slapovi@proton.me</a></p>
-<p>Службена страница на сајту Народног музеја Чачак / Official profile at the National Museum Čačak: <a href="https://www.cacakmuzej.org.rs/bio_mtimotijevic.html">Милош Тимотијевић / Miloš Timotijević</a>.</p>
+<p>Службена страница на сајту Народног музеја Чачак / Official profile at the National Museum Čačak: <a href="https://www.cacakmuzej.org.rs/bio_mtimotijevic.html">Милош Тимотијевић / <span lang="en-GB">Miloš Timotijević</span></a>.</p>
 </section>
 <section id="site-search">
-<h2>Google претрага унутар сајта / Google Site Search</h2>
+<h2>Google претрага унутар сајта / <span lang="en-GB">Google Site Search</span></h2>
 <p>Претрага користи Google и ограничава резултате на странице у оквиру сајта <strong>milos-timotijevic.github.io</strong>.</p>
 <p>За боље резултате пробајте више облика појма: Чачак, Čačak, Cacak. Google приказује само странице које су већ индексиране.</p>
 <form action="https://www.google.com/search" class="site-search-form" method="get" role="search" target="_blank">
-<label for="site-search-query">Унесите појам / Enter search term</label>
+<label for="site-search-query">Унесите појам / <span lang="en-GB">Enter search term</span></label>
 <input id="site-search-query" name="q" placeholder="нпр. Чачак, Халијард, Надежда Петровић, култура сећања" required="" type="search"/>
 <input name="as_sitesearch" type="hidden" value="milos-timotijevic.github.io"/>
-<button type="submit">Претражи / Search</button>
+<button type="submit">Претражи / <span lang="en-GB">Search</span></button>
 </form>
 </section>
-</main>
+<p class="back-to-top"><a href="#top">↑ На врх / <span lang="en-GB">Back to top</span></a></p></main>
 <footer>
-<p>Последње ажурирање / Last updated: 12. новембар 2026 / 12 November 2026.</p>
+<p>Последње ажурирање / <span lang="en-GB">Last updated:</span> <time datetime="2026-12-01">1. децембар 2026.</time> / <span lang="en-GB">1 December 2026</span>.</p>
 </footer>
 </body>
 </html>
+
