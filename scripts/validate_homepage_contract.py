@@ -32,31 +32,33 @@ REQUIRED_IDS = {
     "site-search",
 }
 
-NAV_LABELS = {
-    "Профил / Profile",
-    "Публикације / Publications",
-    "Јавни рад / Public Activity",
-    "Дигитална инфраструктура / Digital Infrastructure",
+# Navigation contract revised on 2026-12-01: one directory of six routes.
+ROUTES = {
+    "bibliography": ("Библиографија Bibliography", ("/bibliography/", "#selected-works")),
+    "museum": ("Музејски и стручни рад Museum and Professional Work", ("#museum-work", "/exhibitions/", "/professional-service/")),
+    "public": ("Јавни рад Public Activity", ("/public-activity/", "#public-activity")),
+    "research": ("Истраживачке теме Research Themes", ("#research-framework",)),
+    "data": ("Граф знања и отворени подаци Knowledge Graph and Open Data", ("#digital-infrastructure", "/knowledge-graph/", "/data/")),
+    "profile": ("Биографија Biography", ("#biografija", "#profiles")),
 }
-
-ROUTE_CARDS = {
-    "Библиографија / Bibliography",
-    "Теме / Research Themes",
-    "Подаци / Data",
-    "Ентитети / Entity Graph",
-    "Музејски рад / Museum Work",
-    "Стручни рад / Professional Service",
+RESEARCH_PATHS = {
+    "/knowledge-graph/research/" + name + ".html"
+    for name in (
+        "local-modernity-symbolic-power", "cacak-local-modernity-case-study",
+        "political-rituals-symbolic-politics", "national-ideology-intellectual-debates",
+        "war-propaganda-memory", "culture-nationalism-symbolic-representation",
+        "cultural-heritage-museums-public-history", "religious-life-social-practices",
+    )
 }
-
-TOPIC_LINKS = {
-    "/knowledge-graph/": "модерна српска историја / Modern Serbian History",
-    "/knowledge-graph/research/local-modernity-symbolic-power.html": "локална модерност / Local Modernity",
-    "/knowledge-graph/research/political-rituals-symbolic-politics.html": "политичка култура / Political Culture",
-    "/knowledge-graph/research/culture-nationalism-symbolic-representation.html": "симболичке праксе / Symbolic Practices",
-    "/knowledge-graph/research/war-propaganda-memory.html": "култура сећања / Memory Culture",
-    "/knowledge-graph/research/cultural-heritage-museums-public-history.html": "јавна историја / Public History",
-    "/knowledge-graph/research/cacak-local-modernity-case-study.html": "Чачак и западна Србија / Čačak and Western Serbia",
+PUBLIC_PATHS = {"/public-activity/"} | {
+    "/public-activity/" + name + "/" for name in (
+        "newspaper-articles", "serials", "interviews", "online-articles",
+        "tv-radio-podcast", "public-appearances",
+    )
 }
+SELECTED_PATHS = {"/" + name + "/" for name in (
+    "books", "catalogues", "book-chapters", "conference-papers", "articles", "book-reviews",
+)}
 
 
 def visible_text(fragment: str) -> str:
@@ -127,7 +129,6 @@ def validate(root: Path) -> list[str]:
         return ["index.html is missing"]
 
     source = path.read_text(encoding="utf-8")
-    text = visible_text(source)
 
     if not re.search(r"<meta\s+charset=[\"']?utf-8", source, re.I):
         errors.append("missing UTF-8 charset declaration")
@@ -174,50 +175,43 @@ def validate(root: Path) -> list[str]:
     if duplicates:
         errors.append("duplicate ids: " + ", ".join(duplicates))
 
-    for label in sorted(NAV_LABELS):
-        if label not in text:
-            errors.append(f"missing bilingual navigation label: {label}")
-
-    entry = section_by_id(source, "entry-points")
-    if not entry:
-        errors.append("cannot locate entry-points section")
-    else:
-        headings = {
-            visible_text(value)
-            for value in re.findall(r"<h3\b[^>]*>(.*?)</h3>", entry, re.I | re.S)
-        }
-        missing_cards = sorted(ROUTE_CARDS - headings)
-        if missing_cards:
-            errors.append("missing route cards: " + ", ".join(missing_cards))
-
-        card_count = len(
-            re.findall(
-                r"class=[\"'][^\"']*\bentry-point-card\b[^\"']*[\"']",
-                entry,
-                re.I,
-            )
-        )
-        if card_count != 6:
-            errors.append(
-                f"entry-points section must contain exactly six route cards (found {card_count})"
-            )
-
-    topics = block_by_class(source, "p", "topic-line")
-    if not topics:
-        errors.append("cannot locate main topics block")
-    else:
-        if "Главне теме / Main Topics:" not in visible_text(topics):
-            errors.append("main topics heading is not bilingual")
-
-        for href, label in TOPIC_LINKS.items():
-            pattern = rf'<a\s+[^>]*href=["\']{re.escape(href)}["\'][^>]*>(.*?)</a>'
-            match = re.search(pattern, topics, re.I | re.S)
-            if not match:
-                errors.append(f"missing topic link: {href}")
-            elif visible_text(match.group(1)) != label:
-                errors.append(
-                    f"topic label differs for {href}: {visible_text(match.group(1))!r}"
-                )
+    # Check actual destinations, not the obsolete separate museum/service card labels.
+    nav = block_by_class(source, "nav", "main-nav")
+    if not nav or len(re.findall(r'<nav\b[^>]*\bclass=["\'][^"\']*\bmain-nav\b', source, re.I)) != 1:
+        errors.append("expected one main navigation block")
+    if block_by_class(source, "nav", "quick-nav"):
+        errors.append("duplicate quick navigation block")
+    if nav and source.index(nav) > source.index('<main'):
+        errors.append("main navigation must precede the main content")
+    card_matches = re.findall(r'<div\b[^>]*\bdata-route=["\']([^"\']+)["\'][^>]*>(.*?)</div>', nav, re.I | re.S)
+    if [key for key, _ in card_matches] != list(ROUTES):
+        errors.append("navigation must contain the six ordered route cards")
+    for key, body in card_matches:
+        if key not in ROUTES:
+            continue
+        label, hrefs = ROUTES[key]
+        if label not in visible_text(body):
+            errors.append(f"missing bilingual route label: {label}")
+        for href in hrefs:
+            if not tag_has_attr(body, "a", "href", re.escape(href)):
+                errors.append(f"missing route link {key}: {href}")
+    if not section_by_id(source, "entry-points"):
+        errors.append("cannot locate research interests section")
+    for section_id, hrefs in (("research-framework", RESEARCH_PATHS), ("public-activity", PUBLIC_PATHS), ("selected-works", SELECTED_PATHS)):
+        section = section_by_id(source, section_id)
+        if not section:
+            errors.append(f"missing section: {section_id}")
+        for href in sorted(hrefs):
+            if not tag_has_attr(section, "a", "href", re.escape(href)):
+                errors.append(f"missing link in {section_id}: {href}")
+    for label in ("bibliografija", "selected-works", "museum-work", "public-activity", "digital-infrastructure", "harvard-dataverse-release", "research-framework"):
+        if label not in ids:
+            errors.append(f"missing section anchor: {label}")
+    if section_by_id(source, "bibliografija") and section_by_id(source, "selected-works"):
+        if source.index(section_by_id(source, "bibliografija")) > source.index(section_by_id(source, "selected-works")):
+            errors.append("bibliography must precede selected works")
+    if re.search(r"\b\d+\s+(?:библиографских\s+јединица|јединица|bibliographic\s+entries|entries)\b", visible_text(section_by_id(source, "bibliografija")), re.I):
+        errors.append("avoid a mutable bibliography total on the homepage")
 
     footer_match = re.search(r"<footer\b[^>]*>(.*?)</footer>", source, re.I | re.S)
     footer = visible_text(footer_match.group(1)) if footer_match else ""
