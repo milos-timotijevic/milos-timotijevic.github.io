@@ -1,0 +1,10 @@
+﻿predicate;layer;label_sr;domain;range;restriction
+urban:citedAuthorLabel;bibliographic_contributor;Ауторска одредница;urban:BibliographicRecord;rdfs:Literal;"Не schema:author; не канонска личност"
+urban:citedEditorLabel;bibliographic_contributor;Експлицитна уредничка одредница;urban:BibliographicRecord;rdfs:Literal;"Улога у запису или матичном зборнику; не ауторство"
+urban:citedEditorialContributorLabel;bibliographic_contributor;Уредничка или приређивачка одредница;urban:BibliographicRecord;rdfs:Literal;Не прецизирати улогу без доказа
+urban:citedPublisherLabel;bibliographic_imprint;Издавачка одредница;urban:BibliographicRecord;rdfs:Literal;"Не канонска установа; не историјски актер"
+urban:citedPublicationPlaceLabel;bibliographic_imprint;Место издања;urban:BibliographicRecord;rdfs:Literal;Не место историјског догађаја
+urban:classifiedGeographicLabel;research_scope;Географска класификација;urban:BibliographicRecord;rdfs:Literal;Не потврђен просторни идентитет
+urban:mentionedSubjectLabel;named_mention;Именовани предмет или ресурс;urban:BibliographicRecord;rdfs:Literal;"Не schema:about; није доказ садржаја"
+urban:primaryTopic;thematic_classification;Примарна тема;urban:BibliographicRecord;skos:Concept;"Само T01–T26; не историјски исказ"
+urban:citedResourceResponsibilityLabel;resource_responsibility;Одговорност за ресурс;urban:BibliographicRecord;rdfs:Literal;Не ауторство, власништво или издаваштво

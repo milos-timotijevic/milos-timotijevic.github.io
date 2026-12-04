@@ -1,0 +1,4237 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rec": "https://milos-timotijevic.github.io/data/urban/#",
+    "schema": "https://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "urban": "https://milos-timotijevic.github.io/data/urban/vocab#"
+  },
+  "@graph": [
+    {
+      "@id": "rec:record-V05-051",
+      "urban:citedAuthorLabel": "Радмило Б. Јовановић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Географски институт „Јован Цвијић“ САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Шумадија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-252",
+      "urban:citedAuthorLabel": [
+        "Denny Vrandečić",
+        "Markus Krötzsch"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-053",
+      "urban:citedAuthorLabel": "Бранка Тошић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-049",
+      "urban:citedAuthorLabel": "Ivan Magdalenić",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-095",
+      "urban:citedPublicationPlaceLabel": "Лесковац",
+      "urban:citedPublisherLabel": "Народни музеј",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Лесковац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-141",
+      "urban:citedAuthorLabel": "Dolfe Vogelnik",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Savez društava ekonomista Jugoslavije",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-096",
+      "urban:citedAuthorLabel": [
+        "Maruša Goluža",
+        "David Bole"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-154",
+      "urban:citedAuthorLabel": "John H. Moore",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-022",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Лесковац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-171",
+      "urban:citedAuthorLabel": "Pieter Troch",
+      "urban:classifiedGeographicLabel": [
+        "Косово и Метохија",
+        "Косовска Митровица"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-038",
+      "urban:citedAuthorLabel": "Радослав Стевановић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-101",
+      "urban:citedAuthorLabel": [
+        "Maria Baramova",
+        "Kristiyan Simeonov"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Југоисточна Европа",
+        "Бугарска"
+      ],
+      "urban:mentionedSubjectLabel": "DigitalSEE",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-224",
+      "urban:citedAuthorLabel": "Christoph Bernhardt",
+      "urban:classifiedGeographicLabel": "НДР",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-030",
+      "urban:citedEditorialContributorLabel": "Томислав Г. Панајотовић",
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Пирот"
+      ],
+      "urban:citedPublisherLabel": [
+        "Службени гласник",
+        "Општина Пирот"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Пирот"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-040",
+      "urban:citedAuthorLabel": [
+        "Драгослава Родаљевић",
+        "Александар [В.] Савић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Ужице",
+      "urban:citedPublisherLabel": [
+        "Историјски архив",
+        "Народни музеј"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-082",
+      "urban:citedAuthorLabel": [
+        "Janja Sedlaček",
+        "Marta Rendla"
+      ],
+      "urban:classifiedGeographicLabel": "Словенија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T18"
+      }
+    },
+    {
+      "@id": "rec:record-V05-021",
+      "urban:citedEditorialContributorLabel": "Даница Милић",
+      "urban:citedPublicationPlaceLabel": "Ниш",
+      "urban:citedPublisherLabel": [
+        "Просвета",
+        "Градина"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ниш"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-123",
+      "urban:citedAuthorLabel": "Горан Маринковић",
+      "urban:citedPublicationPlaceLabel": "Ниш",
+      "urban:citedPublisherLabel": "Универзитетска библиотека „Никола Тесла”",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ниш"
+      ],
+      "urban:mentionedSubjectLabel": "Универзитета у Нишу",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T15"
+      }
+    },
+    {
+      "@id": "rec:record-V05-182",
+      "urban:citedEditorialContributorLabel": "Igor Duda",
+      "urban:citedPublicationPlaceLabel": [
+        "Zagreb",
+        "Pula"
+      ],
+      "urban:citedPublisherLabel": [
+        "Srednja Europa",
+        "Sveučilište Jurja Dobrile u Puli"
+      ],
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-024",
+      "urban:citedAuthorLabel": "Дејан Живановић",
+      "urban:citedPublicationPlaceLabel": "Шабац",
+      "urban:citedPublisherLabel": "Град Шабац",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Шабац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-004",
+      "urban:citedAuthorLabel": "Robert Ezra Park",
+      "urban:citedEditorialContributorLabel": [
+        "Mina Petrović",
+        "Sreten Vujović"
+      ],
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Zavod za udžbenike i nastavna sredstva",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-151",
+      "urban:citedAuthorLabel": "Sreten Vujović",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-035",
+      "urban:citedAuthorLabel": "Nenad Perošević",
+      "urban:classifiedGeographicLabel": "Црна Гора",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-005",
+      "urban:citedAuthorLabel": "Shane Ewen",
+      "urban:citedPublicationPlaceLabel": "Cambridge",
+      "urban:citedPublisherLabel": "Polity Press",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-268",
+      "urban:citedAuthorLabel": "Tatijana Petrić",
+      "urban:mentionedSubjectLabel": "Indigo",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-080",
+      "urban:citedAuthorLabel": "Момчило Цветковић",
+      "urban:citedPublicationPlaceLabel": "Пирот",
+      "urban:citedPublisherLabel": [
+        "СОУР „Тигар“",
+        "ИРО „Слобода“"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Пирот"
+      ],
+      "urban:mentionedSubjectLabel": "„Тигра“",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-021",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Светозарево / Јагодина"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-202",
+      "urban:citedAuthorLabel": "Marco Abram",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-036",
+      "urban:citedAuthorLabel": "Александар В. Савић",
+      "urban:citedPublicationPlaceLabel": "Ужице",
+      "urban:citedPublisherLabel": "Историјски архив",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-089",
+      "urban:citedAuthorLabel": [
+        "Rory Archer",
+        "Goran Musić"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-081",
+      "urban:citedAuthorLabel": "Mirza Džananović",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Зеница"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T18"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-105",
+      "urban:citedAuthorLabel": "Ивана Ћирић",
+      "urban:mentionedSubjectLabel": "Музеју Николе Тесле",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-233",
+      "urban:citedAuthorLabel": "Steven E. Harris",
+      "urban:citedPublicationPlaceLabel": [
+        "Baltimore",
+        "Washington, DC"
+      ],
+      "urban:citedPublisherLabel": [
+        "Woodrow Wilson Center Press",
+        "Johns Hopkins University Press"
+      ],
+      "urban:classifiedGeographicLabel": "СССР",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-246",
+      "urban:citedAuthorLabel": "Меглена Златкова",
+      "urban:classifiedGeographicLabel": "Бугарска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-119",
+      "urban:citedAuthorLabel": "Branislav Dimitrijević",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": [
+        "Fabrika knjiga",
+        "Peščanik"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-199",
+      "urban:citedAuthorLabel": "Ivana Dobrivojević",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Muzej istorije Jugoslavije",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-175",
+      "urban:citedEditorLabel": "Marija Počivavšek",
+      "urban:citedPublicationPlaceLabel": "Celje",
+      "urban:citedPublisherLabel": "Muzej novejše zgodovine",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Цеље"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-069",
+      "urban:citedAuthorLabel": "Милош Тимотијевић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-245",
+      "urban:citedAuthorLabel": "Emanuela Grama",
+      "urban:citedPublicationPlaceLabel": "Bloomington",
+      "urban:citedPublisherLabel": "Indiana University Press",
+      "urban:classifiedGeographicLabel": "Румунија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-254",
+      "urban:citedAuthorLabel": [
+        "Antoine Isaac",
+        "Bernhard Haslhofer"
+      ],
+      "urban:classifiedGeographicLabel": "Европа",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-070",
+      "urban:citedAuthorLabel": "Милош Тимотијевић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-076",
+      "urban:citedAuthorLabel": "Goran Musić",
+      "urban:citedPublicationPlaceLabel": [
+        "Budapest",
+        "New York"
+      ],
+      "urban:citedPublisherLabel": "Central European University Press",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-033",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Књижевне новине",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-048",
+      "urban:citedAuthorLabel": "Ivan Magdalenić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-098",
+      "urban:citedAuthorLabel": "Новица С. Ранђеловић",
+      "urban:citedPublicationPlaceLabel": "Ниш",
+      "urban:citedPublisherLabel": "ЕИ корпорација",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ниш"
+      ],
+      "urban:mentionedSubjectLabel": "ЕИ корпорација",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-026-b",
+      "urban:citedPublicationPlaceLabel": "Бор",
+      "urban:citedPublisherLabel": [
+        "Скупштина општине Бор",
+        "Музеј рударства и металургије"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-102",
+      "urban:citedAuthorLabel": [
+        "Ghazal Faraj",
+        "András Micsik"
+      ],
+      "urban:classifiedGeographicLabel": "Бивше социјалистичке земље Европе",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-205",
+      "urban:citedAuthorLabel": "Katherine Zubovich",
+      "urban:citedPublicationPlaceLabel": "Cambridge",
+      "urban:citedPublisherLabel": "Cambridge University Press",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-158",
+      "urban:citedAuthorLabel": "Veronica E. Aplenc",
+      "urban:citedPublicationPlaceLabel": "West Lafayette, IN",
+      "urban:citedPublisherLabel": "Purdue University Press",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Љубљана"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-028",
+      "urban:citedEditorialContributorLabel": [
+        "Александар Растовић",
+        "Весна Милојевић"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Краљево"
+      ],
+      "urban:citedPublisherLabel": [
+        "Историјски институт",
+        "Историјски архив Краљево"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-181",
+      "urban:citedAuthorLabel": "Igor Duda",
+      "urban:citedPublicationPlaceLabel": [
+        "Zagreb",
+        "Pula"
+      ],
+      "urban:citedPublisherLabel": [
+        "Srednja Europa",
+        "Sveučilište Jurja Dobrile u Puli"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-052",
+      "urban:citedAuthorLabel": "Александар Вељковић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Географски институт „Јован Цвијић“ САНУ",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-032",
+      "urban:citedEditorialContributorLabel": [
+        "Миливоје Стефановић",
+        "Драгица Матић"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Ужице"
+      ],
+      "urban:citedPublisherLabel": [
+        "Службени гласник",
+        "Град Ужице"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-062",
+      "urban:citedAuthorLabel": "Mina Petrović",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": [
+        "Čigoja štampa",
+        "Institut za sociološka istraživanja Filozofskog fakulteta"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-237",
+      "urban:citedAuthorLabel": [
+        "Marta Kurkowska-Budzan",
+        "Marcin Stasiak"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "London",
+        "New York"
+      ],
+      "urban:citedPublisherLabel": "Routledge",
+      "urban:classifiedGeographicLabel": "Пољска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T17"
+      }
+    },
+    {
+      "@id": "rec:record-V05-169",
+      "urban:citedAuthorLabel": "Zdenko Braičić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Сисак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-016",
+      "urban:citedAuthorLabel": "Мирослав Перишић",
+      "urban:citedPublicationPlaceLabel": "Ваљево",
+      "urban:citedPublisherLabel": "Историјски архив",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ваљево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-057",
+      "urban:citedAuthorLabel": [
+        "Pierre-Yves Péchoux",
+        "Michel Roux"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-103",
+      "urban:citedAuthorLabel": [
+        "Milen Kraev",
+        "Detelin Luchev"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-V05-059",
+      "urban:citedAuthorLabel": "Ana Perić Momčilović",
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-055",
+      "urban:citedAuthorLabel": "Vladimir Macura",
+      "urban:citedPublicationPlaceLabel": [
+        "Niš",
+        "Kragujevac"
+      ],
+      "urban:citedPublisherLabel": [
+        "Gradina",
+        "Svjetlost"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-133",
+      "urban:citedAuthorLabel": "Александар Раковић",
+      "urban:citedEditorialContributorLabel": "Александра Вранеш",
+      "urban:citedPublicationPlaceLabel": "Вишеград",
+      "urban:citedPublisherLabel": "Андрићев институт",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-101",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Beogradske novine",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Смедерево"
+      ],
+      "urban:mentionedSubjectLabel": "Rudnici i železara Smederevo",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T09"
+      }
+    },
+    {
+      "@id": "rec:record-V10-001",
+      "urban:citedAuthorLabel": "Victoria Fomina",
+      "urban:classifiedGeographicLabel": "Источна Европа / СССР",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-093",
+      "urban:citedAuthorLabel": "Viktor Pál",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T18"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-106",
+      "urban:citedAuthorLabel": [
+        "Ивана Ћирић",
+        "Сузана Топаловић",
+        "Биљана Лазић"
+      ],
+      "urban:mentionedSubjectLabel": "Николи Тесли",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-186",
+      "urban:citedAuthorLabel": "Ana Kladnik",
+      "urban:citedEditorialContributorLabel": [
+        "Celia Donert",
+        "Ana Kladnik",
+        "Martin Sabrow"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Budapest",
+        "Vienna",
+        "New York"
+      ],
+      "urban:citedPublisherLabel": "Central European University Press",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Велење"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-131",
+      "urban:citedAuthorLabel": "Miloš Timotijević",
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": [
+        "Legenda",
+        "Народни музеј Чачак"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Гуча"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-118",
+      "urban:citedAuthorLabel": "Данијела Велимировић",
+      "urban:citedEditorialContributorLabel": "Станка Јанковић Пивљанин",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "HERAedu",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-117",
+      "urban:citedEditorialContributorLabel": "Милан Ристовић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Clio",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-092",
+      "urban:citedAuthorLabel": [
+        "Simeon Kovačev",
+        "Zdenko Matijaščić",
+        "Josip Petrović"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T08"
+      }
+    },
+    {
+      "@id": "rec:record-V05-029",
+      "urban:citedEditorialContributorLabel": "Драгица Јевтић",
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Ниш"
+      ],
+      "urban:citedPublisherLabel": [
+        "Службени гласник",
+        "Град Ниш"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ниш"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-071",
+      "urban:citedAuthorLabel": [
+        "Blagoja Markoski",
+        "Maja Lazarevska",
+        "Svemir Gorin"
+      ],
+      "urban:citedPublicationPlaceLabel": "Belgrade",
+      "urban:citedPublisherLabel": "Geographical Institute „Jovan Cvijić“ SASA",
+      "urban:classifiedGeographicLabel": "Северна Македонија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-193",
+      "urban:citedAuthorLabel": "Ivana Dobrivojević Tomić",
+      "urban:citedEditorialContributorLabel": [
+        "Danijel Kežić",
+        "Vladimir Petrović",
+        "Edvin Pezo"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Beograd",
+        "Regensburg"
+      ],
+      "urban:citedPublisherLabel": [
+        "Institut za savremenu istoriju",
+        "Leibniz-Institut für Ost- und Südosteuropaforschung"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-104",
+      "urban:citedAuthorLabel": [
+        "András Micsik",
+        "Tamás Felker"
+      ],
+      "urban:citedEditorialContributorLabel": [
+        "Ali Khalili",
+        "Maria Koutraki"
+      ],
+      "urban:classifiedGeographicLabel": "Бивше социјалистичке земље Европе",
+      "urban:mentionedSubjectLabel": "COURAGE Linked Data Registry",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-075",
+      "urban:citedAuthorLabel": [
+        "Jernej Tiran",
+        "David Bole",
+        "Jani Kozina"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Велење"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-164",
+      "urban:citedAuthorLabel": "Brigitte Le Normand",
+      "urban:citedPublicationPlaceLabel": "Pittsburgh",
+      "urban:citedPublisherLabel": "University of Pittsburgh Press",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-060",
+      "urban:citedAuthorLabel": "Nadežda Obradović",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-065",
+      "urban:citedAuthorLabel": "Срђан Радовић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-208",
+      "urban:citedAuthorLabel": "Nigel Swain",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-258",
+      "urban:citedAuthorLabel": [
+        "W. Christopher Carleton",
+        "Dan Lawrence",
+        "David Brotherson",
+        "Claire E. Ebert",
+        "José Lobo",
+        "Scott G. Ortman",
+        "Michael E. Smith",
+        "Thon Tho",
+        "Iza Romanowska",
+        "Sarah Klassen",
+        "Patrick Roberts"
+      ],
+      "urban:mentionedSubjectLabel": "URBank Data Platform",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-038",
+      "urban:citedEditorialContributorLabel": "Danijel Kežić",
+      "urban:citedPublicationPlaceLabel": [
+        "Beograd",
+        "Regensburg"
+      ],
+      "urban:citedPublisherLabel": [
+        "Institut za savremenu istoriju",
+        "Leibniz-Institut für Ost- und Südosteuropaforschung"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-165",
+      "urban:citedAuthorLabel": "Nicole Münnich",
+      "urban:citedPublicationPlaceLabel": "Wiesbaden",
+      "urban:citedPublisherLabel": "Harrassowitz",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-096",
+      "urban:citedAuthorLabel": "Chiara Bonfiglioli",
+      "urban:citedPublicationPlaceLabel": "London",
+      "urban:citedPublisherLabel": "I.B. Tauris",
+      "urban:classifiedGeographicLabel": "Балкан",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-178",
+      "urban:citedAuthorLabel": [
+        "Jasenka Kranjčević",
+        "Zrinka Barišić Marenić",
+        "Duje Jelčić"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Плоче"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-121",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Republički zavod za unapređivanje vaspitanja i obrazovanja",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T15"
+      }
+    },
+    {
+      "@id": "rec:record-V05-019",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Историјски институт",
+      "urban:classifiedGeographicLabel": "Источна и Југоисточна Европа",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-058",
+      "urban:citedAuthorLabel": "Злата Вуксановић-Мацура",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-215",
+      "urban:citedAuthorLabel": "Марк Меерович",
+      "urban:citedPublicationPlaceLabel": "Москва",
+      "urban:citedPublisherLabel": [
+        "РОССПЭН",
+        "Президентский центр Б. Н. Ельцина"
+      ],
+      "urban:classifiedGeographicLabel": "СССР",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-143",
+      "urban:citedEditorialContributorLabel": "Vladan A. Vasilijević",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-106",
+      "urban:citedAuthorLabel": "Цветко Костић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Рад",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-032",
+      "urban:citedAuthorLabel": "Ivan Laković",
+      "urban:citedEditorialContributorLabel": [
+        "Matija Zorn",
+        "Olga Pelcer-Vujačić",
+        "Piotr Mikša"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": "Црна Гора",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-146",
+      "urban:citedAuthorLabel": "Ante Marinović-Uzelac",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Tehnička knjiga",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-031",
+      "urban:citedAuthorLabel": "М. Ранчић",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-179",
+      "urban:citedAuthorLabel": "James Robertson",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-223",
+      "urban:citedAuthorLabel": "Dagmara Jajeśniak-Quast",
+      "urban:citedEditorialContributorLabel": [
+        "Włodzimierz Borodziej",
+        "Stanislav Holubec",
+        "Joachim von Puttkamer"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Berlin",
+        "Boston"
+      ],
+      "urban:citedPublisherLabel": "De Gruyter Oldenbourg",
+      "urban:classifiedGeographicLabel": [
+        "Пољска",
+        "НДР",
+        "Чехословачка",
+        "Нова Хута",
+        "Ајзенхитенштат",
+        "Острава-Поруба"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-176",
+      "urban:citedAuthorLabel": "Ivan Brlić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Лички Осик"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-226",
+      "urban:citedAuthorLabel": "Elidor Mëhilli",
+      "urban:citedPublicationPlaceLabel": "Ithaca",
+      "urban:citedPublisherLabel": "Cornell University Press",
+      "urban:classifiedGeographicLabel": "Албанија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-139",
+      "urban:citedEditorialContributorLabel": "Husnija Kamberović",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "Udruženje za modernu historiju/Udruga za modernu povijest",
+      "urban:classifiedGeographicLabel": "БиХ",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-026",
+      "urban:citedAuthorLabel": "Deana Jovanović",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T18"
+      }
+    },
+    {
+      "@id": "rec:record-V05-084",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Севојно"
+      ],
+      "urban:mentionedSubjectLabel": "Ваљаоница бакра Севојно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-201",
+      "urban:citedAuthorLabel": "Anita Buhin",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Пула",
+        "Карловац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-145",
+      "urban:citedAuthorLabel": "Miloš Bobić",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "„Filip Višnjić“",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-183",
+      "urban:citedAuthorLabel": [
+        "Mina Blagojević",
+        "Ana Perić"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-072",
+      "urban:citedAuthorLabel": "Никола В. Димитров",
+      "urban:classifiedGeographicLabel": [
+        "Северна Македонија",
+        "Битољ"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-100",
+      "urban:citedResourceResponsibilityLabel": "Републички завод за статистику",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-042",
+      "urban:citedAuthorLabel": "Валерија Стефановић",
+      "urban:citedPublicationPlaceLabel": "Нови Пазар",
+      "urban:citedPublisherLabel": "Народна библиотека „Доситеј Обрадовић”",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Нови Пазар"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-074",
+      "urban:citedEditorLabel": "Monika Rogelj",
+      "urban:citedPublicationPlaceLabel": "Kranj",
+      "urban:citedPublisherLabel": "Gorenjski muzej",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Крањ"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-220",
+      "urban:citedAuthorLabel": "Sándor Horváth",
+      "urban:citedPublicationPlaceLabel": "Bloomington",
+      "urban:citedPublisherLabel": "Indiana University Press",
+      "urban:classifiedGeographicLabel": [
+        "Мађарска",
+        "Стаљинварош"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-120",
+      "urban:citedAuthorLabel": "Слободан Селинић",
+      "urban:citedEditorialContributorLabel": "Александра Вранеш",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-235",
+      "urban:citedAuthorLabel": "Liviu Chelcea",
+      "urban:classifiedGeographicLabel": [
+        "Румунија",
+        "Букурешт"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-079",
+      "urban:citedAuthorLabel": "Александар Ракоњац",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Филозофски факултет",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-256",
+      "urban:citedAuthorLabel": [
+        "Laurel L. Haak",
+        "Martin Fenner",
+        "Laura Paglione",
+        "Ed Pentz",
+        "Howard Ratner"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-098",
+      "urban:citedAuthorLabel": "Bosiljka Milinković",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-204",
+      "urban:citedAuthorLabel": "Бојана Б. Богдановић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-018",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "Републички завод за планирање СР Србије",
+        "Институт за архитектуру и урбанизам Србије"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-148",
+      "urban:citedAuthorLabel": "Veronika Vujošević",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": [
+        "Časopis „Izgradnja“",
+        "Savez arhitekata Srbije",
+        "Urbanistički savez Srbije",
+        "Savez građevinskih inženjera i tehničara SR Srbije",
+        "Društvo za mehaniku tla i fundiranje Srbije",
+        "Jugoslovenski institut za urbanizam i stanovanje"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-080",
+      "urban:citedAuthorLabel": "Mirza Džananović",
+      "urban:citedEditorialContributorLabel": "Husnija Kamberović",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "UMHIS",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Зеница"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-212",
+      "urban:citedAuthorLabel": "Markian Prokopovych",
+      "urban:citedEditorialContributorLabel": [
+        "Dorothee Brantz",
+        "Gábor Sonkoly"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cambridge",
+      "urban:citedPublisherLabel": "Cambridge University Press",
+      "urban:classifiedGeographicLabel": "Источна, Средња и Југоисточна Европа",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-067",
+      "urban:citedAuthorLabel": "Vladimir Bojković",
+      "urban:classifiedGeographicLabel": [
+        "Црна Гора",
+        "Никшић"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-213",
+      "urban:citedAuthorLabel": "Stephen Kotkin",
+      "urban:citedPublicationPlaceLabel": "Berkeley",
+      "urban:citedPublisherLabel": "University of California Press",
+      "urban:classifiedGeographicLabel": [
+        "СССР",
+        "Магнитогорск"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-275",
+      "urban:citedAuthorLabel": "Francesco Beretta",
+      "urban:mentionedSubjectLabel": "OntoME",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-083",
+      "urban:citedAuthorLabel": [
+        "Marta Rendla",
+        "Janja Sedlaček"
+      ],
+      "urban:classifiedGeographicLabel": "Словенија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T18"
+      }
+    },
+    {
+      "@id": "rec:record-V05-081",
+      "urban:citedPublicationPlaceLabel": "Трстеник",
+      "urban:citedPublisherLabel": "Одбор за прославу 35-годишњице „Петолетке“",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Трстеник"
+      ],
+      "urban:mentionedSubjectLabel": "Prva petoletka Trstenik",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-020",
+      "urban:citedAuthorLabel": "Бориша И. Радовановић",
+      "urban:citedPublicationPlaceLabel": "Крагујевац",
+      "urban:citedPublisherLabel": "Б. Радовановић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-147",
+      "urban:citedAuthorLabel": "Branislava Saveljić",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Istraživačko-izdavački centar SSO Srbije",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-074",
+      "urban:citedAuthorLabel": "Ранка Гашић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Институт за савремену историју",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-198",
+      "urban:citedAuthorLabel": "Igor Duda",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Srednja Europa",
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-253",
+      "urban:citedAuthorLabel": "Fudie Zhao",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-128",
+      "urban:citedAuthorLabel": "Ивана Добривојевић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-015",
+      "urban:citedAuthorLabel": "Александар Вељковић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-018",
+      "urban:citedEditorialContributorLabel": [
+        "Срђан Рудић",
+        "Алексеј А. Гордин"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Нижњи Новгород"
+      ],
+      "urban:citedPublisherLabel": [
+        "Историјски институт",
+        "Државни универзитет за архитектуру и грађевину"
+      ],
+      "urban:classifiedGeographicLabel": "Источна и Југоисточна Европа",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-099",
+      "urban:citedEditorLabel": "Monika Rogelj",
+      "urban:citedPublicationPlaceLabel": "Kranj",
+      "urban:citedPublisherLabel": "Gorenjski muzej",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Горењска"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-104",
+      "urban:citedAuthorLabel": "Бранко Танасијевић",
+      "urban:citedPublicationPlaceLabel": "Краљево",
+      "urban:citedPublisherLabel": "„Електросрбија”",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево"
+      ],
+      "urban:mentionedSubjectLabel": "Електросрбије",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T09"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-061",
+      "urban:citedAuthorLabel": "Amra Čusto",
+      "urban:citedEditorialContributorLabel": "Husnija Kamberović",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "UMHIS",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Сарајево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-017",
+      "urban:citedAuthorLabel": "Владан Виријевић",
+      "urban:citedPublicationPlaceLabel": "Краљево",
+      "urban:citedPublisherLabel": [
+        "Народни музеј",
+        "Историјски архив"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-129",
+      "urban:citedEditorialContributorLabel": [
+        "Radivoje Dinulović",
+        "Dragana Konstantinović",
+        "Miljana Zeković"
+      ],
+      "urban:citedPublicationPlaceLabel": "Novi Sad",
+      "urban:citedPublisherLabel": "Departman za arhitekturu i urbanizam",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-260",
+      "urban:citedAuthorLabel": [
+        "Gábor Demeter",
+        "Beatrix F. Romhányi",
+        "Éva Sz. Simon",
+        "János Pénzes",
+        "István Papp",
+        "Zsolt Horbulák",
+        "Róbert Bagdi"
+      ],
+      "urban:classifiedGeographicLabel": "Историјска Угарска и државе наследнице",
+      "urban:mentionedSubjectLabel": "GISta Hungarorum",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-239",
+      "urban:citedEditorLabel": "Kiril Stanilov",
+      "urban:citedPublicationPlaceLabel": "Dordrecht",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T21"
+      }
+    },
+    {
+      "@id": "rec:record-V05-103",
+      "urban:citedEditorialContributorLabel": "Радмило Иванковић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Електропривреда Србије",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T09"
+      }
+    },
+    {
+      "@id": "rec:record-V05-099",
+      "urban:citedAuthorLabel": [
+        "Žarko Stanković",
+        "Milovan Nikolić"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Bor",
+        "Beograd"
+      ],
+      "urban:citedPublisherLabel": [
+        "Rudarsko-topioničarski basen Bor",
+        "Megatrend univerzitet"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T09"
+      }
+    },
+    {
+      "@id": "rec:record-V05-162",
+      "urban:citedAuthorLabel": "Slobodan Selinić",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-066",
+      "urban:citedAuthorLabel": [
+        "Јелена Божиловић",
+        "Јелена Петковић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Ниш",
+      "urban:citedPublisherLabel": "Филозофски факултет",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-078",
+      "urban:citedAuthorLabel": "Верољуб Трифуновић",
+      "urban:citedPublicationPlaceLabel": "Крагујевац",
+      "urban:citedPublisherLabel": "Дирекција за урбанизам и изградњу",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-085",
+      "urban:citedAuthorLabel": "Ђорђе Пилчевић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:mentionedSubjectLabel": "Први партизан",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-174",
+      "urban:citedAuthorLabel": "Никола В. Димитров",
+      "urban:citedPublicationPlaceLabel": "Битола",
+      "urban:citedPublisherLabel": "Друштво за наука и уметност",
+      "urban:classifiedGeographicLabel": [
+        "Северна Македонија",
+        "Битољ"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-242",
+      "urban:citedEditorLabel": [
+        "Barbara Engel",
+        "Nikolas Rogge"
+      ],
+      "urban:citedPublicationPlaceLabel": "Bielefeld",
+      "urban:citedPublisherLabel": "transcript Verlag",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-137",
+      "urban:citedAuthorLabel": "Aida Ličina Ramić",
+      "urban:citedEditorialContributorLabel": [
+        "Hannes Grandits",
+        "Vladimir Ivanović",
+        "Branimir Janković"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Sarajevo",
+        "Zagreb"
+      ],
+      "urban:citedPublisherLabel": [
+        "Udruženje za modernu historiju — UMHIS",
+        "Srednja Europa"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-149",
+      "urban:citedAuthorLabel": "Sreten Vujović",
+      "urban:citedPublicationPlaceLabel": [
+        "Budva",
+        "Beograd"
+      ],
+      "urban:citedPublisherLabel": [
+        "Mediteran",
+        "Filozofski fakultet"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-064",
+      "urban:citedAuthorLabel": "Срђан Радовић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-097",
+      "urban:citedAuthorLabel": [
+        "Vladimir Lay",
+        "Dušica Seferagić"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-041",
+      "urban:citedAuthorLabel": "Ивана Тодоровић",
+      "urban:citedPublicationPlaceLabel": "Ужице",
+      "urban:citedPublisherLabel": "Народни музеј Ужице",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-012",
+      "urban:citedEditorialContributorLabel": [
+        "Јованка Калић",
+        "Милосав Чоловић"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Смедерево",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "Музеј",
+        "Одељење за историју Филозофског факултета"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-047",
+      "urban:citedAuthorLabel": "Ognjen Čaldarović",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-013",
+      "urban:citedAuthorLabel": "Бранислав Којић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "Институт за архитектуру и урбанизам Србије",
+        "Грађевинска књига"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-144",
+      "urban:citedAuthorLabel": "Milan Vresk",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Školska knjiga",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-016",
+      "urban:citedAuthorLabel": "Бранко Бојовић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-266",
+      "urban:citedResourceResponsibilityLabel": "Републички завод за статистику Србије",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-156",
+      "urban:citedEditorialContributorLabel": [
+        "Maroje Mrduljaš",
+        "Vladimir Kulić"
+      ],
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Croatian Architects’ Association",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-002",
+      "urban:citedAuthorLabel": "Сима Ћирковић",
+      "urban:citedEditorialContributorLabel": [
+        "Јованка Калић",
+        "Милосав Чоловић"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Смедерево",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "Музеј у Смедереву",
+        "Одељење за историју Филозофског факултета"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-097",
+      "urban:citedAuthorLabel": "Севделин Андрејевић",
+      "urban:citedPublicationPlaceLabel": "Ниш",
+      "urban:citedPublisherLabel": "Фабрика дувана",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ниш"
+      ],
+      "urban:mentionedSubjectLabel": "Фабрике дувана Ниш",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-019",
+      "urban:citedAuthorLabel": "Димитрије Перишић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Институт за архитектуру и урбанизам Србије",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-228",
+      "urban:citedAuthorLabel": "Sonia Hirt",
+      "urban:classifiedGeographicLabel": [
+        "Бугарска",
+        "Софија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-274",
+      "urban:citedAuthorLabel": [
+        "Juri Opitz",
+        "Maud Ehrmann",
+        "Corina Raclé",
+        "Andrianos Michail",
+        "Matteo Romanello",
+        "Emanuela Boros",
+        "Simon Gabay",
+        "Simon Clematide"
+      ],
+      "urban:mentionedSubjectLabel": "HIPE-2026",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-V05-009",
+      "urban:citedEditorialContributorLabel": "Синиша Мишић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Завод за уџбенике",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-138",
+      "urban:citedAuthorLabel": "Maja Babić",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-056",
+      "urban:citedAuthorLabel": "Vladan Djokić",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Arhitektonski fakultet",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-255",
+      "urban:citedAuthorLabel": [
+        "Jack H. Culbert",
+        "Anne Hobert",
+        "Najko Jahn",
+        "Nick Haupka",
+        "Marion Schmidt",
+        "Paul Donner",
+        "Philipp Mayr"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-150",
+      "urban:citedAuthorLabel": "Vladimir Lay",
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-113",
+      "urban:citedAuthorLabel": "Мирко Барјактаровић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-044",
+      "urban:citedAuthorLabel": "Zdravko Ivanović",
+      "urban:classifiedGeographicLabel": "Црна Гора",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-015",
+      "urban:citedAuthorLabel": "Бојана Миљковић-Катић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "Историјски институт",
+        "Службени гласник"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-160",
+      "urban:citedAuthorLabel": [
+        "Florina Jerliu",
+        "Vlora Navakazi"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Косово и Метохија",
+        "Приштина"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-262",
+      "urban:citedAuthorLabel": [
+        "Jerzy Elżanowski",
+        "Carmen M. Enss"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Немачка",
+        "Пољска"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-172",
+      "urban:citedAuthorLabel": "Pieter Troch",
+      "urban:classifiedGeographicLabel": [
+        "Косово и Метохија",
+        "Косовска Митровица"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-011",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Горњи Милановац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-240",
+      "urban:citedAuthorLabel": [
+        "Luděk Sýkora",
+        "Stefan Bouzarovski"
+      ],
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T21"
+      }
+    },
+    {
+      "@id": "rec:record-V05-257",
+      "urban:citedAuthorLabel": [
+        "Yvonne van Mil",
+        "Carola Hein",
+        "Vincent Baptist"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-136",
+      "urban:citedAuthorLabel": "Катарина Митровић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-152",
+      "urban:citedAuthorLabel": "Jack C. Fisher",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-267",
+      "urban:citedAuthorLabel": [
+        "Tatjana Domazet",
+        "Nataša Petrović",
+        "Tamara Butigan Vučaj"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-167",
+      "urban:citedAuthorLabel": "Mirza Džananović",
+      "urban:citedPublicationPlaceLabel": "Zenica",
+      "urban:citedPublisherLabel": "Udruženje za zaštitu intelektualnih i kulturnih vrijednosti „Zjenica“",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Зеница"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-022",
+      "urban:citedPublicationPlaceLabel": [
+        "Ужице",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "Спомен-обележје „Кадињача“",
+        "Институт за савремену историју"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-026-a",
+      "urban:citedPublicationPlaceLabel": "Бор",
+      "urban:citedPublisherLabel": [
+        "Скупштина општине Бор",
+        "Музеј рударства и металургије"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-034",
+      "urban:citedAuthorLabel": "Ivan Tepavčević",
+      "urban:classifiedGeographicLabel": "Црна Гора",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-045",
+      "urban:citedAuthorLabel": "Kiril Miljovski",
+      "urban:classifiedGeographicLabel": "Северна Македонија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-077",
+      "urban:citedAuthorLabel": "Верољуб Трифуновић",
+      "urban:citedPublicationPlaceLabel": "Крагујевац",
+      "urban:citedPublisherLabel": [
+        "Удружење „Крагујевац наш град“",
+        "Установа културе „Кораци“"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-045",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Српска академија наука, Географски институт",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Велика Морава"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-249",
+      "urban:citedAuthorLabel": "Toby Burrows",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-250",
+      "urban:citedAuthorLabel": [
+        "Maayan Zhitomirsky-Geffet",
+        "Yuval Krymolowski"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-177",
+      "urban:citedAuthorLabel": "Jure Ramšak",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Нова Горица"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-043",
+      "urban:citedAuthorLabel": "Igor Vrišer",
+      "urban:classifiedGeographicLabel": "Словенија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-041",
+      "urban:citedAuthorLabel": "Ognjen Čaldarović",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Sociološko društvo Hrvatske",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-093",
+      "urban:citedAuthorLabel": "Милорад Белић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ваљево"
+      ],
+      "urban:mentionedSubjectLabel": "Крушика",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T08"
+      }
+    },
+    {
+      "@id": "rec:record-V05-039",
+      "urban:citedAuthorLabel": [
+        "Александар В. Савић",
+        "Драгослава Родаљевић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Ужице",
+      "urban:citedPublisherLabel": "Историјски архив",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-034",
+      "urban:citedAuthorLabel": "Стеван М. Станковић",
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Нови Сад"
+      ],
+      "urban:citedPublisherLabel": [
+        "Службени гласник",
+        "Православна реч"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-112",
+      "urban:citedAuthorLabel": "Душан Бандић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Етнографски институт САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-086",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Прибој"
+      ],
+      "urban:mentionedSubjectLabel": "Фабрика аутомобила Прибој",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-229",
+      "urban:citedAuthorLabel": "Liliana Iuga",
+      "urban:citedEditorialContributorLabel": [
+        "Eszter B. Gantner",
+        "Corinne Geering",
+        "Paul Vickers"
+      ],
+      "urban:citedPublicationPlaceLabel": "New York",
+      "urban:citedPublisherLabel": "Berghahn Books",
+      "urban:classifiedGeographicLabel": "Румунија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-243",
+      "urban:citedAuthorLabel": "Kinga Pozniak",
+      "urban:citedPublicationPlaceLabel": "Pittsburgh",
+      "urban:citedPublisherLabel": "University of Pittsburgh Press",
+      "urban:classifiedGeographicLabel": [
+        "Пољска",
+        "Нова Хута"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-013",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "западна Србија",
+        "Шумадија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-111",
+      "urban:citedAuthorLabel": "Драгослав Антонијевић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-168",
+      "urban:citedAuthorLabel": [
+        "Omer Hamzić",
+        "Rusmir Djedović"
+      ],
+      "urban:citedEditorialContributorLabel": "Husnija Kamberović",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "Udruženje za modernu historiju/Udruga za modernu povijest",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Лукавац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-234",
+      "urban:citedAuthorLabel": "Krisztina Fehérváry",
+      "urban:citedPublicationPlaceLabel": "Bloomington",
+      "urban:citedPublisherLabel": "Indiana University Press",
+      "urban:classifiedGeographicLabel": "Мађарска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-040",
+      "urban:citedAuthorLabel": "Tomislav Timet",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Jugoslavenska akademija znanosti i umjetnosti",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-161",
+      "urban:citedAuthorLabel": "Danica Stojiljković",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-190",
+      "urban:citedAuthorLabel": [
+        "Đorđe Alfirević",
+        "Sanja Simonović Alfirević"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-132",
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": "Уметничка галерија „Надежда Петровић”",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:mentionedSubjectLabel": "Уметничка галерија „Надежда Петровић”",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-072",
+      "urban:citedAuthorLabel": "Petar Bjelica",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Institut za ekonomiku industrije",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-222",
+      "urban:citedAuthorLabel": "Ildikó Laki",
+      "urban:classifiedGeographicLabel": "Мађарска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-130",
+      "urban:citedAuthorLabel": "Нина Аксић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Етнографски институт САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Нови Пазар"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-227",
+      "urban:citedAuthorLabel": "Matěj Spurný",
+      "urban:citedPublicationPlaceLabel": "Prague",
+      "urban:citedPublisherLabel": "Karolinum Press",
+      "urban:classifiedGeographicLabel": "Чехословачка",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-037",
+      "urban:citedAuthorLabel": "Јован Д. Симијановић",
+      "urban:citedPublicationPlaceLabel": "Лепосавић",
+      "urban:citedPublisherLabel": "Институт за српску културу Приштина",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево / Ранковићево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-062",
+      "urban:citedAuthorLabel": "Amra Čusto",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "UMHIS",
+      "urban:classifiedGeographicLabel": "БиХ",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-008",
+      "urban:citedEditorialContributorLabel": [
+        "Миомир Кораћ",
+        "Стефан Поп-Лазић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "САНУ",
+        "Археолошки институт"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-163",
+      "urban:citedAuthorLabel": "Ljiljana Blagojević",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "Завод за уџбенике",
+        "Архитектонски факултет",
+        "Завод за заштиту споменика културе града Београда"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-272",
+      "urban:citedAuthorLabel": [
+        "Elvys Linhares Pontes",
+        "Luis Adrián Cabrera-Diego",
+        "Jose G. Moreno",
+        "Emanuela Boros",
+        "Ahmed Hamdi",
+        "Antoine Doucet",
+        "Nicolas Sidere",
+        "Mickaël Coustaty"
+      ],
+      "urban:mentionedSubjectLabel": "MELHISSA",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-V05-194",
+      "urban:citedAuthorLabel": "Deana Jovanović",
+      "urban:citedEditorialContributorLabel": [
+        "Tauri Tuvikene",
+        "Wladimir Sgibnev",
+        "Carola S. Neugebauer"
+      ],
+      "urban:citedPublicationPlaceLabel": "London",
+      "urban:citedPublisherLabel": "Routledge",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Хрватска"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-107",
+      "urban:citedAuthorLabel": "Alija Hodžić",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-109",
+      "urban:citedAuthorLabel": "Ивана Добривојевић",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-050",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "западна Србија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-010",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Шумадија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-068",
+      "urban:citedAuthorLabel": [
+        "Igor Duda",
+        "Ana Kladnik"
+      ],
+      "urban:citedEditorialContributorLabel": "Ana Kladnik",
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Palgrave Macmillan",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-023",
+      "urban:citedAuthorLabel": [
+        "Горан Давидовић",
+        "Лела Павловић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": "Међуопштински историјски архив",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V06-003",
+      "urban:citedAuthorLabel": "Предраг Ј. Марковић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Службени лист СРЈ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-122",
+      "urban:citedAuthorLabel": "Драгомир Бонџић",
+      "urban:citedEditorialContributorLabel": [
+        "Александра Илић Рајковић",
+        "Сања Петровић Тодосијевић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": [
+        "Институт за новију историју Србије",
+        "Институт за педагогију и андрагогију Филозофског факултета Универзитета у Београду"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T15"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-065",
+      "urban:citedEditorialContributorLabel": "David Bole",
+      "urban:citedPublicationPlaceLabel": "Ljubljana",
+      "urban:citedPublisherLabel": "Založba ZRC",
+      "urban:classifiedGeographicLabel": [
+        "Словенија",
+        "Велење"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-187",
+      "urban:citedAuthorLabel": "Mario Bara",
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-200",
+      "urban:citedAuthorLabel": "Anita Buhin",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Пула"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-025",
+      "urban:citedAuthorLabel": "Риста М. Симоновић",
+      "urban:citedPublicationPlaceLabel": "Врање",
+      "urban:citedPublisherLabel": [
+        "Историјски архив „31. јануар”",
+        "Град Врање"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Врање"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-071",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Републички завод за статистику",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-075",
+      "urban:citedAuthorLabel": "Ранка Гашић",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-126",
+      "urban:citedEditorialContributorLabel": "Милош Јевтић",
+      "urban:citedPublicationPlaceLabel": [
+        "Ваљево",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "„Милић Ракић“",
+        "Културно-просветна заједница",
+        "Фонд за финансирање културе",
+        "Радио-Београд, Други програм",
+        "Илустрована Политика",
+        "Удружење радио-станица Србије"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-209",
+      "urban:citedAuthorLabel": "Heather D. DeHaan",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-189",
+      "urban:citedAuthorLabel": [
+        "Đorđe Alfirević",
+        "Sanja Simonović Alfirević"
+      ],
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-044",
+      "urban:citedAuthorLabel": "Дејан Д. Антић",
+      "urban:citedPublicationPlaceLabel": [
+        "Лесковац",
+        "Ниш"
+      ],
+      "urban:citedPublisherLabel": [
+        "Народни музеј \"Лесковац\"",
+        "Филозофски факултет"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Лесковац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-277",
+      "urban:citedAuthorLabel": [
+        "Matthias Schlögl",
+        "Jouni Tuominen",
+        "Joonas Kesäniemi",
+        "Petri Leskinen",
+        "Go Sugimoto",
+        "Victor de Boer"
+      ],
+      "urban:classifiedGeographicLabel": "Европа",
+      "urban:mentionedSubjectLabel": "InTaVia Knowledge Graph",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-135",
+      "urban:citedAuthorLabel": "Милош Тимотијевић",
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": "Народни музеј Чачак",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T17"
+      }
+    },
+    {
+      "@id": "rec:record-V05-214",
+      "urban:citedAuthorLabel": "Alan Barenberg",
+      "urban:citedPublicationPlaceLabel": "New Haven",
+      "urban:citedPublisherLabel": "Yale University Press",
+      "urban:classifiedGeographicLabel": [
+        "СССР",
+        "Воркута"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-153",
+      "urban:citedAuthorLabel": "Dennison I. Rusinow",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-127",
+      "urban:citedEditorialContributorLabel": "Светомир Маџаревић",
+      "urban:citedPublicationPlaceLabel": [
+        "Крагујевац",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "Скупштина општине",
+        "Радио-Београд, Други програм",
+        "Илустрована Политика",
+        "Пословна заједница радиодифузних организација Србије"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-073",
+      "urban:citedAuthorLabel": "Миодраг Николић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Савезни завод за статистику",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-094",
+      "urban:citedEditorialContributorLabel": [
+        "Radovan M. Marinković",
+        "Obrad Simović",
+        "Periša Đekić"
+      ],
+      "urban:citedPublicationPlaceLabel": "Lučani",
+      "urban:citedPublisherLabel": "Hemijska industrija „Milan Blagojević”",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Лучани"
+      ],
+      "urban:mentionedSubjectLabel": "Hemijska industrija „Milan Blagojević”",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T08"
+      }
+    },
+    {
+      "@id": "rec:record-V05-082",
+      "urban:citedAuthorLabel": "Станко Бзенић",
+      "urban:citedPublicationPlaceLabel": [
+        "Врњачка Бања",
+        "Трстеник"
+      ],
+      "urban:citedPublisherLabel": [
+        "Интерклима-графика",
+        "Одбор за чување традиције „Прве петолетке“"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Трстеник"
+      ],
+      "urban:mentionedSubjectLabel": "„Прва петолетка“ Трстеник",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-009",
+      "urban:citedAuthorLabel": [
+        "Олга Савић",
+        "Милена Спасовски"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "долина Моравице"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-057",
+      "urban:citedAuthorLabel": "Јелена Гачић Иванов",
+      "urban:citedPublicationPlaceLabel": "Крушевац",
+      "urban:citedPublisherLabel": "Историјски архив „Крушевац“",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крушевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-259",
+      "urban:citedAuthorLabel": "Lukas Klic",
+      "urban:citedEditorialContributorLabel": "Dorit Raines",
+      "urban:citedPublicationPlaceLabel": "Venezia",
+      "urban:citedPublisherLabel": "Edizioni Ca’ Foscari",
+      "urban:mentionedSubjectLabel": "Metapolis",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-063",
+      "urban:citedAuthorLabel": "Бојана Богдановић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Етнографски институт САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ужице (каталошки потврђено)"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-247",
+      "urban:citedAuthorLabel": "Roman Liubavskyi",
+      "urban:classifiedGeographicLabel": [
+        "Украјина",
+        "Харков",
+        "Запорожје"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-048",
+      "urban:citedAuthorLabel": "Драгољуб Б. Милановић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Српско географско друштво",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-054",
+      "urban:citedAuthorLabel": [
+        "Драгица Гатарић",
+        "Бојан Ђерчан"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-043",
+      "urban:citedAuthorLabel": "Небојша Цвејић",
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": "Народни музеј Чачак",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Чачак"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-273",
+      "urban:citedAuthorLabel": [
+        "Selina Galka",
+        "Georg Vogeler"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-V05-173",
+      "urban:citedAuthorLabel": "Никола Б. Ожеговић",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Бањалука"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V10-003",
+      "urban:citedAuthorLabel": "Jennifer Robinson",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-230",
+      "urban:citedAuthorLabel": "Mark Pittaway",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-241",
+      "urban:citedAuthorLabel": "Sonia Hirt",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T21"
+      }
+    },
+    {
+      "@id": "rec:record-V05-192",
+      "urban:citedAuthorLabel": "Lidija Bencetić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V06-002",
+      "urban:citedAuthorLabel": "Дубравка Стојановић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Удружење за друштвену историју",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Београд"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-216",
+      "urban:citedAuthorLabel": "Steven L. Sampson",
+      "urban:citedPublicationPlaceLabel": "Boulder",
+      "urban:citedPublisherLabel": "East European Monographs",
+      "urban:classifiedGeographicLabel": "Румунија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-142",
+      "urban:citedAuthorLabel": "Cvetko Kostić",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Savremena škola",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-105",
+      "urban:citedPublicationPlaceLabel": "Лазаревац",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Колубарски басен"
+      ],
+      "urban:mentionedSubjectLabel": "Рударски басен „Колубара“",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T09"
+      }
+    },
+    {
+      "@id": "rec:record-V05-159",
+      "urban:citedAuthorLabel": "Maja Babić",
+      "urban:citedEditorialContributorLabel": [
+        "Jasna Mariotti",
+        "Kadri Leetmaa"
+      ],
+      "urban:citedPublicationPlaceLabel": "London",
+      "urban:citedPublisherLabel": "Routledge",
+      "urban:classifiedGeographicLabel": [
+        "Северна Македонија",
+        "Скопље"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-017",
+      "urban:citedAuthorLabel": "André Blanc",
+      "urban:classifiedGeographicLabel": "Краљево / Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-027",
+      "urban:citedPublicationPlaceLabel": [
+        "Ваљево",
+        "Београд"
+      ],
+      "urban:citedPublisherLabel": [
+        "Народни музеј",
+        "Институт за новију историју Србије",
+        "Институт за савремену историју"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Ваљево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-089",
+      "urban:citedAuthorLabel": "Chiara Bonfiglioli",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-236",
+      "urban:citedEditorLabel": [
+        "Daniel Baldwin Hess",
+        "Tiit Tammaru"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": [
+        "Естонија",
+        "Летонија",
+        "Литванија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V10-004",
+      "urban:citedAuthorLabel": "Kimberly Elman Zarecor",
+      "urban:classifiedGeographicLabel": "Европа / социјалистички градови",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-010",
+      "urban:citedEditorialContributorLabel": [
+        "Верена Хан",
+        "Радован Самарџић"
+      ],
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:classifiedGeographicLabel": "Балкан",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-003",
+      "urban:citedAuthorLabel": "Anri Lefevr",
+      "urban:citedEditorialContributorLabel": [
+        "Mina Petrović",
+        "Sreten Vujović"
+      ],
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Zavod za udžbenike i nastavna sredstva",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-219",
+      "urban:citedAuthorLabel": "Katherine Lebow",
+      "urban:citedPublicationPlaceLabel": "Ithaca",
+      "urban:citedPublisherLabel": "Cornell University Press",
+      "urban:classifiedGeographicLabel": [
+        "Пољска",
+        "Нова Хута"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-195",
+      "urban:citedAuthorLabel": "Dušica Seferagić",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-125",
+      "urban:citedAuthorLabel": "Ивана Добривојевић Томић",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T15"
+      }
+    },
+    {
+      "@id": "rec:record-V05-049",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Географски институт „Јован Цвијић“ САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "источна Србија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-134",
+      "urban:citedAuthorLabel": "Ивана Јовановић",
+      "urban:citedPublicationPlaceLabel": "Јагодина",
+      "urban:citedPublisherLabel": "Музеј наивне и маргиналне уметности",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Јагодина"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T16"
+      }
+    },
+    {
+      "@id": "rec:record-V05-196",
+      "urban:citedAuthorLabel": "Patrick Hyder Patterson",
+      "urban:citedPublicationPlaceLabel": "Ithaca, NY",
+      "urban:citedPublisherLabel": "Cornell University Press",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-218",
+      "urban:citedAuthorLabel": [
+        "Михаил Груев",
+        "Момчил Методиев"
+      ],
+      "urban:citedPublicationPlaceLabel": "София",
+      "urban:citedPublisherLabel": [
+        "Институт за изследване на близкото минало",
+        "Сиела"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Бугарска",
+        "Димитровград"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-020",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Географски институт",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Алексинац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-007",
+      "urban:citedAuthorLabel": "Милош Тимотијевић",
+      "urban:citedPublicationPlaceLabel": "Чачак",
+      "urban:citedPublisherLabel": "Народни музеј Чачак",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бугарска",
+        "Чачак",
+        "Благоевград"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-270",
+      "urban:citedAuthorLabel": [
+        "Günter Mühlberger",
+        "Louise Seaward",
+        "Melissa Terras",
+        "Sofia Ares Oliveira",
+        "Vicente Bosch",
+        "Maximilian Bryan",
+        "Sebastian Colutto",
+        "Hervé Déjean",
+        "Markus Diem",
+        "Stefan Fiel",
+        "Basilis Gatos",
+        "Albert Greinecker",
+        "Tobias Grüning",
+        "Günter Hackl",
+        "Vili Haukkovaara",
+        "Gerhard Heyer",
+        "Lauri Hirvonen",
+        "Tobias Hodel",
+        "Matti Jokinen",
+        "Philip Kahle",
+        "Mario Kallio",
+        "Frédéric Kaplan",
+        "Florian Kleber",
+        "Roger Labahn",
+        "Eva Maria Lang",
+        "Sören Laube",
+        "Gundram Leifert",
+        "Georgios Louloudis",
+        "Rory McNicholl",
+        "Jean-Luc Meunier",
+        "Johannes Michael",
+        "Elena Mühlbauer",
+        "Nathanael Philipp",
+        "Ioannis Pratikakis",
+        "Joan Puigcerver Pérez",
+        "Hannelore Putz",
+        "George Retsinas",
+        "Verónica Romero",
+        "Robert Sablatnig",
+        "Joan-Andreu Sánchez",
+        "Philip Schofield",
+        "Giorgos Sfikas",
+        "Christian Sieber",
+        "Nikolaos Stamatopoulos",
+        "Tobias Strauß",
+        "Tamara Terbul",
+        "Alejandro H. Toselli",
+        "Berthold Ulreich",
+        "Mauricio Villegas",
+        "Enrique Vidal",
+        "Johanna Walcher",
+        "Max Weidemann",
+        "Herbert Wurster",
+        "Konstantinos Zagoris"
+      ],
+      "urban:mentionedSubjectLabel": "Transkribus",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-V05-155",
+      "urban:citedAuthorLabel": [
+        "Vladimir Kulić",
+        "Maroje Mrduljaš"
+      ],
+      "urban:citedPublicationPlaceLabel": "Berlin",
+      "urban:citedPublisherLabel": "Jovis",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-046",
+      "urban:citedAuthorLabel": "Мирослав Д. Поповић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Српска академија наука, Географски институт",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-124",
+      "urban:citedEditorialContributorLabel": "Драган Бошковић",
+      "urban:citedPublicationPlaceLabel": "Крагујевац",
+      "urban:citedPublisherLabel": "Универзитет у Крагујевцу",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:mentionedSubjectLabel": "Универзитета у Крагујевцу",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T15"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-042",
+      "urban:citedAuthorLabel": "Gojko Bežovan",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Radna zajednica Republičke konferencije Saveza socijalističke omladine Hrvatske",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-244",
+      "urban:citedAuthorLabel": [
+        "Ana Kladnik",
+        "Andreas Ludwig"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Немачка",
+        "Словенија",
+        "Ајзенхитенштат",
+        "Велење"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T22"
+      }
+    },
+    {
+      "@id": "rec:record-V05-238",
+      "urban:citedEditorLabel": "Gregory Andrusz",
+      "urban:citedPublicationPlaceLabel": "Oxford",
+      "urban:citedPublisherLabel": "Blackwell Publishers",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T21"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-039",
+      "urban:citedEditorialContributorLabel": "Stipe Šuvar",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Institut za društvena istraživanja Sveučilišta u Zagrebu",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-115",
+      "urban:citedAuthorLabel": "Rory Archer",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-271",
+      "urban:citedAuthorLabel": [
+        "Maud Ehrmann",
+        "Ahmed Hamdi",
+        "Elvys Linhares Pontes",
+        "Matteo Romanello",
+        "Antoine Doucet"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T25"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-094",
+      "urban:citedAuthorLabel": [
+        "Мирко Грчић",
+        "Иван Раткај"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-211",
+      "urban:citedAuthorLabel": [
+        "Yulia Shaffer",
+        "Žaklina Grgić",
+        "Sonia Hirt"
+      ],
+      "urban:citedEditorialContributorLabel": [
+        "Fernando Carrión Mena",
+        "Sebastián Rodríguez Alvarez"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-232",
+      "urban:citedAuthorLabel": [
+        "Georgiana Bosioc",
+        "Ana M. Drăgoi"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Румунија",
+        "Хунедоара"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-206",
+      "urban:citedEditorLabel": [
+        "David Crowley",
+        "Susan E. Reid"
+      ],
+      "urban:citedPublicationPlaceLabel": [
+        "Oxford",
+        "New York"
+      ],
+      "urban:citedPublisherLabel": "Berg",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-V05-006",
+      "urban:citedAuthorLabel": [
+        "Richard Rodger",
+        "Susanne Rau"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-157",
+      "urban:citedEditorialContributorLabel": [
+        "Martino Stierli",
+        "Vladimir Kulić"
+      ],
+      "urban:citedPublicationPlaceLabel": "New York",
+      "urban:citedPublisherLabel": "Museum of Modern Art",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-265",
+      "urban:citedResourceResponsibilityLabel": "Универзитетска библиотека „Светозар Марковић“",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:mentionedSubjectLabel": "Претражива дигитална библиотека",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-029",
+      "urban:citedAuthorLabel": "Vojislav Đurić",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-061",
+      "urban:citedAuthorLabel": "Мина Петровић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Институт за социолошка истраживања Филозофског факултета",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-024",
+      "urban:citedAuthorLabel": "Мирко Грчић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Институт за архитектуру и урбанизам Србије",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T06"
+      }
+    },
+    {
+      "@id": "rec:record-V05-276",
+      "urban:citedAuthorLabel": [
+        "Julia Noordegraaf",
+        "Marieke van Erp",
+        "Richard Zijdeman",
+        "Mark Raat",
+        "Thunnis van Oort",
+        "Ivo Zandhuis",
+        "Thomas Vermaut",
+        "Hans Mol",
+        "Nicoline van der Sijs",
+        "Kristel Doreleijers",
+        "Vincent Baptist",
+        "Charlotte Vrielink",
+        "Brenda Assendelft",
+        "Claartje Rasterhoff",
+        "Ivan Kisjes"
+      ],
+      "urban:citedEditorialContributorLabel": [
+        "Florian Niebling",
+        "Sander Münster",
+        "Heike Messemer"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cham",
+      "urban:citedPublisherLabel": "Springer",
+      "urban:classifiedGeographicLabel": [
+        "Холандија",
+        "Амстердам"
+      ],
+      "urban:mentionedSubjectLabel": "Amsterdam Time Machine",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-269",
+      "urban:citedAuthorLabel": [
+        "Katja Meden",
+        "Ana Cvek",
+        "Vid Klopčič",
+        "Mihael Ojsteršek",
+        "Matevž Pesek",
+        "Mojca Šorn",
+        "Andrej Pančur"
+      ],
+      "urban:mentionedSubjectLabel": "SIstory 5.0",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-225",
+      "urban:citedAuthorLabel": [
+        "Besnik Aliaj",
+        "Sotir Dhamo"
+      ],
+      "urban:classifiedGeographicLabel": "Албанија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T05"
+      }
+    },
+    {
+      "@id": "rec:record-V05-087",
+      "urban:citedAuthorLabel": "Душан В. Јанићијевић",
+      "urban:citedPublicationPlaceLabel": "Краљево",
+      "urban:citedPublisherLabel": "Магнохром",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Краљево"
+      ],
+      "urban:mentionedSubjectLabel": "Магнохром",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-114",
+      "urban:citedAuthorLabel": [
+        "Милена Спасовски",
+        "Даница Шантић"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V05-207",
+      "urban:citedAuthorLabel": "Vladimir Kulić",
+      "urban:classifiedGeographicLabel": "Источна Европа / компаративно",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-217",
+      "urban:citedAuthorLabel": "Ulf Brunnbauer",
+      "urban:classifiedGeographicLabel": [
+        "Бугарска",
+        "Димитровград"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-170",
+      "urban:citedAuthorLabel": [
+        "Vladimir Bojković",
+        "Jelena Bajić Šestović"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Црна Гора",
+        "Никшић"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-V05-261",
+      "urban:citedResourceResponsibilityLabel": "Center for Urban History of East Central Europe",
+      "urban:classifiedGeographicLabel": [
+        "Украјина",
+        "Лавов"
+      ],
+      "urban:mentionedSubjectLabel": "Lviv Interactive",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-210",
+      "urban:citedAuthorLabel": "Elitza Stanoeva",
+      "urban:citedEditorialContributorLabel": [
+        "Dorothee Brantz",
+        "Gábor Sonkoly"
+      ],
+      "urban:citedPublicationPlaceLabel": "Cambridge",
+      "urban:citedPublisherLabel": "Cambridge University Press",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-011",
+      "urban:citedEditorialContributorLabel": "Верена Хан",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:classifiedGeographicLabel": "Балкан",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-197",
+      "urban:citedAuthorLabel": "Igor Duda",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Srednja Europa",
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T14"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-066",
+      "urban:citedAuthorLabel": "Vladimir Bojković",
+      "urban:classifiedGeographicLabel": [
+        "Црна Гора",
+        "Никшић"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-001",
+      "urban:citedAuthorLabel": "Luis Mamford",
+      "urban:citedPublicationPlaceLabel": [
+        "Zemun",
+        "Novi Beograd"
+      ],
+      "urban:citedPublisherLabel": [
+        "Book",
+        "Marso"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-264",
+      "urban:citedResourceResponsibilityLabel": "Музеј Југославије",
+      "urban:classifiedGeographicLabel": "Југославија",
+      "urban:mentionedSubjectLabel": "Визуелна архива Југославије",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-221",
+      "urban:citedAuthorLabel": "Биляна Раева",
+      "urban:classifiedGeographicLabel": [
+        "Бугарска",
+        "Димитровград"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T20"
+      }
+    },
+    {
+      "@id": "rec:record-V05-102",
+      "urban:citedAuthorLabel": "Војкан Ристић",
+      "urban:citedPublicationPlaceLabel": [
+        "Vranje",
+        "Beograd"
+      ],
+      "urban:citedPublisherLabel": [
+        "Vranje Press Print",
+        "Dobar naslov"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Врање"
+      ],
+      "urban:mentionedSubjectLabel": "Simpo",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-067",
+      "urban:citedAuthorLabel": "Goran Musić",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Прибој"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-014",
+      "urban:citedAuthorLabel": "Branislav Đ. Kojić",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Izdavačko-informativni centar studenata",
+      "urban:classifiedGeographicLabel": "Балкан",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-278",
+      "urban:citedAuthorLabel": "Miloš Timotijević",
+      "urban:classifiedGeographicLabel": "Југоисточна Европа",
+      "urban:mentionedSubjectLabel": "Local Modernity and Symbolic Power in Southeast Europe",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-V05-248",
+      "urban:citedAuthorLabel": [
+        "Anna Siebold",
+        "Matteo Valleriani"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T23"
+      }
+    },
+    {
+      "@id": "rec:record-V05-203",
+      "urban:citedAuthorLabel": "Tanja Petrović",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "централна Србија"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T13"
+      }
+    },
+    {
+      "@id": "rec:record-V05-083",
+      "urban:citedPublicationPlaceLabel": "Svetozarevo",
+      "urban:citedPublisherLabel": "Industrija kablova „Moša Pijade“",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Светозарево / Јагодина"
+      ],
+      "urban:mentionedSubjectLabel": "Industrija kablova „Moša Pijade“",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-251",
+      "urban:citedAuthorLabel": [
+        "Oleksandra Bruns",
+        "Jörg Waitelonis",
+        "Jeff Z. Pan",
+        "Harald Sack"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T24"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-056",
+      "urban:citedAuthorLabel": "Jack C. Fisher",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V05-263",
+      "urban:citedResourceResponsibilityLabel": "Centre for Advanced Studies Southeast Europe, University of Rijeka",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Ријека"
+      ],
+      "urban:mentionedSubjectLabel": "Rijeka in Flux",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T26"
+      }
+    },
+    {
+      "@id": "rec:record-V05-108",
+      "urban:citedAuthorLabel": "Ивана Добривојевић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Институт за савремену историју",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T10"
+      }
+    },
+    {
+      "@id": "rec:record-V10-002",
+      "urban:citedAuthorLabel": "Antoni Porayski-Pomsta",
+      "urban:classifiedGeographicLabel": "Источна Европа / Евроазија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T01"
+      }
+    },
+    {
+      "@id": "rec:record-V05-047",
+      "urban:citedAuthorLabel": "Олга Савић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Географски институт САНУ",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крушевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    },
+    {
+      "@id": "rec:record-V05-185",
+      "urban:citedAuthorLabel": "Saša Vejzagić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Чаковец"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T12"
+      }
+    },
+    {
+      "@id": "rec:record-V06-001",
+      "urban:citedAuthorLabel": "Божидар Зарковић",
+      "urban:citedPublicationPlaceLabel": "Косовска Митровица",
+      "urban:citedPublisherLabel": "Филозофски факултет у Приштини",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T02"
+      }
+    },
+    {
+      "@id": "rec:record-V05-100",
+      "urban:citedAuthorLabel": "Deana Jovanović",
+      "urban:citedPublicationPlaceLabel": "Ithaca, NY",
+      "urban:citedPublisherLabel": "Cornell University Press",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Бор"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-140",
+      "urban:citedEditorialContributorLabel": [
+        "Marino Manin",
+        "Lidija Bencetić"
+      ],
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Hrvatski institut za povijest",
+      "urban:classifiedGeographicLabel": "Хрватска",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-079",
+      "urban:citedAuthorLabel": "Denis Bećirović",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Тузланска област"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-091",
+      "urban:citedAuthorLabel": "Александар Стаматовић",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Војноиздавачки завод",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T08"
+      }
+    },
+    {
+      "@id": "rec:record-V05-090",
+      "urban:citedAuthorLabel": "Omer Pezo",
+      "urban:citedPublicationPlaceLabel": "Beograd",
+      "urban:citedPublisherLabel": "Vojnoizdavački zavod",
+      "urban:classifiedGeographicLabel": "Југославија / постјугословенски простор",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T08"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-050",
+      "urban:citedAuthorLabel": "Dušica Seferagić",
+      "urban:citedPublicationPlaceLabel": "Zagreb",
+      "urban:citedPublisherLabel": "Sociološko društvo Hrvatske",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-031",
+      "urban:citedEditorialContributorLabel": "Боривоје Радић",
+      "urban:citedPublicationPlaceLabel": [
+        "Београд",
+        "Крагујевац"
+      ],
+      "urban:citedPublisherLabel": [
+        "Службени гласник",
+        "Град Крагујевац"
+      ],
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Крагујевац"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T03"
+      }
+    },
+    {
+      "@id": "rec:record-V05-110",
+      "urban:citedAuthorLabel": "Dušica Seferagić",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Хрватска"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-V05-088",
+      "urban:citedPublicationPlaceLabel": "Београд",
+      "urban:citedPublisherLabel": "Експорт прес",
+      "urban:classifiedGeographicLabel": [
+        "Србија",
+        "Шабац"
+      ],
+      "urban:mentionedSubjectLabel": "Hemijska industrija „Zorka” Šabac",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T07"
+      }
+    },
+    {
+      "@id": "rec:record-V05-191",
+      "urban:citedAuthorLabel": "Lidija Bencetić",
+      "urban:classifiedGeographicLabel": [
+        "Хрватска",
+        "Загреб"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T11"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-095",
+      "urban:citedAuthorLabel": [
+        "Danica Djurkin",
+        "Marija Antić",
+        "Aljoša Budović"
+      ],
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T21"
+      }
+    },
+    {
+      "@id": "rec:record-V05-166",
+      "urban:citedAuthorLabel": "Aida Ličina Ramić",
+      "urban:citedPublicationPlaceLabel": "Sarajevo",
+      "urban:citedPublisherLabel": "Univerzitet u Sarajevu — Institut za historiju",
+      "urban:classifiedGeographicLabel": [
+        "БиХ",
+        "Сарајево"
+      ],
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T19"
+      }
+    },
+    {
+      "@id": "rec:record-BIB-030",
+      "urban:citedAuthorLabel": "Јован Илић",
+      "urban:classifiedGeographicLabel": "Србија",
+      "urban:primaryTopic": {
+        "@id": "rec:topic-T04"
+      }
+    }
+  ]
+}

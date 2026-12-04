@@ -1,0 +1,85 @@
+{
+  "id": "KG-URBAN-001",
+  "version": "1.0-rc1",
+  "status": "approved_for_website_publication",
+  "counts": {
+    "records": 343,
+    "topics": 26,
+    "statements": 1870,
+    "graph_triples": 43947,
+    "index_triples": 1870
+  },
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4357,
+      "sha256": "3c9f6af40c5549e8af6221efda8f029952962280f2cea843a98e6e336b88caea"
+    },
+    {
+      "path": "bibliography.csv",
+      "bytes": 124542,
+      "sha256": "84e2357d39d734163b1eb5e970875f9222c4f6e45d016c10da8e5afb8f4016f2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7478,
+      "sha256": "1e6fc29ee9a9968f0ec57c9032e591a62928641dd1642578891f5eb74de51c66"
+    },
+    {
+      "path": "predicate_dictionary.csv",
+      "bytes": 1870,
+      "sha256": "36e21c2dbdb3db9bca2c8dfdfbc6759bb041a06623964cbfb315992b833406bb"
+    },
+    {
+      "path": "theme_vocabulary.csv",
+      "bytes": 5062,
+      "sha256": "a4cef51302d7df50982adc732a081b8b0bf982e618cb09cf7d7bd92f75507ef7"
+    },
+    {
+      "path": "urban-knowledge-graph.jsonld",
+      "bytes": 2836361,
+      "sha256": "6363126eb3f244f645688fc75352baee8f556d5463034b4c5578f666f8bf5b7c"
+    },
+    {
+      "path": "urban-knowledge-graph.ttl",
+      "bytes": 2463674,
+      "sha256": "e8762d357ad602aae366caecd5a866733daf8bdd3e0a8d60579dba84b7c9796f"
+    },
+    {
+      "path": "urban-search-index.jsonld",
+      "bytes": 128380,
+      "sha256": "31dbf01498fb9fd689f8d28b5e0237c0d1b683ccd82dbe1ced83ab2a16d70d1b"
+    },
+    {
+      "path": "urban-search-index.ttl",
+      "bytes": 96921,
+      "sha256": "91b280864a4c38e99c511a76563dbe8f91731c263c80099875b126db94ae84eb"
+    },
+    {
+      "path": "urban_entities.csv",
+      "bytes": 131610,
+      "sha256": "a02a23743b8882dc00740189bc008fee0e3c113327fcd0bdac967e6d301088f0"
+    },
+    {
+      "path": "urban_relations.csv",
+      "bytes": 1153201,
+      "sha256": "332acfeb400392a269cc675033bc2c7fc55d6322cce8573ce4c3adbaeb82f86a"
+    }
+  ],
+  "licence_policy": {
+    "status": "approved",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "original bibliographic processing, thematic classification and data structure only, subject to author rights",
+    "notice": {
+      "sr-Cyrl": "Оригинална библиографска обрада, тематска класификација и структура података доступне су под лиценцом Creative Commons Attribution 4.0 International (CC BY 4.0), у обиму у којем аутор има право њиховог лиценцирања. Подаци преузети из других извора задржавају применљиве услове коришћења и права трећих лица. Лиценца не обухвата пуне текстове публикација, фотографије и илустрације трећих лица.",
+      "en-GB": "The original bibliographic processing, thematic classification and data structure are available under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence, to the extent that the author has the right to license them. Data obtained from other sources remain subject to applicable terms of use and third-party rights. The licence does not cover full texts of publications, photographs or illustrations belonging to third parties."
+    },
+    "public_scope_approved": true
+  },
+  "validation_policy": {
+    "formal_shacl": "deferred_with_author_approval",
+    "independent_programmatic_checks": "passed",
+    "dataverse_release": false
+  }
+}
