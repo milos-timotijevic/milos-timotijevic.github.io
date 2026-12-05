@@ -1,100 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="sr-Cyrl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Граф знања и дигитална видљивост / Knowledge Graph and Digital Visibility</title>
-  <meta name="robots" content="index, follow">
-  <meta name="description" content="Улазна страница истраживачког графа знања која повезује тематске кластере, приступне стране публикација, ентитете, историјске изворе, отворене податке и трајне научне идентификаторе.">
-  <link rel="canonical" href="https://milos-timotijevic.github.io/knowledge-graph/">
-  <link rel="alternate" type="application/ld+json" href="https://milos-timotijevic.github.io/data/knowledge-graph.jsonld" title="Machine-readable knowledge graph">
-  <link rel="alternate" type="application/ld+json" href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" title="Machine-readable entity and relation graph">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Истраживачки граф знања / Research Knowledge Graph</title>
+<meta content="index, follow" name="robots"/>
+<meta content="Истраживачка инфраструктура за повезивање научних публикација, тематских кластера, историјских ентитета и засебних скупова података о Србији и југоисточној Европи." name="description"/>
+<link href="https://milos-timotijevic.github.io/knowledge-graph/" rel="canonical"/>
+<link href="https://milos-timotijevic.github.io/data/knowledge-graph.jsonld" rel="alternate" title="Machine-readable knowledge graph" type="application/ld+json"/>
+<link href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" rel="alternate" title="Machine-readable entity and relation graph" type="application/ld+json"/>
+<meta content="Истраживачки граф знања" property="og:title"/>
+<meta content="Истраживачка инфраструктура за повезивање научних публикација, тематских кластера, историјских ентитета и засебних скупова података о Србији и југоисточној Европи." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://milos-timotijevic.github.io/knowledge-graph/" property="og:url"/>
+<meta content="Miloš Timotijević — Academic Profile and Knowledge Graph" property="og:site_name"/>
+<meta content="sr_RS" property="og:locale"/>
+<meta content="en_GB" property="og:locale:alternate"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Research Knowledge Graph" name="twitter:title"/>
+<meta content="Research themes, historical entities and relations, specialised datasets and scholarly identifiers." name="twitter:description"/>
 
-  <meta property="og:title" content="Граф знања и дигитална видљивост">
-  <meta property="og:description" content="Истраживачка мапа која повезује тематске кластере, публикације, ентитете, изворе, отворене податке и трајне идентификаторе.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://milos-timotijevic.github.io/knowledge-graph/">
-  <meta property="og:site_name" content="Miloš Timotijević — Academic Profile and Knowledge Graph">
-  <meta property="og:locale" content="sr_RS">
-  <meta property="og:locale:alternate" content="en_GB">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Knowledge Graph and Digital Visibility">
-  <meta name="twitter:description" content="Research clusters, publication landing pages, entity relations, open data and persistent scholarly identifiers.">
-
-  <style>
-    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.6; max-width: 980px; margin: 40px auto; padding: 0 24px; color: #222; background: #fff; }
-    h1, h2, h3, h4 { line-height: 1.25; color: #111; }
-    h1 { font-size: 2.05em; margin-bottom: 0.2em; }
-    h2 { margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 0.25em; }
-    h3 { margin-top: 1.35em; font-size: 1.13em; }
-    a { color: #0645ad; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    p { margin: 0.75em 0; }
-    ul li { margin-bottom: 0.65em; }
-    .subtitle { font-size: 1.08em; margin-bottom: 1.5em; color: #444; }
-    .intro, .note, .identifier-box, .visibility-box { background: #f8f8f8; border-left: 4px solid #bbb; padding: 1em; margin: 1.5em 0 2em 0; }
-    .intro p, .note p, .identifier-box p, .visibility-box p { margin: 0.35em 0; }
-    .cluster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 1em; margin-top: 1em; }
-    .cluster-card { background: #fbfbfb; border: 1px solid #e2e2e2; padding: 1em; }
-    .cluster-card h3 { margin-top: 0; }
-    .cluster-card p { margin: 0.45em 0; }
-    .links { display: block; margin-top: 0.5em; font-size: 0.96em; }
-    .architecture { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9em; margin-top: 1em; }
-    .step { background: #fbfbfb; border: 1px solid #e0e0e0; padding: 0.9em; }
-    .step strong { display: block; margin-bottom: 0.25em; }
-    .graph-wrap { overflow-x: auto; margin: 1.2em 0 2em; border: 1px solid #ddd; background: #fafafa; padding: 0.5em; }
-    svg.knowledge-map { width: 100%; min-width: 900px; height: auto; display: block; }
-    svg.knowledge-map .node rect { fill: #fff; stroke: #777; stroke-width: 1.4; }
-    svg.knowledge-map .main-node rect { fill: #f1f1f1; stroke: #555; stroke-width: 1.5; }
-    svg.knowledge-map .framework-node rect { fill: #f7f7f7; stroke: #666; stroke-width: 1.4; }
-    svg.knowledge-map .cluster-node rect { fill: #fff; }
-    svg.knowledge-map .data-node rect { fill: #f7f7f7; stroke: #666; stroke-width: 1.4; }
-    svg.knowledge-map text { font-family: Georgia, "Times New Roman", serif; fill: #222; font-size: 14px; }
-    svg.knowledge-map .node-small { fill: #555; font-size: 11px; }
-    svg.knowledge-map .edge { stroke: #999; stroke-width: 1.4; }
-    svg.knowledge-map .edge-light { stroke: #bbb; stroke-width: 1; stroke-dasharray: 4 3; }
-    .keywords { color: #333; }
-    .back-link { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1em; }
-    .small-note { color: #555; font-size: 0.96em; }
-    .route-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85em; margin-top: 1em; }
-    .route-card { border: 1px solid #d6d6d6; background: #f4f4f4; padding: 0.9em 1em; }
-    .route-card h3 { margin: 0 0 0.35em; font-size: 1.04em; }
-    .route-card p { margin: 0.25em 0; color: #444; font-size: 0.95em; }
-    .technical-notes { margin-top: 2em; }
-    .technical-notes > h2 { margin-bottom: 0.75em; }
-    details.technical-note { border-top: 1px solid #ddd; padding: 0.8em 0; }
-    details.technical-note:last-child { border-bottom: 1px solid #ddd; }
-    details.technical-note summary { cursor: pointer; color: #111; font-weight: bold; }
-    details.technical-note[open] summary { margin-bottom: 0.75em; }
-    @media (max-width: 680px) {
-      body { margin: 0 auto; padding: 24px 18px; font-size: 16px; }
-      h1 { font-size: 1.7em; }
-      .route-grid, .cluster-grid, .architecture { grid-template-columns: 1fr; }
-      .route-card, .cluster-card { padding: 0.85em; }
-      .graph-wrap { margin-right: -18px; padding-right: 18px; }
-    }
-  </style>
-  <style>
-    .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 1000; padding: .55rem .75rem; border: 2px solid #0645ad; color: #fff; background: #0645ad; }
-    .skip-link:focus { top: 1rem; color: #fff; }
-  </style>
-
-  <script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page",
       "@type": "CollectionPage",
-      "name": "Граф знања и дигитална видљивост",
-      "alternateName": "Knowledge Graph and Digital Visibility",
+      "name": "Истраживачки граф знања",
+      "alternateName": "Research Knowledge Graph",
       "url": "https://milos-timotijevic.github.io/knowledge-graph/",
       "inLanguage": [
         "sr-Cyrl",
         "en-GB"
       ],
-      "description": "Улазна страница истраживачког графа знања која повезује тематске кластере, приступне стране публикација, ентитетски слој, историјске изворе, отворене податке и трајне научне идентификаторе.",
+      "description": "Истраживачка инфраструктура за повезивање научних публикација, тематских кластера, историјских ентитета и засебних скупова података о Србији и југоисточној Европи.",
       "author": {
         "@id": "https://www.wikidata.org/wiki/Q112514230"
       },
@@ -163,10 +105,28 @@
         },
         {
           "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
         }
       ],
-      "keywords": "knowledge graph, entity graph, digital visibility, research clusters, landing pages, people, institutions, places, historical sources, relations, data provenance, Wikidata, DOI, ORCID, Zenodo, OpenAlex, Google Scholar, scholarly visibility, machine readability, Miloš Timotijević, local modernity, symbolic power",
-      "dateModified": "2026-10-11"
+      "keywords": "knowledge graph, entity graph, digital visibility, research clusters, landing pages, people, institutions, places, historical sources, relations, data provenance, Wikidata, DOI, ORCID, Zenodo, OpenAlex, Google Scholar, scholarly visibility, machine readability, Miloš Timotijević, local modernity, symbolic power, digital humanities, research data, historiography of socialist cities, source-based datasets",
+      "dateModified": "2026-12-05"
     },
     {
       "@id": "https://www.wikidata.org/wiki/Q112514230",
@@ -189,11 +149,7 @@
 }
 </script>
 
-<style>
-.site-skip-link{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;background:#fff;color:#0645ad;padding:.5rem;z-index:9999}
-.site-skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;overflow:visible;outline:2px solid currentColor}
-</style>
-<meta name="DC.relation" content="https://doi.org/10.7910/DVN/LYPAQH"/>
+<meta content="https://doi.org/10.7910/DVN/LYPAQH" name="DC.relation">
 <script type="application/ld+json">
 {
   "@context": {
@@ -260,437 +216,353 @@
   ]
 }
 </script>
-</head>
+</meta><style>
+:root{--ink:#182c39;--muted:#52636e;--border:#d6dfe4;--accent:#174880;--soft:#f5f7f8;--rule:#658794}*{box-sizing:border-box}body{max-width:1100px;margin:0 auto;padding:30px 24px 60px;font:17px/1.58 Georgia,'Times New Roman',serif;color:var(--ink);background:#fff}a{color:var(--accent);text-underline-offset:.16em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}h1,h2,h3{line-height:1.24}h1{font-size:2.35rem;margin:.55rem 0 .1rem}h2{font-size:1.5rem;margin:2.1rem 0 .75rem;padding-bottom:.4rem;border-bottom:1px solid var(--border)}h3{font-size:1.16rem;margin:0 0 .3rem}p{margin:.65rem 0}.sub,small,.en{color:var(--muted)}.sub{margin:0 0 1.1rem;font-size:1.15rem}.en{font-size:.94rem}.nav,.topnav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:.7rem 0}.nav{border-block:1px solid var(--border)}.topnav{font-size:.91rem}.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:1.2rem 0}.resource{border:1px solid var(--border);border-top:3px solid var(--rule);padding:16px;background:#fafbfc;min-width:0;overflow-wrap:anywhere}.resource h3 a{text-decoration:none}.resource h3 a:hover{text-decoration:underline}.resource small{display:block;line-height:1.3}.resource p{font-size:.94rem}.panel{border-left:3px solid var(--rule);background:var(--soft);padding:12px 17px;margin:1rem 0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:1.4rem 0}.stat{border:1px solid var(--border);padding:12px;background:#fafafa}.stat strong{display:block;font:700 1.4rem/1.2 system-ui,sans-serif}.stat small{display:block}.downloads{margin:.8rem 0;border-top:1px solid var(--border)}.download-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--border);align-items:start}.download-row small{display:block}.formats{display:flex;flex-wrap:wrap;gap:6px 13px;justify-content:flex-end;overflow-wrap:anywhere}.formats a{font-size:.94rem}details{border:1px solid var(--border);padding:12px 16px;margin:1rem 0;background:#fafbfc}summary{cursor:pointer;font-weight:bold}code{font-size:.88em;overflow-wrap:anywhere}.foot{margin-top:2rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--border);padding-top:.7rem}.skip{position:absolute;left:-10000px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px;z-index:10}@media(max-width:800px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){body{font-size:16px;padding:18px 16px 40px}h1{font-size:1.9rem}.resource-grid,.download-row{grid-template-columns:1fr}.formats{justify-content:flex-start}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.route-grid,.cluster-grid,.architecture,.infra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:1rem 0}.route-card,.cluster-card,.step,.infra-card{border:1px solid var(--border);border-top:3px solid var(--rule);padding:16px;background:#fafbfc;min-width:0;overflow-wrap:anywhere}.route-card p,.infra-card p{font-size:.94rem}.framework,.identifier-box,.visibility-box,.intro,.note{border-left:3px solid var(--rule);background:var(--soft);padding:14px 18px;margin:1rem 0}.small-note,.subtitle{color:var(--muted)}.graph-wrap{border:1px solid var(--border);padding:12px;margin:1rem 0}.knowledge-map{width:100%;height:auto;display:block}.knowledge-map rect{fill:#f5f7f8;stroke:#658794;stroke-width:1.4}.knowledge-map text{fill:#182c39;font-family:Georgia,serif;font-size:15px}.knowledge-map .minor{font-size:12px}.knowledge-map path{fill:none;stroke:#658794;stroke-width:1.5}.knowledge-map a:focus rect,.knowledge-map a:hover rect{stroke:#174880;stroke-width:3;fill:#e8eff3}.map-mobile{display:none}.back-link{border-top:1px solid var(--border);padding-top:1rem}.technical-note summary{color:var(--accent)}.links{overflow-wrap:anywhere}@media(max-width:680px){.route-grid,.cluster-grid,.architecture,.infra-grid{grid-template-columns:1fr}.graph-wrap{display:none}.map-mobile{display:block}.framework{padding:12px}}
+.legacy-map{overflow-x:auto;border:1px solid var(--border);padding:8px}.legacy-svg{display:block;width:100%;min-width:900px;height:auto}.legacy-svg rect{fill:#fff;stroke:#777;stroke-width:1.4}.legacy-svg text{fill:#182c39;font-size:14px;font-family:Georgia,serif}.legacy-svg .node-small{font-size:11px}.legacy-svg .edge,.legacy-svg .edge-light{stroke:#999;stroke-width:1.4}.legacy-svg .edge-light{stroke-dasharray:4 3}.legacy-svg a:focus rect{stroke:#174880;stroke-width:3}@media(max-width:680px){.legacy-map{display:none}}</style></head>
 <body id="top">
-<a class="site-skip-link" href="#main-content">Прескочи на главни садржај / Skip to main content</a>
+<a class="skip" href="#main-content">Прескочи на главни садржај / Skip to main content</a>
 
-<a class="skip-link" href="https://milos-timotijevic.github.io/knowledge-graph/#main-content">Пређи на главни садржај / Skip to main content</a>
-<main id="main-content">
+<main id="main-content"><header><nav aria-label="Навигација сајта" class="topnav"><a href="../index.html">← Главна страна / <span lang="en-GB">Home</span></a><a href="../data/">Истраживачки подаци / <span lang="en-GB">Research Data</span></a><a href="method.html">Методологија / <span lang="en-GB">Methodology</span></a><a href="about-digital-humanities-project.html">О пројекту / <span lang="en-GB">About the Project</span></a></nav><h1>Истраживачки граф знања</h1><p class="sub" lang="en-GB">Research Knowledge Graph</p></header><nav aria-label="Навигација странице" class="nav"><a href="#why-this-map-matters">О графу / <span lang="en-GB">Overview</span></a><a href="#choose-research-route">Кластери / <span lang="en-GB">Clusters</span></a><a href="#research-infrastructure">Инфраструктура / <span lang="en-GB">Infrastructure</span></a><a href="#visual-map">Мапа / <span lang="en-GB">Map</span></a><a href="#technical-notes-title">Методологија / <span lang="en-GB">Methodology</span></a><a href="#core-identifiers">Идентификатори / <span lang="en-GB">Identifiers</span></a></nav><section aria-labelledby="why-this-map-matters" class="reader-entry"><h2 id="why-this-map-matters">О истраживачком графу / <span lang="en-GB">About the Research Graph</span></h2><p>Истраживачки граф знања настао је у оквиру историографских и интердисциплинарних истраживања локалне модерности, симболичке моћи и друштвених промена у Србији и југоисточној Европи.</p><p class="en" lang="en-GB">The research knowledge graph grew out of historiographical and interdisciplinary studies of local modernity, symbolic power and social change in Serbia and Southeast Europe.</p><p>Повезивањем научних публикација, истраживачких тема, историјских личности, установа, места и извора, граф омогућава сагледавање резултата различитих истраживања као повезане целине. Његова сврха није само систематизација постојећих научних сазнања, већ и стварање услова за упоредне анализе, уочавање истраживачких проблема и постављање нових питања.</p><p class="en" lang="en-GB">By linking scholarly publications, research themes, historical persons, institutions, places and sources, the graph brings findings from different studies into a connected research context. It supports the organisation of existing knowledge, comparative analysis and the formulation of new research questions.</p><p>Граф обухвата тематске и ентитетско-релационе податке, док се посебни библиографски, тематски и изворни скупови развијају у оквиру заједничке истраживачке инфраструктуре. Машински читљиви формати и трајни научни идентификатори омогућавају повезивање са другим дигиталним научним ресурсима.</p><p class="en" lang="en-GB">The graph comprises thematic, entity and relation data. Separate bibliographic, thematic and source-based datasets are developed within the same research infrastructure. Machine-readable formats and persistent scholarly identifiers support links with other digital research resources.</p></section><section class="framework">
+<h2>Кровни истраживачки оквир / Main Research Framework</h2>
+<div class="visibility-box">
+<p>Кровни истраживачки оквир објашњава заједничку истраживачку логику графа: локално као аналитичку перспективу, симболичку моћ и јавне употребе прошлости.</p>
+<p><em lang="en-GB">The main research framework explains the shared research logic of the graph: the local as an analytical perspective, symbolic power and public uses of the past.</em></p>
+<p><a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html">Локална модерност и симболичка моћ у југоисточној Европи / Local Modernity and Symbolic Power in Southeast Europe</a></p>
+<p><strong>Wikidata item:</strong> <a href="https://www.wikidata.org/wiki/Q139501155">Q139501155</a></p>
+</div>
+</section><section aria-labelledby="choose-research-route">
+<h2 id="choose-research-route">Истраживачки кластери / <span lang="en-GB">Research Clusters</span></h2>
+<p>Изаберите један од седам тематских кластера.</p>
+<p lang="en-GB">Choose one of the seven thematic clusters.</p>
+<div class="route-grid">
 
-<p><a href="https://milos-timotijevic.github.io/index.html">← Назад на главну страну / Back to main page</a></p>
-
-<h1>Граф знања и дигитална видљивост</h1>
-<p><strong>Knowledge Graph and Digital Visibility</strong></p>
-<p class="subtitle">Истраживачка мапа, приступне стране, отворени подаци и системи научне видљивости<br>
-<em lang="en-GB">Research Map, Landing Pages, Open Data and Scholarly Visibility Systems</em></p>
-
-  <p>
-    <a href="https://milos-timotijevic.github.io/knowledge-graph/method.html">Метод / Method</a> — како је изграђен граф знања, како се повезују публикације, кластери, идентификатори и спољни системи.<br>
-    <span lang="en-GB">How the knowledge graph is built and how publications, clusters, identifiers and external systems are connected.</span><br>
-    <a href="https://milos-timotijevic.github.io/data/">Подаци / Data</a> · <a href="https://milos-timotijevic.github.io/data/entities/">Ентитети и односи — подаци / Entities and Relations — Data</a>
-  </p>
-
-
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading" style="margin:1.3rem 0;padding:1rem;border:1px solid #d6d6d6;background:#f8f8f8;overflow-wrap:anywhere">
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак и локална модерност / <span lang="en-GB">Čačak and Local Modernity</span></a></h3>
+<p>Град као студија случаја модернизације, власти, простора и идентитета.</p>
+<p lang="en-GB">The town as a case study of modernization, power, space and identity.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Политички ритуали / <span lang="en-GB">Political Rituals</span></a></h3>
+<p>Јавне церемоније, симболи, лојалност и легитимација власти.</p>
+<p lang="en-GB">Public ceremonies, symbols, loyalty and the legitimation of power.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Национална идеологија / <span lang="en-GB">National Ideology</span></a></h3>
+<p>Политичка мисао, интелектуалне расправе и спорна наслеђа.</p>
+<p lang="en-GB">Political thought, intellectual debates and contested legacies.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Рат, пропаганда и памћење / <span lang="en-GB">War, Propaganda and Memory</span></a></h3>
+<p>Рат, окупација, идеолошки сукоби и култура сећања.</p>
+<p lang="en-GB">War, occupation, ideological conflict and memory culture.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Култура и симболичка репрезентација / <span lang="en-GB">Culture and Symbolic Representation</span></a></h3>
+<p>Култура, национализам, јавни симболи и локални идентитети.</p>
+<p lang="en-GB">Culture, nationalism, public symbols and local identities.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Наслеђе, музеји и јавна историја / <span lang="en-GB">Heritage, Museums and Public History</span></a></h3>
+<p>Музејска пракса, баштинска интерпретација и јавни наративи.</p>
+<p lang="en-GB">Museum practice, heritage interpretation and public narratives.</p>
+</article>
+<article class="route-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Религијски живот / <span lang="en-GB">Religious Life</span></a></h3>
+<p>Религиозност, секуларизација, сакрални простори и друштвене праксе.</p>
+<p lang="en-GB">Religiosity, secularization, sacred spaces and social practices.</p>
+</article>
+</div>
+</section><section id="research-infrastructure"><h2>Истраживачка инфраструктура / <span lang="en-GB">Research Infrastructure</span></h2><p>Ентитетски слој и засебни истраживачки скупови имају различите функције. Заједничка инфраструктура не подразумева њихово спајање у једну RDF мрежу.</p><p class="en" lang="en-GB">The entity layer and specialised datasets serve different purposes. Shared infrastructure does not imply that they have been merged into a single RDF graph.</p><div class="infra-grid"><section aria-labelledby="entity-layer-heading" class="infra-card">
+<h3 id="entity-layer-heading">Ентитетски слој / <span lang="en-GB">Entity Layer</span></h3>
+<article class="cluster-card">
+<h3><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Ентитетски граф истраживачког корпуса / <span lang="en-GB">Entity Graph of the Research Corpus</span></a></h3>
+<p>Тематски кластери показују истраживачке проблеме који повезују публикације. Ентитетски слој показује конкретне личности, установе, места и историјске изворе који се појављују у радовима, као и проверљиве односе међу њима.</p>
+<p lang="en-GB">The thematic clusters show the research problems that connect publications. The entity layer identifies the people, institutions, places and historical sources appearing in the works, together with verifiable relations among them.</p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Отвори ентитетски граф / Open the Entity Graph</a><br/>
+<a href="https://milos-timotijevic.github.io/data/entities/">Подаци ентитетског слоја / Entity-layer Data</a><br/>
+<a href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" type="application/ld+json">entity-graph.jsonld</a></p>
+</article>
+</section><article class="infra-card"><h3><a href="../data/urban/">Историографија социјалистичких градова</a></h3><small lang="en-GB">Historiography of Socialist Cities</small><p>Компаративна литература о урбанизацији, индустријализацији и друштвеним променама.</p><p class="en" lang="en-GB">Comparative literature on urbanisation, industrialisation and social change.</p></article><article class="infra-card"><h3><a href="../data/1901/">Историјски спискови из 1901.</a></h3><small lang="en-GB">Historical Lists, 1901</small><p>Документовани спискови одликовања, сенатора и посланика.</p><p class="en" lang="en-GB">Source-attested lists of awards, senators and deputies.</p></article><article class="infra-card"><h3><a href="../data/heritage/ovcar-kablar-2024/">Иконографски и именски регистри</a></h3><small lang="en-GB">Iconographic and Name Indexes</small><p>Регистри манастира Овчарско-кабларске клисуре.</p><p class="en" lang="en-GB">Indexes of the monasteries of the Ovčar-Kablar Gorge.</p></article></div><p><a href="../data/">Целокупан каталог истраживачких података / <span lang="en-GB">Full research data catalogue</span></a></p></section><section aria-labelledby="harvard-dataverse-heading" class="panel" id="harvard-dataverse-release">
 <h2 id="harvard-dataverse-heading">Академско издање графа знања / Published Dataset</h2>
 <p>Прво академско издање графа знања објављено је 27. новембра 2026. у Harvard Dataverse. Издање обухвата свих седам истраживачких кластера и 143 везе публикација са кластерима. Оно представља селективан, фиксиран корпус, а не целокупан живи граф на овом сајту.</p>
 <p lang="en-GB">The first academic data release was published on 27 November 2026 in Harvard Dataverse. The release covers all seven research clusters and 143 publication-to-cluster links. It is a fixed, selective release, not the entire evolving website graph.</p>
 <p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
 <p>Издање података / Data release: 1.0 · CC BY 4.0 (оригинални подаци / original data) · MIT (оригинални код / original code).</p>
-</section>
-<section aria-labelledby="choose-research-route">
-  <h2 id="choose-research-route">Изаберите истраживачки пут / <span lang="en-GB">Choose a Research Route</span></h2>
-  <p>Крените од кровног оквира или непосредно од једног од седам тематских кластера.</p>
-  <p lang="en-GB">Begin with the main framework or go directly to one of the seven thematic clusters.</p>
-  <div class="route-grid">
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html">Кровни истраживачки оквир / <span lang="en-GB">Main Research Framework</span></a></h3>
-      <p>Локална модерност и симболичка моћ у југоисточној Европи.</p>
-      <p lang="en-GB">Local Modernity and Symbolic Power in Southeast Europe.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак и локална модерност / <span lang="en-GB">Čačak and Local Modernity</span></a></h3>
-      <p>Град као студија случаја модернизације, власти, простора и идентитета.</p>
-      <p lang="en-GB">The town as a case study of modernization, power, space and identity.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Политички ритуали / <span lang="en-GB">Political Rituals</span></a></h3>
-      <p>Јавне церемоније, симболи, лојалност и легитимација власти.</p>
-      <p lang="en-GB">Public ceremonies, symbols, loyalty and the legitimation of power.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Национална идеологија / <span lang="en-GB">National Ideology</span></a></h3>
-      <p>Политичка мисао, интелектуалне расправе и спорна наслеђа.</p>
-      <p lang="en-GB">Political thought, intellectual debates and contested legacies.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Рат, пропаганда и памћење / <span lang="en-GB">War, Propaganda and Memory</span></a></h3>
-      <p>Рат, окупација, идеолошки сукоби и култура сећања.</p>
-      <p lang="en-GB">War, occupation, ideological conflict and memory culture.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Култура и симболичка репрезентација / <span lang="en-GB">Culture and Symbolic Representation</span></a></h3>
-      <p>Култура, национализам, јавни симболи и локални идентитети.</p>
-      <p lang="en-GB">Culture, nationalism, public symbols and local identities.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Наслеђе, музеји и јавна историја / <span lang="en-GB">Heritage, Museums and Public History</span></a></h3>
-      <p>Музејска пракса, баштинска интерпретација и јавни наративи.</p>
-      <p lang="en-GB">Museum practice, heritage interpretation and public narratives.</p>
-    </article>
-    <article class="route-card">
-      <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Религијски живот / <span lang="en-GB">Religious Life</span></a></h3>
-      <p>Религиозност, секуларизација, сакрални простори и друштвене праксе.</p>
-      <p lang="en-GB">Religiosity, secularization, sacred spaces and social practices.</p>
-    </article>
-  </div>
-</section>
-
-  <section class="reader-entry" aria-labelledby="why-this-map-matters">
-  <h2 id="why-this-map-matters">Зашто ова мапа постоји? / Why This Map Matters</h2>
-
-<p>
-  Ова мапа је направљена за читаоца који жели да разуме како се један истраживачки корпус може читати као повезана целина. Она не полази од појединачних библиографских јединица, већ од тема које их повезују: града, модерности, власти, рата, националне идеологије, културе, музеја, религије и памћења.
-</p>
-
-<p lang="en-GB">
-  This map is intended for readers who want to understand how a research corpus can be read as a connected whole. It does not begin with individual bibliographic units, but with the themes that connect them: the city, modernity, power, war, national ideology, culture, museums, religion and memory.
-</p>
-
-<p>
-  До графа се може доћи и кроз основна истраживачка питања: како један град показује процесе модернизације; како јавне свечаности и симболи обликују политичку лојалност; како рат постаје спорно наслеђе; како култура, музеји, споменици и сакрални простори утичу на јавну слику прошлости.
-</p>
-
-<p lang="en-GB">
-  The graph can also be approached through basic research questions: how one town reveals processes of modernization; how public ceremonies and symbols shape political loyalty; how war becomes contested heritage; and how culture, museums, monuments and sacred spaces influence public images of the past.
-</p>
-</section>
-
-<section class="technical-notes" aria-labelledby="technical-notes-title">
-<h2 id="technical-notes-title">Техничка и методолошка објашњења / <span lang="en-GB">Technical and Methodological Notes</span></h2>
-
-<details class="technical-note">
-  <summary>Шта је овај граф? / <span lang="en-GB">What Is This Graph?</span></summary>
-  <p>Ова страница није кровни истраживачки есеј, већ улазна мапа графа знања. Она показује како су кровни оквир, тематски кластери, приступне стране публикација и спољни идентификатори повезани у јединствен систем.</p>
-  <p><em>This page is not the main research essay, but the entry map of the knowledge graph. It shows how the main framework, thematic clusters, publication landing pages and external identifiers are connected within a single system.</em></p>
-  <p>Граф овде није само визуелни дијаграм, већ структурисана семантичка мрежа веза између публикација, истраживачких кластера, приступних страна и спољних идентификатора.</p>
-  <p><em>The graph is not only a visual diagram, but a structured semantic network of relations between publications, research clusters, landing pages and external identifiers.</em></p>
-  <p>За читаоца, граф функционише као истраживачка мапа. За дигиталне системе, он функционише као мрежа повезаних идентификатора: Wikidata ставки, DOI записа, ORCID профила, репозиторијума, библиотечких каталога и агрегатора.</p>
-  <p><em>For readers, the graph functions as a research map. For digital systems, it functions as a network of linked identifiers: Wikidata items, DOI records, ORCID, repositories, library catalogues and aggregators.</em></p>
-</details>
-
-  <p>За сажет преглед целог пројекта дигиталне хуманистике погледајте
-  <a href="https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html">О овом пројекту дигиталне хуманистике / <span lang="en-GB">About this Digital Humanities Project</span></a>.</p>
-
-<details class="technical-note">
-  <summary>Истраживачка функција графа / <span lang="en-GB">Scholarly Function of the Graph</span></summary>
-  <p>Граф показује да публикације нису изоловани библиографски записи, већ делови повезане истраживачке мреже. Кроз тематске кластере види се како се радови групишу око локалне модерности, симболичке моћи, рата, националне идеологије, културне репрезентације, музејске јавне историје и религијских пракси.</p>
-  <p><em>The graph shows that publications are not isolated bibliographic records, but parts of a connected research network. Through thematic clusters, it becomes visible how works are grouped around local modernity, symbolic power, war, national ideology, cultural representation, museum-based public history and religious practices.</em></p>
-</details>
-
-<details class="technical-note" id="how-to-read">
-  <summary>Како читати овај граф / <span lang="en-GB">How to Read This Graph</span></summary>
-  <ol class="reading-path" aria-label="Како читати граф знања">
-    <li>
-      <span class="reading-path-title">Главна страница графа</span>
-      <span class="reading-path-description">Објашњава систем, дигиталну видљивост и начин читања.</span>
-      <span class="reading-path-en" lang="en-GB">Main graph page: explains the system, digital visibility and reading path.</span>
-    </li>
-    <li>
-      <span class="reading-path-title">Кровни оквир</span>
-      <span class="reading-path-description">Даје главну истраживачку логику корпуса.</span>
-      <span class="reading-path-en" lang="en-GB">Main framework: provides the research logic of the corpus.</span>
-    </li>
-    <li>
-      <span class="reading-path-title">Седам кластера</span>
-      <span class="reading-path-description">Организују радове по истраживачким пољима.</span>
-      <span class="reading-path-en" lang="en-GB">Seven clusters: organize works by research fields.</span>
-    </li>
-    <li>
-      <span class="reading-path-title">Приступне стране</span>
-      <span class="reading-path-description">Повезују радове са DOI, Wikidata, Zenodo и каталозима.</span>
-      <span class="reading-path-en" lang="en-GB">Landing pages: connect works with DOI, Wikidata, Zenodo and catalogues.</span>
-    </li>
-    <li>
-      <span class="reading-path-title">Спољни системи</span>
-      <span class="reading-path-description">ORCID, Wikidata, Zenodo, OpenAlex, Google Scholar и библиотечки каталози.</span>
-      <span class="reading-path-en" lang="en-GB">External systems: ORCID, Wikidata, Zenodo, OpenAlex, Google Scholar and library catalogues.</span>
-    </li>
-  </ol>
-</details>
-</section>
-
-<section aria-labelledby="entity-layer-heading">
-  <h2 id="entity-layer-heading">Ентитетски слој / <span lang="en-GB">Entity Layer</span></h2>
-  <article class="cluster-card">
-    <h3><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Ентитетски граф истраживачког корпуса / <span lang="en-GB">Entity Graph of the Research Corpus</span></a></h3>
-    <p>Тематски кластери показују истраживачке проблеме који повезују публикације. Ентитетски слој показује конкретне личности, установе, места и историјске изворе који се појављују у радовима, као и проверљиве односе међу њима.</p>
-    <p lang="en-GB">The thematic clusters show the research problems that connect publications. The entity layer identifies the people, institutions, places and historical sources appearing in the works, together with verifiable relations among them.</p>
-    <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Отвори ентитетски граф / Open the Entity Graph</a><br>
-    <a href="https://milos-timotijevic.github.io/data/entities/">Подаци ентитетског слоја / Entity-layer Data</a><br>
-    <a href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" type="application/ld+json">entity-graph.jsonld</a></p>
-  </article>
-</section>
-
-<section>
-  <h2>Визуелна мапа графа / Visual Map of the Graph</h2>
-  <p class="small-note">Превуците водоравно на ужем екрану / <span lang="en-GB">Swipe horizontally on a narrow screen.</span></p>
-  <p class="small-note">Ова схема приказује основну архитектуру графа: улазну страницу, кровни истраживачки оквир, тематске кластере, приступне стране публикација, ентитетски граф и спољне идентификаторе.</p>
-  <p class="small-note"><em>This diagram shows the basic architecture of the graph: the entry page, the main research framework, thematic clusters, publication landing pages, the entity graph and external identifiers.</em></p>
-  <div class="graph-wrap" role="img" aria-label="Визуелна мапа графа знања са кровним оквиром, седам кластера, ентитетским графом и спољним идентификаторима.">
-    <svg class="knowledge-map" viewBox="0 0 950 810" xmlns="http://www.w3.org/2000/svg">
-      <line x1="475" y1="95" x2="475" y2="165" class="edge" />
-      <line x1="475" y1="640" x2="475" y2="665" class="edge" />
-      <line x1="475" y1="735" x2="475" y2="750" class="edge" />
-
-      <a href="https://milos-timotijevic.github.io/knowledge-graph/#top"><g class="node main-node" tabindex="0">
-        <rect x="300" y="35" width="350" height="70" rx="14" />
-        <text x="475" y="65" text-anchor="middle">Граф знања и дигитална видљивост</text>
-        <text x="475" y="86" text-anchor="middle" class="node-small">Knowledge Graph and Digital Visibility</text>
-      </g></a>
-
-      <a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html"><g class="node framework-node" tabindex="0">
-        <rect x="290" y="165" width="370" height="80" rx="14" />
-        <text x="475" y="198" text-anchor="middle">Кровни истраживачки оквир</text>
-        <text x="475" y="220" text-anchor="middle" class="node-small">Local Modernity and Symbolic Power</text>
-      </g></a>
-
-      <line x1="475" y1="235" x2="105" y2="275" class="edge" />
-<line x1="475" y1="235" x2="305" y2="275" class="edge" />
-<line x1="475" y1="235" x2="505" y2="275" class="edge" />
-<line x1="475" y1="235" x2="705" y2="275" class="edge" />
-<line x1="475" y1="235" x2="205" y2="395" class="edge" />
-<line x1="475" y1="235" x2="455" y2="395" class="edge" />
-<line x1="475" y1="235" x2="705" y2="395" class="edge" />
-<line x1="105" y1="355" x2="475" y2="560" class="edge-light" />
-<line x1="305" y1="355" x2="475" y2="560" class="edge-light" />
-<line x1="505" y1="355" x2="475" y2="560" class="edge-light" />
-<line x1="705" y1="355" x2="475" y2="560" class="edge-light" />
-<line x1="205" y1="475" x2="475" y2="560" class="edge-light" />
-<line x1="455" y1="475" x2="475" y2="560" class="edge-light" />
-<line x1="705" y1="475" x2="475" y2="560" class="edge-light" />
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html"><g class="node cluster-node" tabindex="0">
-      <rect x="30" y="285" width="150" height="60" rx="12" />
-      <text x="105" y="311" text-anchor="middle">Чачак</text>
-      <text x="105" y="331" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html"><g class="node cluster-node" tabindex="0">
-      <rect x="230" y="285" width="150" height="60" rx="12" />
-      <text x="305" y="311" text-anchor="middle">Ритуали</text>
-      <text x="305" y="331" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html"><g class="node cluster-node" tabindex="0">
-      <rect x="430" y="285" width="150" height="60" rx="12" />
-      <text x="505" y="311" text-anchor="middle">Идеологија</text>
-      <text x="505" y="331" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html"><g class="node cluster-node" tabindex="0">
-      <rect x="630" y="285" width="150" height="60" rx="12" />
-      <text x="705" y="311" text-anchor="middle">Рат</text>
-      <text x="705" y="331" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html"><g class="node cluster-node" tabindex="0">
-      <rect x="130" y="405" width="150" height="60" rx="12" />
-      <text x="205" y="431" text-anchor="middle">Култура</text>
-      <text x="205" y="451" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html"><g class="node cluster-node" tabindex="0">
-      <rect x="380" y="405" width="150" height="60" rx="12" />
-      <text x="455" y="431" text-anchor="middle">Наслеђе</text>
-      <text x="455" y="451" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-<a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html"><g class="node cluster-node" tabindex="0">
-      <rect x="630" y="405" width="150" height="60" rx="12" />
-      <text x="705" y="431" text-anchor="middle">Религија</text>
-      <text x="705" y="451" text-anchor="middle" class="node-small">кластер / cluster</text>
-    </g></a>
-
-<a href="https://milos-timotijevic.github.io/index.html#selected-works"><g class="node data-node" tabindex="0">
-  <rect x="275" y="560" width="400" height="80" rx="14" />
-  <text x="475" y="592" text-anchor="middle">Приступне стране публикација</text>
-  <text x="475" y="614" text-anchor="middle" class="node-small">Publication landing pages</text>
+</section><section id="visual-map"><h2>Визуелна мапа графа / <span lang="en-GB">Visual Map of the Graph</span></h2><p>Схема приказује организацију ресурса и навигационе везе, а не нове RDF исказе.</p><p class="en" lang="en-GB">The diagram shows the organisation of resources and navigation links, not new RDF statements.</p><div class="graph-wrap"><svg aria-labelledby="map-title map-desc" class="knowledge-map" viewbox="0 0 800 500" xmlns="http://www.w3.org/2000/svg"><title id="map-title">Архитектура истраживачког графа / Research graph architecture</title><desc id="map-desc">Две гране: концептуални оквир и засебни скупови података. Two branches: conceptual framework and specialised datasets.</desc><path d="M400 62 V80 H202 V100 M400 80 H598 V100 M202 165 V205 M202 270 V310 M598 165 V205 M202 375 V400 H400 V420 M598 375 V400 H400"></path><a aria-label="Истраживачки граф знања / Research Knowledge Graph" href="#top"><rect height="52" rx="7" width="400" x="200" y="10"></rect><text text-anchor="middle" x="400.0" y="34.0">Истраживачки граф знања</text><text class="minor" text-anchor="middle" x="400.0" y="52.0">Research Knowledge Graph</text></a><a aria-label="Кровни научни оквир / Local Modernity and Symbolic Power" href="research/local-modernity-symbolic-power.html"><rect height="65" rx="7" width="365" x="20" y="100"></rect><text text-anchor="middle" x="202.5" y="130.5">Кровни научни оквир</text><text class="minor" text-anchor="middle" x="202.5" y="148.5">Local Modernity and Symbolic Power</text></a><a aria-label="Засебни истраживачки скупови / Specialised research datasets" href="#research-infrastructure"><rect height="65" rx="7" width="365" x="415" y="100"></rect><text text-anchor="middle" x="597.5" y="130.5">Засебни истраживачки скупови</text><text class="minor" text-anchor="middle" x="597.5" y="148.5">Specialised research datasets</text></a><a aria-label="Седам истраживачких кластера / Seven research clusters" href="#choose-research-route"><rect height="65" rx="7" width="365" x="20" y="205"></rect><text text-anchor="middle" x="202.5" y="235.5">Седам истраживачких кластера</text><text class="minor" text-anchor="middle" x="202.5" y="253.5">Seven research clusters</text></a><a aria-label="Публикације и ентитети / Publications and entities" href="entities/"><rect height="65" rx="7" width="365" x="20" y="310"></rect><text text-anchor="middle" x="202.5" y="340.5">Публикације и ентитети</text><text class="minor" text-anchor="middle" x="202.5" y="358.5">Publications and entities</text></a><a aria-label="Историографија градова / Historiography of Socialist Cities" href="../data/urban/"><rect height="50" rx="7" width="365" x="415" y="205"></rect><text text-anchor="middle" x="597.5" y="228.0">Историографија градова</text><text class="minor" text-anchor="middle" x="597.5" y="246.0">Historiography of Socialist Cities</text></a><a aria-label="Историјски спискови / Historical Lists, 1901" href="../data/1901/"><rect height="50" rx="7" width="365" x="415" y="265"></rect><text text-anchor="middle" x="597.5" y="288.0">Историјски спискови</text><text class="minor" text-anchor="middle" x="597.5" y="306.0">Historical Lists, 1901</text></a><a aria-label="Иконографски и именски регистри / Iconographic and Name Indexes" href="../data/heritage/ovcar-kablar-2024/"><rect height="50" rx="7" width="365" x="415" y="325"></rect><text text-anchor="middle" x="597.5" y="348.0">Иконографски и именски регистри</text><text class="minor" text-anchor="middle" x="597.5" y="366.0">Iconographic and Name Indexes</text></a><a aria-label="Заједничка дигитална инфраструктура / Data catalogue · methodology · identifiers" href="../data/"><rect height="65" rx="7" width="600" x="100" y="420"></rect><text text-anchor="middle" x="400.0" y="450.5">Заједничка дигитална инфраструктура</text><text class="minor" text-anchor="middle" x="400.0" y="468.5">Data catalogue · methodology · identifiers</text></a></svg></div><div aria-label="Текстуална мапа / Text map" class="map-mobile"><ol><li><a href="research/local-modernity-symbolic-power.html">Кровни оквир / Main framework</a> → <a href="#choose-research-route">Седам кластера / Seven clusters</a> → <a href="entities/">Ентитети / Entities</a></li><li><a href="#research-infrastructure">Засебни скупови / Specialised datasets</a> → <a href="../data/">Каталог података / Data catalogue</a></li></ol></div><details><summary>Детаљна мапа тематског слоја и текстуални опис / <span lang="en-GB">Detailed thematic map and text alternative</span></summary><div aria-label="Визуелна мапа графа знања са кровним оквиром, седам кластера, ентитетским графом и спољним идентификаторима." class="legacy-map">
+<svg class="legacy-svg" viewbox="0 0 950 810" xmlns="http://www.w3.org/2000/svg">
+<line class="edge" x1="475" x2="475" y1="95" y2="165"></line>
+<line class="edge" x1="475" x2="475" y1="640" y2="665"></line>
+<line class="edge" x1="475" x2="475" y1="735" y2="750"></line>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/#top"><g class="node main-node" tabindex="0">
+<rect height="70" rx="14" width="350" x="300" y="35"></rect>
+<text text-anchor="middle" x="475" y="65">Истраживачки граф знања</text>
+<text class="node-small" text-anchor="middle" x="475" y="86">Research Knowledge Graph</text>
 </g></a>
-
-      <a href="https://milos-timotijevic.github.io/knowledge-graph/entities/"><g class="node data-node" tabindex="0">
-        <rect x="275" y="665" width="400" height="70" rx="14" />
-        <text x="475" y="694" text-anchor="middle">Ентитетски граф истраживачког корпуса</text>
-        <text x="475" y="716" text-anchor="middle" class="node-small">Entity Graph · people · institutions · places · sources · relations</text>
-      </g></a>
-
-      <a href="https://milos-timotijevic.github.io/knowledge-graph/#core-identifiers"><g class="node data-node" tabindex="0">
-        <rect x="245" y="750" width="460" height="55" rx="14" />
-        <text x="475" y="781" text-anchor="middle">Wikidata · DOI · ORCID · Zenodo · OpenAlex · каталози</text>
-      </g></a>
-    </svg>
-  </div>
-  <div class="graph-map-alt" role="note" aria-label="Текстуални опис визуелне мапе графа">
-    <p><strong>Текстуални опис визуелне мапе:</strong> граф полази од главне странице „Граф знања и дигитална видљивост”, затим води ка кровном истраживачком оквиру „Локална модерност и симболичка моћ у југоисточној Европи”, одатле ка седам тематских кластера и приступним странама публикација. Ентитетски граф повезује публикације са личностима, установама, местима и историјским изворима, док спољни идентификатори омогућавају повезивање са другим научним системима.</p>
-    <p lang="en-GB"><strong>Textual description of the visual map:</strong> the graph starts from the main page “Knowledge Graph and Digital Visibility”, then leads to the main research framework “Local Modernity and Symbolic Power in Southeast Europe”, seven thematic clusters and publication landing pages. The entity graph connects publications with people, institutions, places and historical sources, while external identifiers provide links to other scholarly systems.</p>
-    <ul>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html">Кровни истраживачки оквир / Main Research Framework</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак као студија случаја локалне модерности / Čačak as a Case Study of Local Modernity in Southeast Europe</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Политички ритуали и симболичка политика у модерној Србији / Political Rituals and Symbolic Politics in Modern Serbia</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Национална идеологија и интелектуалне расправе / National Ideology and Intellectual Debates</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Рат, пропаганда и култура сећања / War, Propaganda and Memory</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Култура, национализам и симболичка репрезентација / Culture, Nationalism and Symbolic Representation</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Културно наслеђе, музеји и јавна историја / Cultural Heritage, Museums and Public History</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Религијски живот и друштвене праксе / Religious Life and Social Practices</a></li>
-      <li><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Ентитетски граф истраживачког корпуса / Entity Graph of the Research Corpus</a></li>
-    </ul>
-  </div>
-</section>
-
-<section>
-  <h2>Кровни истраживачки оквир / Main Research Framework</h2>
-  <div class="visibility-box">
-    <p>Кровни истраживачки оквир објашњава заједничку истраживачку логику графа: локално као аналитичку перспективу, симболичку моћ и јавне употребе прошлости.</p>
-    <p><em>The main research framework explains the shared research logic of the graph: the local as an analytical perspective, symbolic power and public uses of the past.</em></p>
-    <p><a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html">Локална модерност и симболичка моћ у југоисточној Европи / Local Modernity and Symbolic Power in Southeast Europe</a></p>
-    <p><strong>Wikidata item:</strong> <a href="https://www.wikidata.org/wiki/Q139501155">Q139501155</a></p>
-  </div>
-</section>
-
-<section>
-  <h2>Главни истраживачки кластери / Main Research Clusters</h2>
-  <p>Ово је навигациона мапа истраживачких кластера, а не потпуна библиографија. Детаљни спискови радова, Wikidata везе, тематске поделе и предлози цитирања налазе се на посебним страницама сваког кластера.</p>
-  <p><em>This is a navigation map of research clusters, not a complete bibliography. Detailed lists of works, Wikidata links, thematic divisions and suggested citations are provided on the separate pages for each cluster.</em></p>
-
-  <div class="cluster-grid">
-    <article class="cluster-card">
-      <h3>Чачак као студија случаја локалне модерности<br><em>Čačak as a Case Study of Local Modernity in Southeast Europe</em></h3>
-      <p>Чачак као аналитичко поље за проучавање урбане трансформације, локалне власти, индустријализације, јавног простора, свакодневице, спорта, културе сећања и производње локалног идентитета.</p>
-      <p><em>Čačak as an analytical field for studying urban transformation, local government, industrialization, public space, everyday life, sport, memory culture and the production of local identity.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139413866">Wikidata item: Q139413866</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Политички ритуали и симболичка политика у модерној Србији<br><em>Political Rituals and Symbolic Politics in Modern Serbia</em></h3>
-      <p>Јавне церемоније, владарске посете, династичка репрезентација, одликовања, култови и меморијални ритуали као облици јавног наступа власти, политичке лојалности и симболичке легитимације.</p>
-      <p><em>Public ceremonies, royal visits, dynastic representation, decorations, cults and memorial rituals as forms of public performance of power, political loyalty and symbolic legitimation.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139413904">Wikidata item: Q139413904</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Национална идеологија и интелектуалне расправе<br><em>National Ideology and Intellectual Debates</em></h3>
-      <p>Политичка мисао, национална идеја, грађанска интелигенција, црквена јавност, соколство, културни национализам, политичке биографије и јавне полемике о спорним наслеђима.</p>
-      <p><em>Political thought, national ideology, civic intelligentsia, church public discourse, the Sokol movement, cultural nationalism, political biographies and public polemics over contested legacies.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139569355">Wikidata item: Q139569355</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Рат, пропаганда и култура сећања<br><em>War, Propaganda and Memory</em></h3>
-      <p>Други светски рат као војни сукоб, окупациони поредак, идеолошки расцеп, пропагандно поље и спорно место колективног памћења.</p>
-      <p><em>The Second World War as military conflict, occupation order, ideological rupture, field of propaganda and contested site of collective memory.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139569742">Wikidata item: Q139569742</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Култура, национализам и симболичка репрезентација<br><em>Culture, Nationalism and Symbolic Representation</em></h3>
-      <p>Култура као поље производње јавних симбола, националних представа, локалних идентитета и културног ауторитета.</p>
-      <p><em>Culture as a field of producing public symbols, national representations, local identities and cultural authority.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139569852">Wikidata item: Q139569852</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Културно наслеђе, музеји и јавна историја<br><em>Cultural Heritage, Museums and Public History</em></h3>
-      <p>Музејска пракса, баштинска интерпретација и јавна историја као процеси превођења стручног знања у изложбе, каталоге, водиче, сталне поставке, споменице и јавне наративе.</p>
-      <p><em>Museum practice, heritage interpretation and public history as processes of translating scholarly knowledge into exhibitions, catalogues, guidebooks, permanent displays, memorial books and public narratives.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139570560">Wikidata item: Q139570560</a></p>
-    </article>
-    <article class="cluster-card">
-      <h3>Религијски живот и друштвене праксе<br><em>Religious Life and Social Practices</em></h3>
-      <p>Религијски живот као свакодневна и друштвена пракса: религиозност, секуларизација, сакрални простори, локалне праксе, приватно памћење, црквена јавност и однос традиције и модерности.</p>
-      <p><em>Religious life as an everyday and social practice: religiosity, secularization, sacred spaces, local practices, private memory, church public discourse and the relationship between tradition and modernity.</em></p>
-      <p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Детаљније о овом кластеру / More about this cluster</a><br>
-      <a href="https://www.wikidata.org/wiki/Q139570614">Wikidata item: Q139570614</a></p>
-    </article>
-  </div>
-</section>
-
-  <section class="related-box" aria-labelledby="broader-professional-public-work">
-  <h2 id="broader-professional-public-work">Шири професионални и јавни рад / Broader Professional and Public Work</h2>
-
-  <p>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html"><g class="node framework-node" tabindex="0">
+<rect height="80" rx="14" width="370" x="290" y="165"></rect>
+<text text-anchor="middle" x="475" y="198">Кровни истраживачки оквир</text>
+<text class="node-small" text-anchor="middle" x="475" y="220">Local Modernity and Symbolic Power</text>
+</g></a>
+<line class="edge" x1="475" x2="105" y1="235" y2="275"></line>
+<line class="edge" x1="475" x2="305" y1="235" y2="275"></line>
+<line class="edge" x1="475" x2="505" y1="235" y2="275"></line>
+<line class="edge" x1="475" x2="705" y1="235" y2="275"></line>
+<line class="edge" x1="475" x2="205" y1="235" y2="395"></line>
+<line class="edge" x1="475" x2="455" y1="235" y2="395"></line>
+<line class="edge" x1="475" x2="705" y1="235" y2="395"></line>
+<line class="edge-light" x1="105" x2="475" y1="355" y2="560"></line>
+<line class="edge-light" x1="305" x2="475" y1="355" y2="560"></line>
+<line class="edge-light" x1="505" x2="475" y1="355" y2="560"></line>
+<line class="edge-light" x1="705" x2="475" y1="355" y2="560"></line>
+<line class="edge-light" x1="205" x2="475" y1="475" y2="560"></line>
+<line class="edge-light" x1="455" x2="475" y1="475" y2="560"></line>
+<line class="edge-light" x1="705" x2="475" y1="475" y2="560"></line>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="30" y="285"></rect>
+<text text-anchor="middle" x="105" y="311">Чачак</text>
+<text class="node-small" text-anchor="middle" x="105" y="331">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="230" y="285"></rect>
+<text text-anchor="middle" x="305" y="311">Ритуали</text>
+<text class="node-small" text-anchor="middle" x="305" y="331">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="430" y="285"></rect>
+<text text-anchor="middle" x="505" y="311">Идеологија</text>
+<text class="node-small" text-anchor="middle" x="505" y="331">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="630" y="285"></rect>
+<text text-anchor="middle" x="705" y="311">Рат</text>
+<text class="node-small" text-anchor="middle" x="705" y="331">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="130" y="405"></rect>
+<text text-anchor="middle" x="205" y="431">Култура</text>
+<text class="node-small" text-anchor="middle" x="205" y="451">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="380" y="405"></rect>
+<text text-anchor="middle" x="455" y="431">Наслеђе</text>
+<text class="node-small" text-anchor="middle" x="455" y="451">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html"><g class="node cluster-node" tabindex="0">
+<rect height="60" rx="12" width="150" x="630" y="405"></rect>
+<text text-anchor="middle" x="705" y="431">Религија</text>
+<text class="node-small" text-anchor="middle" x="705" y="451">кластер / cluster</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/index.html#selected-works"><g class="node data-node" tabindex="0">
+<rect height="80" rx="14" width="400" x="275" y="560"></rect>
+<text text-anchor="middle" x="475" y="592">Приступне стране публикација</text>
+<text class="node-small" text-anchor="middle" x="475" y="614">Publication landing pages</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/entities/"><g class="node data-node" tabindex="0">
+<rect height="70" rx="14" width="400" x="275" y="665"></rect>
+<text text-anchor="middle" x="475" y="694">Ентитетски граф истраживачког корпуса</text>
+<text class="node-small" text-anchor="middle" x="475" y="716">Entity Graph · people · institutions · places · sources · relations</text>
+</g></a>
+<a href="https://milos-timotijevic.github.io/knowledge-graph/#core-identifiers"><g class="node data-node" tabindex="0">
+<rect height="55" rx="14" width="460" x="245" y="750"></rect>
+<text text-anchor="middle" x="475" y="781">Wikidata · DOI · ORCID · Zenodo · OpenAlex · каталози</text>
+</g></a>
+</svg>
+</div><div aria-label="Текстуални опис визуелне мапе графа" class="graph-map-alt" role="note">
+<p><strong>Текстуални опис визуелне мапе:</strong> граф полази од главне странице „Граф знања и дигитална видљивост”, затим води ка кровном истраживачком оквиру „Локална модерност и симболичка моћ у југоисточној Европи”, одатле ка седам тематских кластера и приступним странама публикација. Ентитетски граф повезује публикације са личностима, установама, местима и историјским изворима, док спољни идентификатори омогућавају повезивање са другим научним системима.</p>
+<p lang="en-GB"><strong>Textual description of the visual map:</strong> the graph starts from the main page “Knowledge Graph and Digital Visibility”, then leads to the main research framework “Local Modernity and Symbolic Power in Southeast Europe”, seven thematic clusters and publication landing pages. The entity graph connects publications with people, institutions, places and historical sources, while external identifiers provide links to other scholarly systems.</p>
+<ul>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html">Кровни истраживачки оквир / Main Research Framework</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Чачак као студија случаја локалне модерности / Čačak as a Case Study of Local Modernity in Southeast Europe</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Политички ритуали и симболичка политика у модерној Србији / Political Rituals and Symbolic Politics in Modern Serbia</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Национална идеологија и интелектуалне расправе / National Ideology and Intellectual Debates</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Рат, пропаганда и култура сећања / War, Propaganda and Memory</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Култура, национализам и симболичка репрезентација / Culture, Nationalism and Symbolic Representation</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Културно наслеђе, музеји и јавна историја / Cultural Heritage, Museums and Public History</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Религијски живот и друштвене праксе / Religious Life and Social Practices</a></li>
+<li><a href="https://milos-timotijevic.github.io/knowledge-graph/entities/">Ентитетски граф истраживачког корпуса / Entity Graph of the Research Corpus</a></li>
+</ul>
+</div></details></section><details><summary>Детаљни описи кластера / Detailed cluster descriptions</summary><section>
+<h2>Главни истраживачки кластери / Main Research Clusters</h2>
+<p>Ово је навигациона мапа истраживачких кластера, а не потпуна библиографија. Детаљни спискови радова, Wikidata везе, тематске поделе и предлози цитирања налазе се на посебним страницама сваког кластера.</p>
+<p><em lang="en-GB">This is a navigation map of research clusters, not a complete bibliography. Detailed lists of works, Wikidata links, thematic divisions and suggested citations are provided on the separate pages for each cluster.</em></p>
+<div class="cluster-grid">
+<article class="cluster-card">
+<h3>Чачак као студија случаја локалне модерности<br/><em lang="en-GB">Čačak as a Case Study of Local Modernity in Southeast Europe</em></h3>
+<p>Чачак као аналитичко поље за проучавање урбане трансформације, локалне власти, индустријализације, јавног простора, свакодневице, спорта, културе сећања и производње локалног идентитета.</p>
+<p><em lang="en-GB">Čačak as an analytical field for studying urban transformation, local government, industrialization, public space, everyday life, sport, memory culture and the production of local identity.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139413866">Wikidata item: Q139413866</a></p>
+</article>
+<article class="cluster-card">
+<h3>Политички ритуали и симболичка политика у модерној Србији<br/><em lang="en-GB">Political Rituals and Symbolic Politics in Modern Serbia</em></h3>
+<p>Јавне церемоније, владарске посете, династичка репрезентација, одликовања, култови и меморијални ритуали као облици јавног наступа власти, политичке лојалности и симболичке легитимације.</p>
+<p><em lang="en-GB">Public ceremonies, royal visits, dynastic representation, decorations, cults and memorial rituals as forms of public performance of power, political loyalty and symbolic legitimation.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139413904">Wikidata item: Q139413904</a></p>
+</article>
+<article class="cluster-card">
+<h3>Национална идеологија и интелектуалне расправе<br/><em lang="en-GB">National Ideology and Intellectual Debates</em></h3>
+<p>Политичка мисао, национална идеја, грађанска интелигенција, црквена јавност, соколство, културни национализам, политичке биографије и јавне полемике о спорним наслеђима.</p>
+<p><em lang="en-GB">Political thought, national ideology, civic intelligentsia, church public discourse, the Sokol movement, cultural nationalism, political biographies and public polemics over contested legacies.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139569355">Wikidata item: Q139569355</a></p>
+</article>
+<article class="cluster-card">
+<h3>Рат, пропаганда и култура сећања<br/><em lang="en-GB">War, Propaganda and Memory</em></h3>
+<p>Други светски рат као војни сукоб, окупациони поредак, идеолошки расцеп, пропагандно поље и спорно место колективног памћења.</p>
+<p><em lang="en-GB">The Second World War as military conflict, occupation order, ideological rupture, field of propaganda and contested site of collective memory.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139569742">Wikidata item: Q139569742</a></p>
+</article>
+<article class="cluster-card">
+<h3>Култура, национализам и симболичка репрезентација<br/><em lang="en-GB">Culture, Nationalism and Symbolic Representation</em></h3>
+<p>Култура као поље производње јавних симбола, националних представа, локалних идентитета и културног ауторитета.</p>
+<p><em lang="en-GB">Culture as a field of producing public symbols, national representations, local identities and cultural authority.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139569852">Wikidata item: Q139569852</a></p>
+</article>
+<article class="cluster-card">
+<h3>Културно наслеђе, музеји и јавна историја<br/><em lang="en-GB">Cultural Heritage, Museums and Public History</em></h3>
+<p>Музејска пракса, баштинска интерпретација и јавна историја као процеси превођења стручног знања у изложбе, каталоге, водиче, сталне поставке, споменице и јавне наративе.</p>
+<p><em lang="en-GB">Museum practice, heritage interpretation and public history as processes of translating scholarly knowledge into exhibitions, catalogues, guidebooks, permanent displays, memorial books and public narratives.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139570560">Wikidata item: Q139570560</a></p>
+</article>
+<article class="cluster-card">
+<h3>Религијски живот и друштвене праксе<br/><em lang="en-GB">Religious Life and Social Practices</em></h3>
+<p>Религијски живот као свакодневна и друштвена пракса: религиозност, секуларизација, сакрални простори, локалне праксе, приватно памћење, црквена јавност и однос традиције и модерности.</p>
+<p><em lang="en-GB">Religious life as an everyday and social practice: religiosity, secularization, sacred spaces, local practices, private memory, church public discourse and the relationship between tradition and modernity.</em></p>
+<p class="links"><a href="https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html">Детаљније о овом кластеру / More about this cluster</a><br/>
+<a href="https://www.wikidata.org/wiki/Q139570614">Wikidata item: Q139570614</a></p>
+</article>
+</div>
+</section></details><details><summary>Шири професионални и јавни рад / Broader professional and public work</summary><section aria-labelledby="broader-professional-public-work" class="related-box">
+<h2 id="broader-professional-public-work">Шири професионални и јавни рад / Broader Professional and Public Work</h2>
+<p>
     Поред научних публикација и тематских истраживачких кластера, сајт обухвата и друге облике професионалног, музејског, критичког и јавног рада. Ове целине нису део ужих научних кластера, али допуњују слику о истраживачком, уредничком, изложбеном и јавном деловању аутора.
   </p>
-
-  <p lang="en-GB">
+<p lang="en-GB">
     In addition to scholarly publications and thematic research clusters, the website also includes other forms of professional, museum-related, critical and public work. These sections are not part of the focused research clusters, but they complement the broader picture of the author’s scholarly, editorial, exhibition and public activity.
   </p>
-
-  <ul>
-    <li>
-      <a href="https://milos-timotijevic.github.io/book-reviews/">Прикази књига / Book Reviews</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/exhibitions/index.html">Изложбе / Exhibitions</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/professional-service/index.html">Уреднички и стручни рад / Editorial and Professional Service</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#newspaper-articles">Новински чланци / Newspaper Articles</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#serials">Фељтони / Serials</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#interviews">Интервјуи / Interviews</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#online-articles">Интернет чланци / Online Articles</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#av-interviews">ТВ, радио и подкаст / TV, Radio and Podcast</a>
-    </li>
-    <li>
-      <a href="https://milos-timotijevic.github.io/public-activity/#public-appearances">Јавни наступи / Public Appearances</a>
-    </li>
-  </ul>
-</section>
-
-<section class="technical-notes" aria-labelledby="additional-technical-notes-title">
+<ul>
+<li>
+<a href="https://milos-timotijevic.github.io/book-reviews/">Прикази књига / Book Reviews</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/exhibitions/index.html">Изложбе / Exhibitions</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/professional-service/index.html">Уреднички и стручни рад / Editorial and Professional Service</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#newspaper-articles">Новински чланци / Newspaper Articles</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#serials">Фељтони / Serials</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#interviews">Интервјуи / Interviews</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#online-articles">Интернет чланци / Online Articles</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#av-interviews">ТВ, радио и подкаст / TV, Radio and Podcast</a>
+</li>
+<li>
+<a href="https://milos-timotijevic.github.io/public-activity/#public-appearances">Јавни наступи / Public Appearances</a>
+</li>
+</ul>
+</section></details><section aria-labelledby="technical-notes-title" class="technical-notes">
+<h2 id="technical-notes-title">Техничка и методолошка објашњења / <span lang="en-GB">Technical and Methodological Notes</span></h2>
+<details class="technical-note">
+<summary>Шта је овај граф? / <span lang="en-GB">What Is This Graph?</span></summary>
+<p>Ова страница није кровни истраживачки есеј, већ улазна мапа графа знања. Она показује како су кровни оквир, тематски кластери, приступне стране публикација и спољни идентификатори повезани у јединствен систем.</p>
+<p><em lang="en-GB">This page is not the main research essay, but the entry map of the knowledge graph. It shows how the main framework, thematic clusters, publication landing pages and external identifiers are connected within a single system.</em></p>
+<p>Граф овде није само визуелни дијаграм, већ структурисана семантичка мрежа веза између публикација, истраживачких кластера, приступних страна и спољних идентификатора.</p>
+<p><em lang="en-GB">The graph is not only a visual diagram, but a structured semantic network of relations between publications, research clusters, landing pages and external identifiers.</em></p>
+<p>За читаоца, граф функционише као истраживачка мапа. За дигиталне системе, он функционише као мрежа повезаних идентификатора: Wikidata ставки, DOI записа, ORCID профила, репозиторијума, библиотечких каталога и агрегатора.</p>
+<p><em lang="en-GB">For readers, the graph functions as a research map. For digital systems, it functions as a network of linked identifiers: Wikidata items, DOI records, ORCID, repositories, library catalogues and aggregators.</em></p>
+</details>
+<p>За сажет преглед целог пројекта дигиталне хуманистике погледајте
+  <a href="https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html">О овом пројекту дигиталне хуманистике / <span lang="en-GB">About this Digital Humanities Project</span></a>.</p>
+<details class="technical-note">
+<summary>Истраживачка функција графа / <span lang="en-GB">Scholarly Function of the Graph</span></summary>
+<p>Граф показује да публикације нису изоловани библиографски записи, већ делови повезане истраживачке мреже. Кроз тематске кластере види се како се радови групишу око локалне модерности, симболичке моћи, рата, националне идеологије, културне репрезентације, музејске јавне историје и религијских пракси.</p>
+<p><em lang="en-GB">The graph shows that publications are not isolated bibliographic records, but parts of a connected research network. Through thematic clusters, it becomes visible how works are grouped around local modernity, symbolic power, war, national ideology, cultural representation, museum-based public history and religious practices.</em></p>
+</details>
+<details class="technical-note" id="how-to-read">
+<summary>Како читати овај граф / <span lang="en-GB">How to Read This Graph</span></summary>
+<ol aria-label="Како читати граф знања" class="reading-path">
+<li>
+<span class="reading-path-title">Главна страница графа</span>
+<span class="reading-path-description">Објашњава систем, дигиталну видљивост и начин читања.</span>
+<span class="reading-path-en" lang="en-GB">Main graph page: explains the system, digital visibility and reading path.</span>
+</li>
+<li>
+<span class="reading-path-title">Кровни оквир</span>
+<span class="reading-path-description">Даје главну истраживачку логику корпуса.</span>
+<span class="reading-path-en" lang="en-GB">Main framework: provides the research logic of the corpus.</span>
+</li>
+<li>
+<span class="reading-path-title">Седам кластера</span>
+<span class="reading-path-description">Организују радове по истраживачким пољима.</span>
+<span class="reading-path-en" lang="en-GB">Seven clusters: organize works by research fields.</span>
+</li>
+<li>
+<span class="reading-path-title">Приступне стране</span>
+<span class="reading-path-description">Повезују радове са DOI, Wikidata, Zenodo и каталозима.</span>
+<span class="reading-path-en" lang="en-GB">Landing pages: connect works with DOI, Wikidata, Zenodo and catalogues.</span>
+</li>
+<li>
+<span class="reading-path-title">Спољни системи</span>
+<span class="reading-path-description">ORCID, Wikidata, Zenodo, OpenAlex, Google Scholar и библиотечки каталози.</span>
+<span class="reading-path-en" lang="en-GB">External systems: ORCID, Wikidata, Zenodo, OpenAlex, Google Scholar and library catalogues.</span>
+</li>
+</ol>
+</details>
+</section><section aria-labelledby="additional-technical-notes-title" class="technical-notes">
 <h2 id="additional-technical-notes-title">Додатна објашњења / <span lang="en-GB">Additional Notes</span></h2>
-
 <details class="technical-note" id="how-graph-works">
-  <summary>Како граф функционише / <span lang="en-GB">How the Graph Works</span></summary>
-  <p>Сваки кластер повезује више нивоа: тематски оквир, Wikidata item, приступне стране публикација, DOI и репозиторијумске записе где постоје, библиотечке и ауторитетске идентификаторе, као и спољне агрегаторе.</p>
-  <p><em>Each cluster connects several levels: a thematic framework, a Wikidata item, publication landing pages, DOI and repository records where available, library and authority identifiers, and external aggregators.</em></p>
-  <p>Циљ није само попис радова, већ стварање мреже истраживачких веза која је истовремено читљива људима и употребљива системима машинског читања.</p>
-  <p><em>The aim is not only to list publications, but to create a network of research relations that is both readable to humans and usable by machine-reading systems.</em></p>
+<summary>Како граф функционише / <span lang="en-GB">How the Graph Works</span></summary>
+<p>Сваки кластер повезује више нивоа: тематски оквир, Wikidata item, приступне стране публикација, DOI и репозиторијумске записе где постоје, библиотечке и ауторитетске идентификаторе, као и спољне агрегаторе.</p>
+<p><em lang="en-GB">Each cluster connects several levels: a thematic framework, a Wikidata item, publication landing pages, DOI and repository records where available, library and authority identifiers, and external aggregators.</em></p>
+<p>Циљ није само попис радова, већ стварање мреже истраживачких веза која је истовремено читљива људима и употребљива системима машинског читања.</p>
+<p><em lang="en-GB">The aim is not only to list publications, but to create a network of research relations that is both readable to humans and usable by machine-reading systems.</em></p>
 </details>
-
 <details class="technical-note">
-  <summary>Дигитална видљивост / <span lang="en-GB">Digital Visibility</span></summary>
-  <p>Овај модел повезује лични научни сајт, Wikidata, ORCID, DOI записе, Zenodo, библиотечке каталоге и системе као што су OpenAlex и Google Scholar. Посебне странице кластера имају улогу средњег нивоа: оне не замењују појединачне приступне стране, већ објашњавају како се радови повезују у шире истраживачке целине.</p>
-  <p><em>This model connects the personal scholarly website, Wikidata, ORCID, DOI records, Zenodo, library catalogues and systems such as OpenAlex and Google Scholar. The cluster pages function as a middle layer: they do not replace individual publication landing pages, but explain how the works form broader research units.</em></p>
-  <p>На тај начин публикације нису приказане само као библиографски записи, већ као повезани ентитети у отвореним подацима, академским профилима, репозиторијумима и претраживачким системима.</p>
-  <p><em>In this way, publications are presented not only as bibliographic records, but as connected entities in open data, academic profiles, repositories and search systems.</em></p>
+<summary>Дигитална видљивост / <span lang="en-GB">Digital Visibility</span></summary>
+<p>Овај модел повезује лични научни сајт, Wikidata, ORCID, DOI записе, Zenodo, библиотечке каталоге и системе као што су OpenAlex и Google Scholar. Посебне странице кластера имају улогу средњег нивоа: оне не замењују појединачне приступне стране, већ објашњавају како се радови повезују у шире истраживачке целине.</p>
+<p><em lang="en-GB">This model connects the personal scholarly website, Wikidata, ORCID, DOI records, Zenodo, library catalogues and systems such as OpenAlex and Google Scholar. The cluster pages function as a middle layer: they do not replace individual publication landing pages, but explain how the works form broader research units.</em></p>
+<p>На тај начин публикације нису приказане само као библиографски записи, већ као повезани ентитети у отвореним подацима, академским профилима, репозиторијумима и претраживачким системима.</p>
+<p><em lang="en-GB">In this way, publications are presented not only as bibliographic records, but as connected entities in open data, academic profiles, repositories and search systems.</em></p>
 </details>
-
 <details class="technical-note">
-  <summary>Домен и домет / <span lang="en-GB">Scope and Use</span></summary>
-  <p>Граф је намењен истраживачима, студентима, уредницима, музејским радницима, библиотекарима, дигиталним агрегаторима и системима машинског читања.</p>
-  <p><em>The graph is intended for researchers, students, editors, museum professionals, librarians, digital aggregators and machine-reading systems.</em></p>
-  <p>За истраживаче, граф је мапа тема и корпуса. За студенте, он је улаз у истраживачке области. За уреднике и библиотекаре, он је поуздан скуп идентификатора и библиографских веза. За машинске системе, он је структурисана мрежа ентитета, тема и публикација.</p>
-  <p><em>For researchers, the graph is a map of themes and corpora. For students, it is an entry point into research areas. For editors and librarians, it is a reliable set of identifiers and bibliographic links. For machine systems, it is a structured network of entities, themes and publications.</em></p>
+<summary>Домен и домет / <span lang="en-GB">Scope and Use</span></summary>
+<p>Граф је намењен истраживачима, студентима, уредницима, музејским радницима, библиотекарима, дигиталним агрегаторима и системима машинског читања.</p>
+<p><em lang="en-GB">The graph is intended for researchers, students, editors, museum professionals, librarians, digital aggregators and machine-reading systems.</em></p>
+<p>За истраживаче, граф је мапа тема и корпуса. За студенте, он је улаз у истраживачке области. За уреднике и библиотекаре, он је поуздан скуп идентификатора и библиографских веза. За машинске системе, он је структурисана мрежа ентитета, тема и публикација.</p>
+<p><em lang="en-GB">For researchers, the graph is a map of themes and corpora. For students, it is an entry point into research areas. For editors and librarians, it is a reliable set of identifiers and bibliographic links. For machine systems, it is a structured network of entities, themes and publications.</em></p>
 </details>
-</section>
-
-<section id="core-identifiers" class="identifier-box">
-  <h2>Основни идентификатори / Core Identifiers</h2>
-  <ul>
-    <li><strong>Ауторски ORCID / <span lang="en-GB">Author ORCID</span>:</strong> <a href="https://orcid.org/0000-0002-0457-6125">0000-0002-0457-6125</a></li>
-    <li><strong>Ауторски Wikidata запис / <span lang="en-GB">Author Wikidata</span>:</strong> <a href="https://www.wikidata.org/wiki/Q112514230">Q112514230 — Miloš Timotijević</a></li>
-    <li><strong>Ауторски профил OpenAlex / <span lang="en-GB">OpenAlex Author Profile</span>:</strong> <a href="https://openalex.org/authors/a5137924014">A5137924014</a></li>
-    <li><strong>Кровни истраживачки оквир / <span lang="en-GB">Main Research Framework</span>:</strong> <a href="https://www.wikidata.org/wiki/Q139501155">Q139501155 — Local Modernity and Symbolic Power in Southeast Europe</a></li>
-  </ul>
-  <p>
-    <strong>Машински читљиви извози / Machine-readable exports:</strong><br>
-    <a href="https://milos-timotijevic.github.io/data/knowledge-graph.jsonld" type="application/ld+json">knowledge-graph.jsonld</a> — тематски и истраживачки слој / thematic and research layer<br>
-    <a href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" type="application/ld+json">entity-graph.jsonld</a> — ентитетски и релациони слој / entity and relation layer
+</section><section class="identifier-box" id="core-identifiers">
+<h2>Основни идентификатори / Core Identifiers</h2>
+<ul>
+<li><strong>Ауторски ORCID / <span lang="en-GB">Author ORCID</span>:</strong> <a href="https://orcid.org/0000-0002-0457-6125">0000-0002-0457-6125</a></li>
+<li><strong>Ауторски Wikidata запис / <span lang="en-GB">Author Wikidata</span>:</strong> <a href="https://www.wikidata.org/wiki/Q112514230">Q112514230 — Miloš Timotijević</a></li>
+<li><strong>Ауторски профил OpenAlex / <span lang="en-GB">OpenAlex Author Profile</span>:</strong> <a href="https://openalex.org/authors/a5137924014">A5137924014</a></li>
+<li><strong>Кровни истраживачки оквир / <span lang="en-GB">Main Research Framework</span>:</strong> <a href="https://www.wikidata.org/wiki/Q139501155">Q139501155 — Local Modernity and Symbolic Power in Southeast Europe</a></li>
+</ul>
+<p>
+<strong>Машински читљиви извози / Machine-readable exports:</strong><br/>
+<a href="https://milos-timotijevic.github.io/data/knowledge-graph.jsonld" type="application/ld+json">knowledge-graph.jsonld</a> — тематски и истраживачки слој / thematic and research layer<br/>
+<a href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" type="application/ld+json">entity-graph.jsonld</a> — ентитетски и релациони слој / entity and relation layer
   </p>
-  <p>
-    <strong>Отворени подаци / Open Data:</strong>
-    <a href="https://milos-timotijevic.github.io/data/">Data</a> · <a href="https://milos-timotijevic.github.io/data/entities/">Entities and Relations</a>
-  </p>
-</section>
-
-<p class="back-link"><a href="https://milos-timotijevic.github.io/knowledge-graph/#top">↑ На врх / Back to top</a></p>
-<p><a href="https://milos-timotijevic.github.io/index.html">← Назад на главну страну / Back to main page</a></p>
-
-</main>
-
+<p>
+<strong>Отворени подаци / Open Data:</strong>
+<a href="https://milos-timotijevic.github.io/data/">Data</a> · <a href="https://milos-timotijevic.github.io/data/entities/">Entities and Relations</a>
+</p>
+<p><a href="../data/urban/urban-knowledge-graph.jsonld" type="application/ld+json">urban-knowledge-graph.jsonld</a> · <a href="../data/urban/urban-knowledge-graph.ttl">urban-knowledge-graph.ttl</a> — засебан библиографско-тематски граф / <span lang="en-GB">separate bibliographic and thematic graph</span></p></section><p class="back-link"><a href="https://milos-timotijevic.github.io/knowledge-graph/#top">↑ На врх / <span lang="en-GB">Back to top</span></a></p><p><a href="https://milos-timotijevic.github.io/index.html">← Назад на главну страну / <span lang="en-GB">Back to main page</span></a></p><footer class="foot">Ажурирано: 5. децембар 2026. / <span lang="en-GB">Updated: 5 December 2026.</span></footer></main>
 </body>
 </html>
