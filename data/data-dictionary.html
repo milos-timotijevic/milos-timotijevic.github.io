@@ -1,207 +1,15 @@
-<!doctype html>
-<html lang="sr">
+<!DOCTYPE html>
+
+<html lang="sr-Cyrl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Речник података / Data Dictionary — Дигитални научни корпус Милоша Тимотијевића</title>
-
-  <meta name="robots" content="index, follow">
-
-  <meta
-    name="description"
-    content="Речник података дигиталног научног корпуса Милоша Тимотијевића: публикације, личности, установе, места, историјски извори, односи, JSON-LD, DOI правила и интегритет података."
-  >
-
-  <link
-    rel="canonical"
-    href="https://milos-timotijevic.github.io/data/data-dictionary.html"
-  >
-
-  <style>
-    body {
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.6;
-      max-width: 980px;
-      margin: 40px auto;
-      padding: 0 24px;
-      color: #222;
-      background: #fff;
-    }
-
-    h1,
-    h2,
-    h3,
-    h4 {
-      line-height: 1.25;
-      color: #111;
-    }
-
-    h1 {
-      font-size: 2.05em;
-      margin-bottom: 0.2em;
-    }
-
-    h2 {
-      margin-top: 2em;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 0.25em;
-    }
-
-    h3 {
-      margin-top: 1.35em;
-      font-size: 1.13em;
-    }
-
-    a {
-      color: #0645ad;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    p {
-      margin: 0.75em 0;
-    }
-
-    ul li,
-    ol li {
-      margin-bottom: 0.65em;
-    }
-
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      margin: 1.2em 0;
-      font-size: 0.96em;
-    }
-
-    th,
-    td {
-      border: 1px solid #ddd;
-      padding: 0.55em 0.65em;
-      vertical-align: top;
-      overflow-wrap: anywhere;
-    }
-
-    th {
-      background: #f4f4f4;
-      text-align: left;
-    }
-
-    code {
-      font-family: Consolas, "Courier New", monospace;
-      font-size: 0.95em;
-      background: #f5f5f5;
-      padding: 0.1em 0.25em;
-      overflow-wrap: anywhere;
-    }
-
-    .subtitle {
-      font-size: 1.08em;
-      margin-bottom: 1.5em;
-      color: #444;
-    }
-
-    .intro,
-    .note,
-    .identifier-box,
-    .license-box,
-    .citation-box,
-    .data-nav {
-      background: #f8f8f8;
-      border-left: 4px solid #bbb;
-      padding: 1em;
-      margin: 1.5em 0 2em 0;
-    }
-
-    .intro p,
-    .note p,
-    .identifier-box p,
-    .license-box p,
-    .citation-box p,
-    .data-nav p {
-      margin: 0.35em 0;
-    }
-
-    .data-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-      gap: 1em;
-      margin-top: 1em;
-    }
-
-    .data-card {
-      background: #fbfbfb;
-      border: 1px solid #e2e2e2;
-      padding: 1em;
-    }
-
-    .data-card h3 {
-      margin-top: 0;
-    }
-
-    .data-card p {
-      margin: 0.45em 0;
-    }
-
-    .small-note {
-      color: #555;
-      font-size: 0.96em;
-    }
-
-    .date-note {
-      color: #555;
-      font-size: 0.96em;
-      margin-top: 2em;
-    }
-
-    .back-link {
-      margin-top: 2.5em;
-      border-top: 1px solid #ddd;
-      padding-top: 1em;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      z-index: 1000;
-      padding: 0.65em 0.85em;
-      color: #fff;
-      background: #0645ad;
-    }
-
-    .skip-link:focus {
-      left: 1em;
-      top: 1em;
-    }
-
-    @media (max-width: 640px) {
-      body {
-        margin: 24px auto;
-        padding: 0 16px;
-      }
-
-      h1 {
-        font-size: 1.75em;
-      }
-
-      table {
-        font-size: 0.9em;
-      }
-
-      th,
-      td {
-        padding: 0.45em;
-      }
-    }
-  </style>
-
-  <script type="application/ld+json">
-{
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Речник истраживачких података / Research Data Dictionary</title>
+<meta content="index, follow" name="robots"/>
+<meta content="Речник истраживачких података: библиографски и ентитетски регистри, семантички речници, специјализовани модули, идентификатори, порекло и интегритет." name="description"/>
+<link href="https://milos-timotijevic.github.io/data/data-dictionary.html" rel="canonical"/>
+<style> :root{--text:#17222c;--muted:#53616c;--line:#ccd6df;--link:#174880;--soft:#f4f7fa}*{box-sizing:border-box}body{font:17px/1.6 Georgia,"Times New Roman",serif;max-width:1100px;margin:36px auto;padding:0 24px;color:var(--text);background:white}h1,h2,h3,h4{line-height:1.25}h1{font-size:2.1em;margin:.6em 0 .15em}h2{font-size:1.45em;margin-top:1.9em;border-bottom:1px solid var(--line);padding-bottom:.35em}h3{font-size:1.12em}a{color:var(--link);overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #174880;outline-offset:3px}p{margin:.65em 0}.subtitle,.small-note,.date-note{color:var(--muted)}.intro,.note,.identifier-box,.license-box,.citation-box{background:var(--soft);border-left:3px solid #658794;padding:1rem 1.2rem;margin:1rem 0}.data-grid,.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.data-card,.toc a{border:1px solid var(--line);border-radius:4px;padding:.8rem 1rem}.data-card h3{margin-top:0}nav[aria-label]{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;padding:.7rem 0;border-block:1px solid var(--line)}nav p{margin:0}code{font:.88em Consolas,monospace;overflow-wrap:anywhere;background:#eef2f5;padding:.1em .2em}table{width:100%;border-collapse:collapse;font-size:.91em;margin:.7rem 0}th,td{border:1px solid var(--line);padding:.5em .65em;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:var(--soft)}.table-wrap{overflow-x:auto;max-width:100%}details{border:1px solid var(--line);border-radius:4px;padding:.75rem 1rem;margin:.7rem 0}summary{color:var(--link);font-weight:bold;cursor:pointer}span[lang=en-GB]{color:var(--muted)}.skip-link{position:absolute;top:-8rem;left:1rem;z-index:1000;background:var(--link);color:white;padding:.65rem}.skip-link:focus{top:1rem}.back-link{border-top:1px solid var(--line);padding-top:1rem} @media(max-width:680px){body{margin:16px auto;padding:0 16px;font-size:16px}h1{font-size:1.75em}.data-grid,.toc{grid-template-columns:1fr}.table-wrap table{min-width:560px}details{padding:.6rem}}</style>
+<script type="application/ld+json">{
   "@context": {
     "@vocab": "https://schema.org/",
     "schema": "https://schema.org/"
@@ -210,24 +18,41 @@
     {
       "@id": "https://milos-timotijevic.github.io/data/data-dictionary.html#page",
       "@type": "WebPage",
-      "name": "Речник података / Data Dictionary",
-      "alternateName": "Data Dictionary of the Digital Scholarly Corpus of Miloš Timotijević",
+      "name": "Речник истраживачких података / Research Data Dictionary",
+      "alternateName": "Research Data Dictionary",
       "url": "https://milos-timotijevic.github.io/data/data-dictionary.html",
       "inLanguage": [
-        "sr",
-        "en"
+        "sr-Cyrl",
+        "en-GB"
       ],
-      "dateModified": "2026-11-27",
-      "description": "Речник података дигиталног научног корпуса Милоша Тимотијевића: публикације, личности, установе, места, историјски извори, односи, JSON-LD, DOI правила и интегритет података.",
+      "dateModified": "2026-12-05",
+      "description": "Речник истраживачких података: библиографски и ентитетски регистри, семантички речници, специјализовани модули, идентификатори, порекло и интегритет.",
       "isPartOf": {
         "@id": "https://milos-timotijevic.github.io/#website"
       },
       "author": {
         "@id": "https://milos-timotijevic.github.io/#person"
       },
-      "about": {
-        "@id": "https://milos-timotijevic.github.io/data/#dataset"
-      },
+      "about": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        }
+      ],
       "keywords": [
         "data dictionary",
         "open data",
@@ -244,7 +69,11 @@
       ],
       "mentions": {
         "@id": "https://doi.org/10.7910/DVN/LYPAQH"
-      }
+      },
+      "relatedLink": [
+        "https://milos-timotijevic.github.io/data/",
+        "https://milos-timotijevic.github.io/knowledge-graph/method.html"
+      ]
     },
     {
       "@id": "https://doi.org/10.7910/DVN/LYPAQH",
@@ -302,102 +131,70 @@
       ]
     }
   ]
-}
-</script>
-</head>
-
+}</script>
+<meta content="Речник истраживачких података / Research Data Dictionary" property="og:title"/><meta content="Речник истраживачких података: библиографски и ентитетски регистри, семантички речници, специјализовани модули, идентификатори, порекло и интегритет." property="og:description"/><meta content="website" property="og:type"/><meta content="https://milos-timotijevic.github.io/data/data-dictionary.html" property="og:url"/><meta content="summary" name="twitter:card"/><meta content="Research Data Dictionary" name="twitter:title"/><meta content="Field definitions, identifiers, controlled vocabularies, provenance and integrity of historiographical research data." name="twitter:description"/></head>
 <body id="top">
-
-  <a class="skip-link" href="#main-content">
+<a class="skip-link" href="#main-content">
     Пређи на главни садржај / Skip to main content
   </a>
-
-  <main id="main-content">
-
-    <nav aria-label="Главна навигација / Main navigation">
-      <p>
-        <a href="../index.html">
+<main id="main-content">
+<nav aria-label="Главна навигација / Main navigation">
+<p>
+<a href="../index.html">
           ← Назад на главну страну / Back to main page
         </a>
-      </p>
-
-      <p>
-        <a href="index.html">
+</p>
+<p>
+<a href="index.html">
           ← Назад на податке / Back to Data
         </a>
-      </p>
-
-      <p>
-        <a href="../knowledge-graph/">
+</p>
+<p>
+<a href="../knowledge-graph/">
           ← Назад на граф знања / Back to Knowledge Graph
         </a>
-      </p>
+</p>
+<p>
+<a href="../knowledge-graph/method.html">Методологија / Methodology</a>
+</p>
+</nav>
+<h1>Речник истраживачких података</h1>
+<p class="subtitle"><strong lang="en-GB">Research Data Dictionary</strong><br/>Структура, значење, идентификатори и правила употребе / <span lang="en-GB">Structure, meaning, identifiers and usage rules</span></p>
+<section class="intro"><p>Речник представља централну документацију структуре, значења и начина употребе истраживачких података насталих у оквиру историографских и музејских истраживања. Обухвата библиографске записе, ентитетске регистре, документоване исказе, контролисане речнике и специјализоване скупове.</p><p lang="en-GB">This dictionary is the central documentation of the structure, meaning and use of research data derived from historical and museum-based research. It covers bibliographic records, entity registers, documented statements, controlled vocabularies and specialised datasets.</p><p>За актуелне верзије, бројеве записа и контролне отиске користити документацију конкретних скупова и манифесте. Речник не замењује изворе, библиографске регистре нити <a href="../knowledge-graph/method.html">методолошку документацију</a>.</p><p lang="en-GB">Consult the individual dataset documentation and manifests for current versions, counts and checksums. This dictionary does not replace sources, bibliographic registers or the <a href="../knowledge-graph/method.html">methodological documentation</a>.</p></section><nav aria-label="Садржај речника / Dictionary contents" class="toc"><a href="#general">Општа правила / Conventions</a><a href="#bibliography">Библиографски слој / Bibliography</a><a href="#entity-layer">Ентитетски слој / Entities</a><a href="#vocabularies">Семантички речници / Vocabularies</a><a href="#modules">Посебни модули / Modules</a><a href="#values">Контролисане вредности / Codes</a><a href="#integrity">Манифести и валидација / Integrity</a><a href="#reuse">Лиценце и цитирање / Reuse</a><a href="#standards">Стандарди / Standards</a></nav>
 
-      <p>
-        <a href="../knowledge-graph/method.html">
-          Метод / Method
-        </a>
-      </p>
-    </nav>
 
-    <h1>Речник података / Data Dictionary</h1>
 
-    <p class="subtitle">
-      Структура публикационог и ентитетског слоја, DOI правила, Wikidata ставке, интегритет,
-      лиценца, цитирање и статус провере
-      <br>
-      <em>
-        Publication and Entity Data Structure, DOI Rules, Wikidata Items, Integrity,
-        License, Citation and Verification Status
-      </em>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p lang="en">
+      For the wider digital humanities context of this data layer, see
+      <a href="../knowledge-graph/about-digital-humanities-project.html">
+        About this Digital Humanities Project
+      </a>.
     </p>
-
-    <section class="intro">
-      <p>
-        Ова страна описује структуру отворених података дигиталног научног
-        корпуса Милоша Тимотијевића. Речник објашњава значење колона и поља
-        у CSV, JSON и JSON-LD фајловима, укључујући публикације, личности,
-        установе, места, историјске изворе и проверљиве односе, разликовање DOI идентификатора,
-        улогу Wikidata ставки, статусе провере, проверу интегритета,
-        услове употребе и начин цитирања.
-      </p>
-
-      <p>
-        Речник података не замењује саме фајлове, библиографске записе,
-        DOI регистре, Wikidata, COBISS или репозиторијуме. Његова функција
-        је да омогући доследно читање, проверу, преузимање, машинску обраду
-        и поновну употребу објављених података.
-      </p>
-    </section>
-
-    <section class="note" lang="en">
-      <h2>English Summary</h2>
-
-      <p>
-        This page describes the structure of the open data published as part
-        of the digital scholarly corpus of Miloš Timotijević. It explains
-        the CSV, JSON and JSON-LD exports, including publications, people,
-        institutions, places, historical sources and verifiable relations, DOI fields, Wikidata relations,
-        verification status, data integrity, licensing and citation practice.
-      </p>
-
-      <p>
-        The data dictionary does not replace the data files, bibliographic
-        records, DOI registries, Wikidata, COBISS or repositories. It provides
-        a stable reference point for reading, checking, downloading,
-        processing and reusing the published data consistently.
-      </p>
-    </section>
-
-    <section class="data-nav">
-      <h2>Обухваћени скупови података / Covered Data Files</h2>
-
-      <div class="data-grid">
-
-        <article class="data-card">
-          <h3>publications.csv</h3>
-
-          <p>
+<p>
+<a href="../knowledge-graph/method.html">Методологија / Methodology</a>
+</p>
+<section id="general"><h2>1. Општа правила / General conventions</h2><p>Ово је документација постојећих модела; не прописује јединствену нову шему.</p><p lang="en-GB">This documents existing models; it does not impose a new unified schema.</p><details><summary>Обухваћени скупови података / Covered Data Files</summary><section class="data-nav" id="files">
+<h3>Обухваћени скупови података / Covered Data Files</h3>
+<div class="data-grid">
+<article class="data-card">
+<h3>publications.csv</h3>
+<p>
             Основна табела изабраних публикација и издања. Садржи
             библиографске податке, DOI идентификаторе, приступне стране,
             репозиторијумске записе, Wikidata ставке, COBISS
@@ -405,527 +202,406 @@
             CSV представља шири радни корпус и може садржати и проверене
             записе и записе који су још у припреми.
           </p>
-
-          <p>
-            <a href="publications.csv">Преузми / Download</a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>publications.json</h3>
-
-          <p>
+<p>
+<a href="publications.csv">Преузми / Download</a>
+</p>
+</article>
+<article class="data-card">
+<h3>publications.json</h3>
+<p>
             Машински читљив JSON извоз проверених библиографских записа
             из основне публикационе табеле. Садржи метаподатке скупа,
             списак поља и низ <code>records</code>.
           </p>
-
-          <p>
-            <a href="publications.json" type="application/json">
+<p>
+<a href="publications.json" type="application/json">
               Преузми / Download
             </a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>publications.jsonld</h3>
-
-          <p>
+</p>
+</article>
+<article class="data-card">
+<h3>publications.jsonld</h3>
+<p>
             Семантички JSON-LD извоз проверених публикационих записа,
             заснован на речнику Schema.org. Публикације су представљене
             као повезани чворови унутар поља <code>@graph</code>.
           </p>
-
-          <p>
-            <a href="publications.jsonld" type="application/ld+json">
+<p>
+<a href="publications.jsonld" type="application/ld+json">
               Преузми / Download
             </a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>wikidata-items.csv</h3>
-
-          <p>
+</p>
+</article>
+<article class="data-card">
+<h3>wikidata-items.csv</h3>
+<p>
             Структурисана табела Wikidata ставки које представљају
             публикације и главне структурне чворове истраживачког
             корпуса: истраживачки оквир, тематске кластере и друге
             контролисане везе са Wikidata.
           </p>
-
-          <p>
-            <a href="wikidata-items.csv">Преузми / Download</a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>doi-list.csv</h3>
-
-          <p>
+<p>
+<a href="wikidata-items.csv">Преузми / Download</a>
+</p>
+</article>
+<article class="data-card">
+<h3>doi-list.csv</h3>
+<p>
             Контролна табела DOI идентификатора, са разликовањем
             главног DOI броја публикације, рада или издања од DOI
             броја репозиторијумске верзије.
           </p>
-
-          <p>
-            <a href="doi-list.csv">Преузми / Download</a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>knowledge-graph.jsonld</h3>
-
-          <p>
+<p>
+<a href="doi-list.csv">Преузми / Download</a>
+</p>
+</article>
+<article class="data-card">
+<h3>knowledge-graph.jsonld</h3>
+<p>
             Машински читљив извоз основне структуре графа знања:
             аутора, веб-сајта, странице графа, скупа података,
             главног истраживачког оквира и тематских кластера.
           </p>
-
-          <p>
-            <a href="knowledge-graph.jsonld" type="application/ld+json">
+<p>
+<a href="knowledge-graph.jsonld" type="application/ld+json">
               Преузми / Download
             </a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>manifest.json</h3>
-
-          <p>
+</p>
+</article>
+<article class="data-card">
+<h3>manifest.json</h3>
+<p>
             Манифест интегритета машински читљивих извоза. За сваки
             контролисани фајл бележи путању, формат, величину,
             SHA-256 контролни збир и логички број записа.
           </p>
-
-          <p>
-            <a href="manifest.json" type="application/json">
+<p>
+<a href="manifest.json" type="application/json">
               Преузми / Download
             </a>
-          </p>
-        </article>
-
-        <article class="data-card">
-          <h3>Ентитети и односи / Entities and Relations</h3>
-
-          <p>
+</p>
+</article>
+<article class="data-card">
+<h3>Ентитети и односи / Entities and Relations</h3>
+<p>
             Верзионисани слој који садржи <code>people.csv</code>,
             <code>institutions.csv</code>, <code>places.csv</code>,
-            <code>sources.csv</code>, <code>relations.csv</code>,
+            <code>sources.csv</code>, <code>aircraft.csv</code>, <code>relations.csv</code>,
             <code>relation-types.csv</code>, <code>entity-graph.jsonld</code>
             и <code>entity-manifest.json</code>.
           </p>
-
-          <p>
-            <a href="entities/">Отвори документацију и преузимања / Open documentation and downloads</a>
-          </p>
-        </article>
-
-      </div>
-    </section>
-
-    <section>
-      <h2>Однос између публикационих извоза</h2>
-
-      <p>
-        <code>publications.csv</code> је основни табеларни извор
+<p>
+<a href="entities/">Отвори документацију и преузимања / Open documentation and downloads</a>
+</p>
+</article>
+</div>
+<p><a href="entities/aircraft.csv">aircraft.csv</a> · <a href="urban/">Урбани модул / Urban module</a> · <a href="1901/">Спискови 1901 / Historical lists</a> · <a href="heritage/ovcar-kablar-2024/">Баштински регистри / Heritage indexes</a></p></section></details><details><summary>Општа правила / General conventions</summary><section><h3>Општа правила / <span lang="en-GB">General conventions</span></h3><p>CSV датотеке имају заглавља; матичне табеле користе запету, урбани модул тачку са запетом, а другачије дијалекте треба читати према документацији скупа. Заглавља се не преводе нити преименују приликом учитавања. UTF-8 датотеке могу имати BOM. Користити CSV парсер који подржава наводнике и угнежђене сепараторе, не ручно раздвајање редова.</p><p lang="en-GB">CSV files have headers; core tables use commas, the urban module uses semicolons, and other dialects must be read according to dataset documentation. Do not translate or rename headers on import. UTF-8 files may include a BOM. Use a CSV parser supporting quotation and embedded separators, not manual line splitting.</p><p>Вишеструке вредности раздвајају се према правилима конкретног поља; тачка са запетом или усправна црта нису универзална правила. Празно поље и JSON null нису негативан исказ. Непознато, неприменљиво и необрађено нису увек посебно кодирани. Идентификаторе, године са неизвесношћу, серијске бројеве и локаторе треба очувати у изворном облику.</p><p lang="en-GB">Multivalued fields use field-specific separators; semicolons and vertical bars are not universal rules. Blank fields and JSON null are not negative assertions. Unknown, inapplicable and unprocessed values are not always separately encoded. Preserve identifiers, uncertain years, serial numbers and locators as recorded.</p><p>Типови у овом речнику су смернице за читање, а не извршива шема. Обавезност и кардиналност се наводе само када произлазе из документованог правила. CSV вредности су лексички текст; конверзију вршити опрезно.</p><p lang="en-GB">Types in this dictionary are reading guidance, not an executable schema. Requiredness and cardinality are stated only when supported by documented rules. CSV values are lexical strings; convert with care.</p></section></details></section><section id="bibliography"><h2>2. Библиографски слој / Bibliographic layer</h2><details><summary>Однос између публикационих извоза</summary><section>
+<h3>Однос између публикационих извоза</h3>
+<p>
+<code>publications.csv</code> је основни табеларни извор
         публикационог корпуса. Он може садржати и потпуно проверене
         записе и записе који су још у статусу припреме или додатне
         провере.
       </p>
-
-      <p>
-        <code>publications.json</code> и
+<p>
+<code>publications.json</code> и
         <code>publications.jsonld</code> представљају машински читљиве
         извозе проверених библиографских записа. Због тога број записа
         у овим фајловима може бити мањи од укупног броја редова у
         <code>publications.csv</code>.
       </p>
-
-      <p>
+<p>
         CSV остаје основни радни табеларни слој, JSON служи за
         једноставну машинску обраду, док JSON-LD додаје семантичке
         типове и везе погодне за граф знања и повезане податке.
       </p>
-    </section>
-
-    <section>
-      <h2>Општа правила за CSV фајлове</h2>
-
-      <p>
-        Сваки CSV фајл има заглавље у првом реду. Називи колона написани
-        су малим словима, латиницом и без размака. Вишечлани називи
-        повезани су доњом цртом.
-      </p>
-
-      <p>
-        Унутрашње ознаке у пољима као што су <code>id</code>,
-        <code>local_id</code>, <code>related_publication_id</code> и
-        <code>related_cluster_id</code> представљају локалне
-        идентификаторе који омогућавају повезивање података унутар
-        корпуса.
-      </p>
-
-      <p>
-        Стабилни идентификатор публикације у основном корпусу налази се
-        у пољу <code>publications.id</code>. Други локални кључеви
-        користе се у помоћним табелама у складу са њиховом функцијом и
-        не морају увек бити текстуално идентични публикационом
-        <code>id</code>.
-      </p>
-
-      <p>
-        Када једно поље садржи више вредности, оне су раздвојене тачком
-        и запетом. Такав начин раздвајања избегава недоумице јер се
-        запете могу појавити у насловима, описима и библиографским
-        подацима.
-      </p>
-
-      <p>
-        Празно поље означава да одређени податак није доступан, није
-        применљив или још није унет. Празно поље не треба тумачити као
-        негативну вредност.
-      </p>
-
-      <p>
-        Техничке колоне настале приликом обраде или извоза, као што је
-        аутоматски генерисан индекс реда, нису део јавног модела података
-        и не објављују се као засебне колоне.
-      </p>
-    </section>
-
-    <section>
-      <h2>Структура фајла publications.csv</h2>
-
-      <p>
+</section></details><details><summary>Структура фајла publications.csv</summary><section>
+<h3>Структура фајла publications.csv</h3>
+<p>
         Фајл <code>publications.csv</code> садржи један ред за сваку
         изабрану публикацију или посебно моделовано издање у оквиру
         дигиталног научног корпуса. Степен провере сваког записа означен
         је у колони <code>status</code>.
       </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Колона</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>id</code></td>
-            <td>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Колона</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>
               Стабилна унутрашња ознака публикационог записа. Користи
               се за повезивање исте јединице кроз различите машински
               читљиве слојеве корпуса.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>type</code></td>
-            <td>
+            <br/><span lang="en-GB">Stable publication record identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>type</code></td>
+<td>
               Контролисани тип публикације. Актуелне вредности су
               <code>book</code>, <code>catalogue</code>,
               <code>guidebook</code>, <code>book_chapter</code>,
               <code>conference_paper</code> и <code>article</code>.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>year</code></td>
-            <td>
+            <br/><span lang="en-GB">Controlled publication category</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>
               Година објављивања публикације или конкретног издања,
               када је утврђена.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>author_sr</code></td>
-            <td>
+            <br/><span lang="en-GB">Year of publication or edition</span><br/><small>Број или празно / Number or blank</small></td>
+</tr>
+<tr>
+<td><code>author_sr</code></td>
+<td>
               Име једног или више аутора у облику који се користи у
               метаподацима на српском језику. Више аутора раздваја се
               тачком и запетом.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>author_en</code></td>
-            <td>
+            <br/><span lang="en-GB">Author name(s), Serbian form</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>author_en</code></td>
+<td>
               Латинични облик имена једног или више аутора који се
               користи у метаподацима на енглеском језику.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>title_sr</code></td>
-            <td>
+            <br/><span lang="en-GB">Author name(s), English or Latin-script form</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>title_sr</code></td>
+<td>
               Наслов публикације на српском језику или нормализовани
               српски облик наслова који се користи у корпусу.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>title_en</code></td>
-            <td>
+            <br/><span lang="en-GB">Serbian or normalised Serbian title</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>title_en</code></td>
+<td>
               Наслов публикације на енглеском језику или енглески
               превод наслова, када је доступан.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_work_or_edition</code></td>
-            <td>
+            <br/><span lang="en-GB">English title or translation</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>doi_work_or_edition</code></td>
+<td>
               Главни DOI који идентификује дело, публикацију, рад или
               конкретно издање, ако постоји.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_landing_page</code></td>
-            <td>
+            <br/><span lang="en-GB">DOI of work or specific edition</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>doi_landing_page</code></td>
+<td>
               Опционо поље за DOI који је посебно повезан са приступном
               страницом публикације, када се такав модел примењује.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_repository</code></td>
-            <td>
+            <br/><span lang="en-GB">Optional DOI associated with landing page</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>doi_repository</code></td>
+<td>
               DOI репозиторијумске или депоноване верзије публикације,
               на пример Zenodo записа. Више DOI вредности раздваја се
               тачком и запетом.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_note</code></td>
-            <td>
+            <br/><span lang="en-GB">DOI of deposited version or repository record</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>doi_note</code></td>
+<td>
               Кратка напомена о односу DOI идентификатора, издања,
               репозиторијумских записа или другим околностима које су
               важне за правилно тумачење идентификатора.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>landing_page</code></td>
-            <td>
+            <br/><span lang="en-GB">Note clarifying DOI relationships</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>landing_page</code></td>
+<td>
               URL приступне странице публикације или другог релевантног
               мрежног извора. Када постоји посебна приступна страна
               публикације на овом сајту, она има предност.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>zenodo</code></td>
-            <td>
+            <br/><span lang="en-GB">Publication landing page URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>zenodo</code></td>
+<td>
               URL ка Zenodo запису депоноване верзије, ако постоји.
               Више репозиторијумских записа раздваја се тачком и запетом.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>wikidata</code></td>
-            <td>
+            <br/><span lang="en-GB">Zenodo record URL(s)</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>wikidata</code></td>
+<td>
               Wikidata QID дела, публикације или издања које је
               повезано са конкретним публикационим записом, ако
               одговарајућа ставка постоји и ако је веза проверена.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>cobiss</code></td>
-            <td>
+            <br/><span lang="en-GB">Wikidata identifier; representation varies by table</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>cobiss</code></td>
+<td>
               COBISS.SR-ID или други релевантан COBISS идентификатор
               библиографског записа.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>cluster</code></td>
-            <td>
+            <br/><span lang="en-GB">COBISS bibliographic identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>cluster</code></td>
+<td>
               Стабилна ознака једног или више истраживачких кластера
               којима је публикација аналитички придружена.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>status</code></td>
-            <td>
+            <br/><span lang="en-GB">Analytical research cluster code(s)</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>
               Ознака степена провере и обраде записа, као што су
               <code>checked</code>, <code>draft</code>,
               <code>needs_update</code>, <code>needs_review</code> или
               <code>waiting_indexing</code>.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Структура фајла publications.json</h2>
-
-      <p>
+            <br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+</tbody>
+</table></div>
+</section></details><details><summary>Структура фајла publications.json</summary><section>
+<h3>Структура фајла publications.json</h3>
+<p>
         Фајл <code>publications.json</code> представља машински читљив
         JSON извоз проверених библиографских записа из
         <code>publications.csv</code>.
       </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Поље</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>name</code></td>
-            <td>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Поље</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>
               Назив скупа података на енглеском језику.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>alternateName</code></td>
-            <td>
+            <br/><span lang="en-GB">Name of dataset or manifest</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>alternateName</code></td>
+<td>
               Алтернативни назив скупа података на српском језику.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>description</code></td>
-            <td>
+            <br/><span lang="en-GB">Alternative name</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>
               Кратак опис функције машински читљивог извоза.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>license</code></td>
-            <td>
+            <br/><span lang="en-GB">Description of export</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>license</code></td>
+<td>
               URL лиценце под којом се објављују метаподаци.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>source</code></td>
-            <td>
+            <br/><span lang="en-GB">Licence URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>
               URL основног CSV извора из кога је JSON генерисан.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>dateModified</code></td>
-            <td>
+            <br/><span lang="en-GB">Source file or evidence resource, depending on table</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>dateModified</code></td>
+<td>
               Датум последњег генерисања или синхронизације извоза.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>recordCount</code></td>
-            <td>
+            <br/><span lang="en-GB">Modification or generation date</span><br/><small>Датум/година као запис / Date or year as recorded</small></td>
+</tr>
+<tr>
+<td><code>recordCount</code></td>
+<td>
               Број публикационих записа укључених у конкретни JSON
               извоз.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>fields</code></td>
-            <td>
+            <br/><span lang="en-GB">Logical record or node count</span><br/><small>Број или празно / Number or blank</small></td>
+</tr>
+<tr>
+<td><code>fields</code></td>
+<td>
               Контролисани списак поља која се користе у публикационим
               записима.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>records</code></td>
-            <td>
+            <br/><span lang="en-GB">List of record fields</span><br/><small>Низ / Array</small></td>
+</tr>
+<tr>
+<td><code>records</code></td>
+<td>
               Низ проверених публикационих записа. Поља одговарају
               структури <code>publications.csv</code>; празне CSV
               вредности могу бити представљене као <code>null</code>.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Структура фајла publications.jsonld</h2>
-
-      <p>
+            <br/><span lang="en-GB">Array of publication records</span><br/><small>Низ / Array</small></td>
+</tr>
+</tbody>
+</table></div>
+</section></details><details><summary>Структура фајла publications.jsonld</summary><section>
+<h3>Структура фајла publications.jsonld</h3>
+<p>
         Фајл <code>publications.jsonld</code> представља семантички
         извоз проверених публикационих записа. Користи JSON-LD и
         Schema.org речник.
       </p>
-
-      <p>
+<p>
         На почетку графа налази се чвор типа <code>Dataset</code>.
         Његово поље <code>hasPart</code> повезује скуп података са
         појединачним публикационим чворовима преко стабилних
         <code>@id</code> идентификатора.
       </p>
-
-      <p>
+<p>
         Основни типови из <code>publications.csv</code> мапирају се на
         одговарајуће Schema.org типове. Књиге и водичи могу бити
         представљени типом <code>Book</code>, поглавља типом
         <code>Chapter</code>, а чланци и радови у зборницима типом
         <code>ScholarlyArticle</code>.
       </p>
-
-      <p>
+<p>
         Појединачни чворови могу садржати библиографски идентификатор,
         DOI као <code>PropertyValue</code>, COBISS идентификатор,
         аутора, годину објављивања, приступну страницу,
         Wikidata везу преко <code>sameAs</code>, репозиторијумске
         записе и везе са истраживачким кластерима.
       </p>
-    </section>
-
-    <section>
-      <h2>Структура фајла wikidata-items.csv</h2>
-
-      <p>
+</section></details><details><summary>Структура фајла wikidata-items.csv</summary><section>
+<h3>Структура фајла wikidata-items.csv</h3>
+<p>
         Фајл <code>wikidata-items.csv</code> представља синхронизовани
         Wikidata слој корпуса. Један ред представља једну Wikidata
         ставку и њену улогу у локалном моделу података.
       </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Колона</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>local_id</code></td>
-            <td>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Колона</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>local_id</code></td>
+<td>
               Локална ознака Wikidata чвора у оквиру корпуса.
               За публикационе ставке по правилу се усклађује са
               стабилним публикационим идентификатором.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>wikidata_qid</code></td>
-            <td>
+            <br/><span lang="en-GB">Local record key, not necessarily publications.id</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>wikidata_qid</code></td>
+<td>
               Wikidata QID идентификатор.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>wikidata_url</code></td>
-            <td>
+            <br/><span lang="en-GB">Wikidata Q identifier</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>wikidata_url</code></td>
+<td>
               Пун URL ка Wikidata ставки.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>item_type</code></td>
-            <td>
+            <br/><span lang="en-GB">Full Wikidata URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>item_type</code></td>
+<td>
               Тип локално моделованог чвора. За публикације се користе
               <code>book</code>, <code>catalogue</code>,
               <code>guidebook</code>, <code>book_chapter</code>,
@@ -935,707 +611,516 @@
               <code>research_cluster</code> и, када је потребно
               техничко праћење Wikidata преусмерења,
               <code>redirect</code>.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>label_sr</code></td>
-            <td>
+            <br/><span lang="en-GB">Local item category</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>label_sr</code></td>
+<td>
               Назив ставке на српском језику, када је доступан.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>label_en</code></td>
-            <td>
+            <br/><span lang="en-GB">Serbian label</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>label_en</code></td>
+<td>
               Назив ставке на енглеском језику.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>description_sr</code></td>
-            <td>
+            <br/><span lang="en-GB">English label</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>description_sr</code></td>
+<td>
               Кратак опис ставке на српском језику, када је доступан.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>description_en</code></td>
-            <td>
+            <br/><span lang="en-GB">Serbian description</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>description_en</code></td>
+<td>
               Кратак опис ставке на енглеском језику, када је доступан.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>site_page</code></td>
-            <td>
+            <br/><span lang="en-GB">English description</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>site_page</code></td>
+<td>
               URL странице која представља, користи или објашњава
               одговарајући чвор.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>related_publication_id</code></td>
-            <td>
+            <br/><span lang="en-GB">Relevant website page URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>related_publication_id</code></td>
+<td>
               Стабилни идентификатор једне или више публикација са
               којима је Wikidata ставка повезана. Више вредности
               раздваја се тачком и запетом.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>related_cluster_id</code></td>
-            <td>
+            <br/><span lang="en-GB">Associated canonical publication identifier(s)</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>related_cluster_id</code></td>
+<td>
               Стабилна ознака једног или више истраживачких кластера
               са којима је ставка повезана.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>relation_to_corpus</code></td>
-            <td>
+            <br/><span lang="en-GB">Associated cluster code(s)</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>relation_to_corpus</code></td>
+<td>
               Контролисана ознака функције Wikidata ставке у корпусу.
               Актуелне вредности укључују
               <code>publication_item</code>, <code>cluster</code>,
               <code>main_framework</code> и
               <code>redirect_item</code>.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>status</code></td>
-            <td>
+            <br/><span lang="en-GB">Role of item within the corpus</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>
               Ознака степена провере или потребе за додатном обрадом
               Wikidata везе.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>checked_date</code></td>
-            <td>
+            <br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>checked_date</code></td>
+<td>
               Датум последње документоване провере записа.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>notes</code></td>
-            <td>
+            <br/><span lang="en-GB">Documented date of last check; preserve original date format</span><br/><small>Датум/година као запис / Date or year as recorded</small></td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>
               Кратка напомена о ставци, њеној улози, односу дела и
               издања, дељеној Wikidata ставки или другом релевантном
               питању.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Структура фајла doi-list.csv</h2>
-
-      <p>
+            <br/><span lang="en-GB">Explanatory notes</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+</tbody>
+</table></div>
+</section></details><details><summary>Структура фајла doi-list.csv</summary><section>
+<h3>Структура фајла doi-list.csv</h3>
+<p>
         Фајл <code>doi-list.csv</code> служи као контролни регистар DOI
         идентификатора и репозиторијумских веза. Он допуњује, али не
         замењује публикациони запис у <code>publications.csv</code>.
       </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Колона</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>local_id</code></td>
-            <td>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Колона</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>local_id</code></td>
+<td>
               Локални кључ DOI записа или приступне странице.
               Историјски настале вредности у овој табели не морају
               увек бити текстуално идентичне стабилном
               <code>publications.id</code>, па се повезивање проверава
               и преко приступне странице и идентификатора.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>page_type</code></td>
-            <td>
+            <br/><span lang="en-GB">Local record key, not necessarily publications.id</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>page_type</code></td>
+<td>
               Тип странице или публикационе јединице у оквиру корпуса.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>title_key</code></td>
-            <td>
+            <br/><span lang="en-GB">Page or publication category</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>title_key</code></td>
+<td>
               Поједностављени облик наслова погодан за претрагу,
               проверу и упоређивање записа. Сличност ових вредности
               сама по себи није доказ да су две публикације истоветне.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>landing_page</code></td>
-            <td>
+            <br/><span lang="en-GB">Normalised title key for matching, not proof of identity</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>landing_page</code></td>
+<td>
               URL приступне странице публикације или другог
               релевантног мрежног извора.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_work_or_edition</code></td>
-            <td>
+            <br/><span lang="en-GB">Publication landing page URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>doi_work_or_edition</code></td>
+<td>
               Главни DOI публикације, рада, књиге, каталога,
               поглавља или конкретног издања, ако постоји.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_work_or_edition_url</code></td>
-            <td>
+            <br/><span lang="en-GB">DOI of work or specific edition</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>doi_work_or_edition_url</code></td>
+<td>
               Пун DOI URL за главни DOI публикације или издања.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_repository</code></td>
-            <td>
+            <br/><span lang="en-GB">Resolver URL of main DOI</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>doi_repository</code></td>
+<td>
               DOI репозиторијумске или депоноване верзије,
               најчешће Zenodo DOI.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>doi_repository_url</code></td>
-            <td>
+            <br/><span lang="en-GB">DOI of deposited version or repository record</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>doi_repository_url</code></td>
+<td>
               Пун DOI URL за репозиторијумску верзију.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>repository_record_url</code></td>
-            <td>
+            <br/><span lang="en-GB">Resolver URL of repository DOI</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>repository_record_url</code></td>
+<td>
               URL ка репозиторијумском запису, на пример Zenodo
               запису, када постоји.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>status</code></td>
-            <td>
+            <br/><span lang="en-GB">Repository record URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>
               Ознака степена провере DOI података.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>checked_date</code></td>
-            <td>
+            <br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>checked_date</code></td>
+<td>
               Датум последње документоване провере DOI података.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>notes</code></td>
-            <td>
+            <br/><span lang="en-GB">Documented date of last check; preserve original date format</span><br/><small>Датум/година као запис / Date or year as recorded</small></td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>
               Кратка напомена о DOI идентификатору, односу више DOI
               бројева, репозиторијумском запису или потреби за
               додатном провером.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="identifier-box">
-      <h2>Разликовање DOI идентификатора</h2>
-
-      <p>
+            <br/><span lang="en-GB">Explanatory notes</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+</tbody>
+</table></div>
+</section></details><details><summary>Разликовање DOI идентификатора</summary><section class="identifier-box">
+<h3>Разликовање DOI идентификатора</h3>
+<p>
         DOI идентификатори распоређени су према функцији коју имају у
         корпусу. Главни DOI публикације, рада, књиге, каталога,
         поглавља или конкретног издања налази се у пољу
         <code>doi_work_or_edition</code>.
       </p>
-
-      <p>
+<p>
         DOI репозиторијумске или депоноване верзије налази се у пољу
         <code>doi_repository</code>. Zenodo DOI се третира као
         репозиторијумски DOI када идентификује депоновану верзију или
         репозиторијумски запис, а не главни DOI изворне публикације.
       </p>
-
-      <p>
+<p>
         Сам Zenodo URL без посебног DOI идентификатора може бити
         наведен у пољу <code>zenodo</code> или
         <code>repository_record_url</code>. Постојање
         репозиторијумског записа зато не подразумева аутоматски да је
         у пољу <code>doi_repository</code> доступан посебан DOI.
       </p>
-
-      <p>
+<p>
         Када однос више DOI идентификатора захтева додатно објашњење,
         оно се наводи у пољу <code>doi_note</code> или
         <code>notes</code>. Записи чији однос није довољно јасан могу
         бити означени статусом <code>needs_review</code>.
       </p>
-    </section>
+</section></details><details><summary>Стабилни идентификатори и односи дела и издања</summary><section>
+<h3>Стабилни идентификатори и односи дела и издања</h3>
+<p>
+        Стабилни <code>id</code> у <code>publications.csv</code>
+        идентификује конкретан публикациони запис у локалном корпусу.
+        Он остаје стабилан приликом накнадног додавања DOI,
+        Wikidata, COBISS или репозиторијумских података.
+      </p>
+<p>
+        Различита издања истог дела могу бити представљена као
+        засебни публикациони записи када имају различиту годину,
+        COBISS запис, DOI или другу библиографски значајну
+        идентификацију.
+      </p>
+<p>
+        Wikidata ставка може, у зависности од начина моделовања на
+        Wikidata, представљати дело у целини или конкретно издање.
+        Зато исти Wikidata QID у изузетним случајевима може бити
+        повезан са више локалних издања. Такав однос мора бити
+        експлицитно документован у пољу <code>notes</code>.
+      </p>
+</section></details></section><section id="entity-layer">
+<h2>3. Ентитетски и релациони слој / <span lang="en-GB">Entity and relation layer</span></h2><p>Ентитетски слој повезује публикације, личности, установе, места, историјске изворе и летелице. Обухват и верзија: <a href="entities/">документација скупа</a> и <a href="entities/entity-manifest.json">манифест</a>. Сви source_id у relations.csv морају упућивати на publications.id.</p><p lang="en-GB">The entity layer connects publications, people, institutions, places, historical sources and aircraft. See the dataset documentation and manifest for scope and version. Every source_id in relations.csv must resolve to publications.id.</p>
 
-    <section>
-      <h2>Структура фајла knowledge-graph.jsonld</h2>
 
-      <p>
+<div class="note">
+<p>
+<strong>Два значења „извора”:</strong> у
+          <code>relations.csv</code>, <code>source_id</code> означава
+          публикацију која пружа доказни контекст за тврдњу. Насупрот томе,
+          ознаке <code>S001…</code> из <code>sources.csv</code>
+          представљају историјске изворе као самосталне ентитете графа.
+        </p>
+<p lang="en">
+<strong>Two meanings of “source”:</strong> in
+          <code>relations.csv</code>, <code>source_id</code> identifies the
+          publication providing the evidential context. By contrast,
+          <code>S001…</code> in <code>sources.csv</code> identify
+          historical sources modelled as graph entities in their own right.
+        </p>
+</div>
+<h3>Простори интерних идентификатора / Internal ID Spaces</h3>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Облик</th><th scope="col">Ентитет</th><th scope="col">Правило</th></tr></thead>
+<tbody>
+<tr><td><code>P001…</code></td><td>Личност / Person</td><td>Стабилан <code>person_id</code>.</td></tr>
+<tr><td><code>I001…</code></td><td>Установа / Institution</td><td>Стабилан <code>institution_id</code>.</td></tr>
+<tr><td><code>PL001…</code></td><td>Место / Place</td><td>Стабилан <code>place_id</code>.</td></tr>
+<tr><td><code>S001…</code></td><td>Историјски извор / Historical source</td><td>Стабилан <code>source_entity_id</code>; није публикациони <code>source_id</code>.</td></tr>
+<tr><td><code>R001…</code></td><td>Однос / Relation</td><td>Стабилан <code>relation_id</code> појединачне тврдње.</td></tr>
+<tr><td><code>RT001…</code></td><td>Тип односа / Relation type</td><td>Стабилан <code>relation_type_id</code> контролисаног предиката.</td></tr>
+<tr><td><code>book-…</code>, <code>article-…</code>, <code>conference_paper-…</code></td><td>Публикација / Publication</td><td>Канонски <code>publications.id</code>; привремене ознаке <code>PUB…</code> нису дозвољене.</td></tr>
+</tbody>
+</table></div>
+<details><summary>people.csv — 14 поља / fields</summary><h3>people.csv</h3><p>Регистар личности обухваћених пилотом.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>person_id</code></td><td>Стабилни интерни ID личности.<br/><span lang="en-GB">Stable person identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовано име на српском и енглеском.<br/><span lang="en-GB">Normalised Serbian name; Normalised English or Latin-script name</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>birth</code>, <code>death</code></td><td>Година или датум рођења и смрти, када су проверени.<br/><span lang="en-GB">Birth date or year as recorded; Death date or year as recorded</span><br/><small>Датум/година као запис / Date or year as recorded</small></td></tr>
+<tr><td><code>occupation_sr</code>, <code>occupation_en</code></td><td>Занимање или јавна улога.<br/><span lang="en-GB">Occupation or role in Serbian; Occupation or role in English</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>wikidata</code>, <code>orcid</code></td><td>Проверени или кандидатски спољни идентификатори.<br/><span lang="en-GB">Wikidata identifier; representation varies by table; ORCID identifier where available</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>source_id</code></td><td>Канонски ID публикације из које је запис изведен.<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>evidence_page_pdf</code></td><td>Страница у коришћеном PDF издању.<br/><span lang="en-GB">Locator in PDF edition</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>evidence_note</code></td><td>Кратко образложење идентификације.<br/><span lang="en-GB">Evidence or identification note</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>verification_status</code></td><td>Ознака порекла и провере, према регистру. Видети контролисане вредности.<br/><span lang="en-GB">Register-specific provenance and verification label.</span></td></tr>
+<tr><td><code>note</code></td><td>Додатна напомена о имену, идентитету или ограничењу.<br/><span lang="en-GB">Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<details><summary>institutions.csv — 16 поља / fields</summary><h3>institutions.csv</h3><p>Регистар установа, организација и сакралних институција.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>institution_id</code></td><td>Стабилни интерни ID установе.<br/><span lang="en-GB">Stable institution identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовани називи.<br/><span lang="en-GB">Normalised Serbian name; Normalised English or Latin-script name</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>institution_type_sr</code>, <code>institution_type_en</code></td><td>Тип установе на оба језика.<br/><span lang="en-GB">Institution category in Serbian; Institution category in English</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>active_from</code>, <code>active_to</code></td><td>Познати временски оквир деловања.<br/><span lang="en-GB">Known beginning of institutional activity; Known end of institutional activity</span><br/><small>Датум/година као запис / Date or year as recorded</small></td></tr>
+<tr><td><code>historical_name_sr</code>, <code>current_name_sr</code></td><td>Историјски и савремени назив када се разликују.<br/><span lang="en-GB">Historical Serbian name; Current Serbian name</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>wikidata</code>, <code>official_url</code></td><td>Спољни идентификатор и званична веб-адреса.<br/><span lang="en-GB">Wikidata identifier; representation varies by table; Official website URL</span><br/><small>Ознака (текст) / Identifier (text) · URI / URI</small></td></tr>
+<tr><td><code>source_id</code>, <code>evidence_page_pdf</code>, <code>evidence_note</code></td><td>Публикациони доказ, место у PDF-у и образложење.<br/><span lang="en-GB">Canonical publication identifier supplying evidence; Locator in PDF edition; Evidence or identification note</span><br/><small>Ознака (текст) / Identifier (text) · Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<details><summary>places.csv — 16 поља / fields</summary><h3>places.csv</h3><p>Регистар насеља, локалитета, меморијалних и сакралних простора.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>place_id</code></td><td>Стабилни интерни ID места.<br/><span lang="en-GB">Stable place identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовани називи.<br/><span lang="en-GB">Normalised Serbian name; Normalised English or Latin-script name</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>place_type_sr</code>, <code>place_type_en</code></td><td>Тип географског или меморијалног простора.<br/><span lang="en-GB">Place category in Serbian; Place category in English</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>historical_names</code></td><td>Историјски и алтернативни називи.<br/><span lang="en-GB">Historical or alternative names</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>country_code</code></td><td>Код државе, по правилу ISO 3166-1 alpha-2.<br/><span lang="en-GB">Country code; not necessarily historical jurisdiction</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>latitude</code>, <code>longitude</code></td><td>Географске координате у децималном формату.<br/><span lang="en-GB">Decimal latitude where recorded; Decimal longitude where recorded</span><br/><small>Децимални број / Decimal</small></td></tr>
+<tr><td><code>wikidata</code>, <code>geonames</code></td><td>Wikidata и GeoNames идентификатори.<br/><span lang="en-GB">Wikidata identifier; representation varies by table; GeoNames identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>source_id</code>, <code>evidence_page_pdf</code>, <code>evidence_note</code></td><td>Публикациони доказ, место у PDF-у и образложење.<br/><span lang="en-GB">Canonical publication identifier supplying evidence; Locator in PDF edition; Evidence or identification note</span><br/><small>Ознака (текст) / Identifier (text) · Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<details><summary>sources.csv — 16 поља / fields</summary><h3>sources.csv</h3><p>Регистар историјских извора моделованих као ентитети.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>source_entity_id</code></td><td>Стабилни ID историјског извора, облика <code>S001…</code>.<br/><span lang="en-GB">Stable historical-source entity identifier, not publication source_id</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>title_sr</code>, <code>title_en</code></td><td>Нормализовани наслов извора.<br/><span lang="en-GB">Serbian or normalised Serbian title; English title or translation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>source_type_sr</code>, <code>source_type_en</code></td><td>Тип извора на оба језика.<br/><span lang="en-GB">Source category in Serbian; Source category in English</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>date_from</code>, <code>date_to</code></td><td>Временски распон настанка или излажења.<br/><span lang="en-GB">Start of documented date range; End of documented date range</span><br/><small>Датум/година као запис / Date or year as recorded</small></td></tr>
+<tr><td><code>language</code></td><td>Језик извора.<br/><span lang="en-GB">Source language code or label</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>place_of_publication_sr</code></td><td>Место објављивања, ако је применљиво.<br/><span lang="en-GB">Place of publication in Serbian</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>preserving_institution_id</code></td><td><code>institution_id</code> установе која чува извор.<br/><span lang="en-GB">Reference to institution_id where applicable</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>wikidata</code>, <code>issn</code></td><td>Спољни нормативни или серијски идентификатори.<br/><span lang="en-GB">Wikidata identifier; representation varies by table; Serial publication identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>source_id</code>, <code>evidence_page_pdf</code></td><td>Публикација-доказ и место у коришћеном PDF-у.<br/><span lang="en-GB">Canonical publication identifier supplying evidence; Locator in PDF edition</span><br/><small>Ознака (текст) / Identifier (text) · Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<details><summary>relations.csv — 8 поља / fields</summary><h3>relations.csv</h3><p>Централна табела тврдњи у облику субјекат → однос → објекат.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>relation_id</code></td><td>Стабилни ID појединачне везе.<br/><span lang="en-GB">Stable statement identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>subject_id</code></td><td>ID ентитета од кога веза полази.<br/><span lang="en-GB">Identifier of subject entity or publication</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>relation</code></td><td>Контролисани предикат из <code>relation-types.csv</code>.<br/><span lang="en-GB">Controlled predicate code</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>object_id</code></td><td>ID ентитета ка коме је веза усмерена.<br/><span lang="en-GB">Identifier of object entity or publication</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>source_id</code></td><td>Канонски ID публикације која пружа доказни контекст.<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>evidence_page</code></td><td>Страница, распон страница или одељак публикације.<br/><span lang="en-GB">Evidence locator, possibly a page, range or section</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>evidence_note</code></td><td>Кратко образложење тврдње.<br/><span lang="en-GB">Evidence or identification note</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>confidence</code></td><td><code>high</code>, <code>medium</code> или <code>low</code>.<br/><span lang="en-GB">Qualitative confidence label, not probability</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<details><summary>relation-types.csv — 16 поља / fields</summary><h3>relation-types.csv</h3><p>Контролисани речник предиката дозвољених у централној табели односа.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
+<tbody>
+<tr><td><code>relation_type_id</code></td><td>Стабилни ID типа односа.<br/><span lang="en-GB">Stable predicate registry identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr>
+<tr><td><code>relation</code></td><td>Канонски машински назив предиката.<br/><span lang="en-GB">Controlled predicate code</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>label_sr</code>, <code>label_en</code></td><td>Читљиве ознаке на српском и енглеском.<br/><span lang="en-GB">Serbian label; English label</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>definition_sr</code>, <code>definition_en</code></td><td>Нормативна дефиниција предиката.<br/><span lang="en-GB">Serbian predicate definition; English predicate definition</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>subject_type</code>, <code>object_type</code></td><td>Дозвољене класе субјекта и објекта.<br/><span lang="en-GB">Permitted subject category; Permitted object category</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>inverse_label_sr</code>, <code>inverse_label_en</code></td><td>Читљива ознака обрнутог смера.<br/><span lang="en-GB">Inverse direction label in Serbian; Inverse direction label in English</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>symmetric</code></td><td>Да ли је однос симетричан.<br/><span lang="en-GB">Symmetry flag in vocabulary; not proof of inferred reverse assertion</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>time_applicability</code></td><td>Да ли однос може или мора имати временско ограничење.<br/><span lang="en-GB">Temporal applicability of predicate</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>source_id_required</code>, <code>evidence_required</code></td><td>Да ли су публикациони извор и доказна белешка обавезни.<br/><span lang="en-GB">Vocabulary requirement for publication reference; Vocabulary requirement for evidence</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>status</code></td><td>Статус предиката у контролисаном речнику.<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+<tr><td><code>note</code></td><td>Правило употребе или ограничење.<br/><span lang="en-GB">Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
+</tbody>
+</table></div></details>
+
+
+<h3>entity-graph.jsonld</h3>
+<p>JSON-LD извоз садржи опис скупа, публикације, ентитете, типове односа и документоване исказе. Број @graph чворова није број јединствених историјских ентитета.<br/><p lang="en-GB">The JSON-LD export contains dataset metadata, publications, entities, relation types and documented statements. The number of @graph nodes is not the number of distinct historical entities.<br/></p></p>
+<h3>entity-manifest.json</h3>
+<p>Манифест ентитетског слоја: version, scope, files; за датотеке path, recordCount, bytes, sha256. Путање су релативне у односу на data/entities/. / Entity manifest: version, scope, files; each file has path, recordCount, bytes and sha256. Paths are relative to data/entities/.</p>
+<details><summary>aircraft.csv — 12 поља / fields</summary><h3>aircraft.csv</h3><p>Регистар летелица, са локалним ID простором HAL-AC-… и очуваном транскрипцијом. Подаци нису сви независно архивски проверени.</p><p lang="en-GB">Aircraft register with local HAL-AC-… identifiers and preserved transcription. Not all records have been independently verified against archives.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Дефиниција / Definition</th></tr></thead><tbody><tr><td><code>aircraft_id</code></td><td>Стабилни локални ID летелице<br/><span lang="en-GB">Stable local aircraft identifier</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr><tr><td><code>serial_number</code></td><td>Серијски број као запис<br/><span lang="en-GB">Serial number as recorded</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr><tr><td><code>aircraft_type</code></td><td>Тип летелице<br/><span lang="en-GB">Aircraft type</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>macr_number</code></td><td>Ознака MACR према грађи<br/><span lang="en-GB">Missing Air Crew Report reference as recorded</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr><tr><td><code>crash_date</code></td><td>Датум пада према грађи<br/><span lang="en-GB">Crash date as recorded</span><br/><small>Датум/година као запис / Date or year as recorded</small></td></tr><tr><td><code>unit_and_route_raw</code></td><td>Изворни подаци о јединици и маршрути<br/><span lang="en-GB">Unnormalised unit and route information</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>source_id</code></td><td>ID публикације<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span><br/><small>Ознака (текст) / Identifier (text)</small></td></tr><tr><td><code>evidence_page</code></td><td>Локатор доказа<br/><span lang="en-GB">Evidence locator, possibly a page, range or section</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>evidence_note</code></td><td>Доказна напомена<br/><span lang="en-GB">Evidence or identification note</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>confidence</code></td><td>Квалитативна ознака поузданости<br/><span lang="en-GB">Qualitative confidence label, not probability</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>verification_status</code></td><td>Статус провере<br/><span lang="en-GB">Provenance and verification label; register-specific</span><br/><small>Текст/ознака / Text or code</small></td></tr><tr><td><code>raw_row</code></td><td>Изворни табеларни ред<br/><span lang="en-GB">Original transcribed table row</span><br/><small>Текст/ознака / Text or code</small></td></tr></tbody></table></div></details><p>Примарне локалне ознаке: publications.id, person_id, institution_id, place_id, source_entity_id, aircraft_id, relation_id и relation_type_id. relation у relations.csv повезује се са истоименим пољем речника, а subject_id и object_id разрешавају се према типовима предиката. preserving_institution_id упућује на institution_id. Ово су логичка правила; није декларисана формална SQL шема.</p><p lang="en-GB">Primary local identifiers are publications.id, person_id, institution_id, place_id, source_entity_id, aircraft_id, relation_id and relation_type_id. relations.csv relation matches the same field in the vocabulary; subject_id and object_id resolve according to predicate types. preserving_institution_id refers to institution_id. These are logical rules, not a formal SQL schema.</p></section><section id="vocabularies"><h2>4. Семантички речници / Semantic vocabularies</h2><p>Предикат, класа ентитета, тематски појам и статус обраде имају различите функције. Домен и опсег одређују дозвољене типове субјекта и објекта у локалном речнику.</p><p lang="en-GB">Predicates, entity classes, themes and processing statuses serve distinct purposes. Domain and range describe permitted subject and object types in the local vocabulary.</p><p><a href="entities/relation-types.csv">relation-types.csv</a> · <a href="urban/predicate_dictionary.csv">predicate_dictionary.csv</a> · <a href="urban/theme_vocabulary.csv">theme_vocabulary.csv</a></p><p>usesSource повезује публикацију са историјским извором који користи; preservesSource повезује установу са извором који чува. Локални предикати нису аутоматски еквивалентни CIDOC CRM својствима.</p><p lang="en-GB">usesSource links a publication to a historical source it uses; preservesSource links an institution to a source it holds. Local predicates are not automatically equivalent to CIDOC CRM properties.</p><details><summary>Структура фајла knowledge-graph.jsonld</summary><section>
+<h3>Структура фајла knowledge-graph.jsonld</h3>
+<p>
         Фајл <code>knowledge-graph.jsonld</code> користи JSON-LD и
         речник Schema.org. Поље <code>@graph</code> садржи главне
         структурне чворове дигиталног научног корпуса.
       </p>
-
-      <p>
+<p>
         Основни чворови обухватају аутора
         (<code>Person</code>), веб-сајт (<code>WebSite</code>),
         улазну страницу графа знања (<code>CollectionPage</code>),
         отворени скуп података (<code>Dataset</code>), главни
         истраживачки оквир и тематске истраживачке кластере.
       </p>
-
-      <p>
+<p>
         Стабилни <code>@id</code> идентификатори користе се тако да
         различити JSON-LD документи могу упућивати на исти ентитет без
         поновног стварања независних анонимних чворова.
       </p>
-
-      <p lang="en">
+<p lang="en">
         The <code>knowledge-graph.jsonld</code> file uses JSON-LD and
         the Schema.org vocabulary. Stable <code>@id</code> values
         connect the author, website, graph entry page, open dataset,
         main research framework and thematic clusters across the
         machine-readable data layer.
       </p>
-    </section>
-
-    <section>
-      <h2>Структура фајла manifest.json</h2>
-
-      <p>
-        <code>manifest.json</code> је технички манифест интегритета
-        главних машински читљивих извоза. Он се регенерише након
-        завршетка измена у контролисаним фајловима.
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Поље</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>schemaVersion</code></td>
-            <td>
-              Верзија локалног формата манифеста.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>name</code></td>
-            <td>
-              Назив и функција манифеста.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>dateModified</code></td>
-            <td>
-              Датум генерисања актуелне верзије манифеста.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>algorithm</code></td>
-            <td>
-              Алгоритам који се користи за контролни збир.
-              У актуелном моделу користи се <code>SHA-256</code>.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>files</code></td>
-            <td>
-              Низ контролисаних датотека и њихових техничких
-              метаподатака.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>path</code></td>
-            <td>
-              Релативна путања датотеке у репозиторијуму.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>contentUrl</code></td>
-            <td>
-              Јавни URL контролисане датотеке.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>encodingFormat</code></td>
-            <td>
-              MIME тип или машински читљива ознака формата датотеке.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>byteSize</code></td>
-            <td>
-              Тачна величина датотеке у бајтовима у тренутку
-              генерисања манифеста.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>sha256</code></td>
-            <td>
-              SHA-256 контролни збир садржаја датотеке. Промена макар
-              једног бајта доводи до промене ове вредности.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>recordCount</code></td>
-            <td>
-              Логички број записа или чворова у конкретном извозу.
-              Код CSV фајлова заглавље се не рачуна као запис.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p class="small-note">
-        Манифест треба генерисати као последњи корак после свих измена
-        контролисаних датотека, јер свака накнадна промена мења
-        величину и SHA-256 вредност одговарајућег фајла.
-      </p>
-    </section>
-
-    <section id="entity-layer">
-      <h2>Ентитетски и релациони слој / Entity and Relation Layer</h2>
-
-      <p>
-        Верзија 0.2 повезује десет публикација са 34 личности, 26 установа,
-        26 места и 18 историјских извора посредством 259 односа и
-        контролисаног речника од 22 типа односа. Сви
-        <code>source_id</code> идентификатори у <code>relations.csv</code>
-        морају одговарати вредностима поља <code>id</code> у главном
-        <code>publications.csv</code>.
-      </p>
-
-      <p lang="en">
-        Version 0.2 connects ten publications with 34 people, 26 institutions,
-        26 places and 18 historical sources through 259 relations and a
-        controlled vocabulary of 22 relation types. Every
-        <code>source_id</code> in <code>relations.csv</code> must match an
-        <code>id</code> in the main <code>publications.csv</code> file.
-      </p>
-
-      <div class="note">
-        <p>
-          <strong>Два значења „извора”:</strong> у
-          <code>relations.csv</code>, <code>source_id</code> означава
-          публикацију која пружа доказни контекст за тврдњу. Насупрот томе,
-          ознаке <code>S001–S018</code> из <code>sources.csv</code>
-          представљају историјске изворе као самосталне ентитете графа.
-        </p>
-        <p lang="en">
-          <strong>Two meanings of “source”:</strong> in
-          <code>relations.csv</code>, <code>source_id</code> identifies the
-          publication providing the evidential context. By contrast,
-          <code>S001–S018</code> in <code>sources.csv</code> identify
-          historical sources modelled as graph entities in their own right.
-        </p>
-      </div>
-
-      <h3>Простори интерних идентификатора / Internal ID Spaces</h3>
-      <table>
-        <thead><tr><th scope="col">Облик</th><th scope="col">Ентитет</th><th scope="col">Правило</th></tr></thead>
-        <tbody>
-          <tr><td><code>P001…</code></td><td>Личност / Person</td><td>Стабилан <code>person_id</code>.</td></tr>
-          <tr><td><code>I001…</code></td><td>Установа / Institution</td><td>Стабилан <code>institution_id</code>.</td></tr>
-          <tr><td><code>PL001…</code></td><td>Место / Place</td><td>Стабилан <code>place_id</code>.</td></tr>
-          <tr><td><code>S001…</code></td><td>Историјски извор / Historical source</td><td>Стабилан <code>source_entity_id</code>; није публикациони <code>source_id</code>.</td></tr>
-          <tr><td><code>R001…</code></td><td>Однос / Relation</td><td>Стабилан <code>relation_id</code> појединачне тврдње.</td></tr>
-          <tr><td><code>RT001…</code></td><td>Тип односа / Relation type</td><td>Стабилан <code>relation_type_id</code> контролисаног предиката.</td></tr>
-          <tr><td><code>book-…</code>, <code>article-…</code>, <code>conference_paper-…</code></td><td>Публикација / Publication</td><td>Канонски <code>publications.id</code>; привремене ознаке <code>PUB…</code> нису дозвољене.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>people.csv</h3>
-      <p>Регистар личности обухваћених пилотом.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>person_id</code></td><td>Стабилни интерни ID личности.</td></tr>
-          <tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовано име на српском и енглеском.</td></tr>
-          <tr><td><code>birth</code>, <code>death</code></td><td>Година или датум рођења и смрти, када су проверени.</td></tr>
-          <tr><td><code>occupation_sr</code>, <code>occupation_en</code></td><td>Занимање или јавна улога.</td></tr>
-          <tr><td><code>wikidata</code>, <code>orcid</code></td><td>Проверени или кандидатски спољни идентификатори.</td></tr>
-          <tr><td><code>source_id</code></td><td>Канонски ID публикације из које је запис изведен.</td></tr>
-          <tr><td><code>evidence_page_pdf</code></td><td>Страница у коришћеном PDF издању.</td></tr>
-          <tr><td><code>evidence_note</code></td><td>Кратко образложење идентификације.</td></tr>
-          <tr><td><code>verification_status</code></td><td><code>verified</code>, <code>candidate</code> или <code>local</code>.</td></tr>
-          <tr><td><code>note</code></td><td>Додатна напомена о имену, идентитету или ограничењу.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>institutions.csv</h3>
-      <p>Регистар установа, организација и сакралних институција.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>institution_id</code></td><td>Стабилни интерни ID установе.</td></tr>
-          <tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовани називи.</td></tr>
-          <tr><td><code>institution_type_sr</code>, <code>institution_type_en</code></td><td>Тип установе на оба језика.</td></tr>
-          <tr><td><code>active_from</code>, <code>active_to</code></td><td>Познати временски оквир деловања.</td></tr>
-          <tr><td><code>historical_name_sr</code>, <code>current_name_sr</code></td><td>Историјски и савремени назив када се разликују.</td></tr>
-          <tr><td><code>wikidata</code>, <code>official_url</code></td><td>Спољни идентификатор и званична веб-адреса.</td></tr>
-          <tr><td><code>source_id</code>, <code>evidence_page_pdf</code>, <code>evidence_note</code></td><td>Публикациони доказ, место у PDF-у и образложење.</td></tr>
-          <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>places.csv</h3>
-      <p>Регистар насеља, локалитета, меморијалних и сакралних простора.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>place_id</code></td><td>Стабилни интерни ID места.</td></tr>
-          <tr><td><code>name_sr</code>, <code>name_en</code></td><td>Нормализовани називи.</td></tr>
-          <tr><td><code>place_type_sr</code>, <code>place_type_en</code></td><td>Тип географског или меморијалног простора.</td></tr>
-          <tr><td><code>historical_names</code></td><td>Историјски и алтернативни називи.</td></tr>
-          <tr><td><code>country_code</code></td><td>Код државе, по правилу ISO 3166-1 alpha-2.</td></tr>
-          <tr><td><code>latitude</code>, <code>longitude</code></td><td>Географске координате у децималном формату.</td></tr>
-          <tr><td><code>wikidata</code>, <code>geonames</code></td><td>Wikidata и GeoNames идентификатори.</td></tr>
-          <tr><td><code>source_id</code>, <code>evidence_page_pdf</code>, <code>evidence_note</code></td><td>Публикациони доказ, место у PDF-у и образложење.</td></tr>
-          <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>sources.csv</h3>
-      <p>Регистар историјских извора моделованих као ентитети.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>source_entity_id</code></td><td>Стабилни ID историјског извора, облика <code>S001…</code>.</td></tr>
-          <tr><td><code>title_sr</code>, <code>title_en</code></td><td>Нормализовани наслов извора.</td></tr>
-          <tr><td><code>source_type_sr</code>, <code>source_type_en</code></td><td>Тип извора на оба језика.</td></tr>
-          <tr><td><code>date_from</code>, <code>date_to</code></td><td>Временски распон настанка или излажења.</td></tr>
-          <tr><td><code>language</code></td><td>Језик извора.</td></tr>
-          <tr><td><code>place_of_publication_sr</code></td><td>Место објављивања, ако је применљиво.</td></tr>
-          <tr><td><code>preserving_institution_id</code></td><td><code>institution_id</code> установе која чува извор.</td></tr>
-          <tr><td><code>wikidata</code>, <code>issn</code></td><td>Спољни нормативни или серијски идентификатори.</td></tr>
-          <tr><td><code>source_id</code>, <code>evidence_page_pdf</code></td><td>Публикација-доказ и место у коришћеном PDF-у.</td></tr>
-          <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>relations.csv</h3>
-      <p>Централна табела тврдњи у облику субјекат → однос → објекат.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>relation_id</code></td><td>Стабилни ID појединачне везе.</td></tr>
-          <tr><td><code>subject_id</code></td><td>ID ентитета од кога веза полази.</td></tr>
-          <tr><td><code>relation</code></td><td>Контролисани предикат из <code>relation-types.csv</code>.</td></tr>
-          <tr><td><code>object_id</code></td><td>ID ентитета ка коме је веза усмерена.</td></tr>
-          <tr><td><code>source_id</code></td><td>Канонски ID публикације која пружа доказни контекст.</td></tr>
-          <tr><td><code>evidence_page</code></td><td>Страница, распон страница или одељак публикације.</td></tr>
-          <tr><td><code>evidence_note</code></td><td>Кратко образложење тврдње.</td></tr>
-          <tr><td><code>confidence</code></td><td><code>high</code>, <code>medium</code> или <code>low</code>.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>relation-types.csv</h3>
-      <p>Контролисани речник предиката дозвољених у централној табели односа.</p>
-      <table>
-        <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
-        <tbody>
-          <tr><td><code>relation_type_id</code></td><td>Стабилни ID типа односа.</td></tr>
-          <tr><td><code>relation</code></td><td>Канонски машински назив предиката.</td></tr>
-          <tr><td><code>label_sr</code>, <code>label_en</code></td><td>Читљиве ознаке на српском и енглеском.</td></tr>
-          <tr><td><code>definition_sr</code>, <code>definition_en</code></td><td>Нормативна дефиниција предиката.</td></tr>
-          <tr><td><code>subject_type</code>, <code>object_type</code></td><td>Дозвољене класе субјекта и објекта.</td></tr>
-          <tr><td><code>inverse_label_sr</code>, <code>inverse_label_en</code></td><td>Читљива ознака обрнутог смера.</td></tr>
-          <tr><td><code>symmetric</code></td><td>Да ли је однос симетричан.</td></tr>
-          <tr><td><code>time_applicability</code></td><td>Да ли однос може или мора имати временско ограничење.</td></tr>
-          <tr><td><code>source_id_required</code>, <code>evidence_required</code></td><td>Да ли су публикациони извор и доказна белешка обавезни.</td></tr>
-          <tr><td><code>status</code></td><td>Статус предиката у контролисаном речнику.</td></tr>
-          <tr><td><code>note</code></td><td>Правило употребе или ограничење.</td></tr>
-        </tbody>
-      </table>
-
-      <h3>entity-graph.jsonld</h3>
-      <p>
-        Машински читљиви извоз верзије 0.2 садржи 396 чворова у
-        <code>@graph</code>: опис скупа, десет публикација, ентитете,
-        контролисане типове односа и 259 изворно заснованих тврдњи.
-        Стабилни <code>@id</code> повезује JSON-LD чворове са CSV табелама.
-      </p>
-
-      <h3>entity-manifest.json</h3>
-      <p>
-        Засебни манифест ентитетског слоја бележи верзију и обухват скупа,
-        као и <code>path</code>, <code>contentUrl</code>,
-        <code>encodingFormat</code>, <code>byteSize</code>,
-        <code>sha256</code> и <code>recordCount</code> за сваки од седам
-        ентитетских извоза. Код <code>entity-graph.jsonld</code>, број записа
-        означава број чворова у <code>@graph</code>.
-      </p>
-    </section>
-
-    <section>
-      <h2>Контролисане вредности</h2>
-
-      <h3>Статус провере</h3>
-
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Вредност</th>
-            <th scope="col">Значење</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr>
-            <td><code>checked</code></td>
-            <td>
+</section></details></section><section id="modules"><h2>5. Специјализовани скупови / Specialised datasets</h2><p>Специјализовани скупови имају засебне шеме, ID просторе и доказна правила. Не подразумевају потпуну интеграцију у матични граф.</p><p lang="en-GB">Specialised datasets have distinct schemas, identifier spaces and evidence policies. Their presence does not imply full integration into the core graph.</p><h3><a href="urban/">Историографија социјалистичких градова / Historiography of Socialist Cities</a></h3><p>CSV дијалект са тачком са запетом. Тематски и библиографски искази нису историјске чињенице; кандидатске ауторске ознаке нису канонске личности. RDF граф и индекс претраге су засебне дистрибуције. Формална SHACL провера урбаног издања је одложена; видети манифест.</p><p lang="en-GB">Semicolon-delimited CSV. Thematic and bibliographic assertions are not historical facts; candidate author labels are not canonical persons. RDF graph and search index are separate distributions. Formal SHACL validation of the urban release was deferred; consult the manifest.</p><details><summary>urban/bibliography.csv — 6 поља / fields</summary><p>Јединица записа: Библиографски запис.</p><p lang="en-GB">Unit of record: Bibliographic record.</p><p><a href="urban/bibliography.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>ID записа</code></td><td>Идентификатор библиографског записа<br/><span lang="en-GB">Record identifier</span></td></tr><tr><td><code>Библиографски навод</code></td><td>Библиографски опис<br/><span lang="en-GB">Citation text</span></td></tr><tr><td><code>Шифра области</code></td><td>Тематски код<br/><span lang="en-GB">Theme code</span></td></tr><tr><td><code>Тематска област</code></td><td>Назив теме<br/><span lang="en-GB">Theme label</span></td></tr><tr><td><code>DOI</code></td><td>DOI ако је наведен<br/><span lang="en-GB">DOI where recorded</span></td></tr><tr><td><code>Статус цитирања V.11</code></td><td>Статус према референтној верзији рукописа<br/><span lang="en-GB">Citation status relative to reference manuscript version</span></td></tr></tbody></table></div></details><details><summary>urban/predicate_dictionary.csv — 6 поља / fields</summary><p>Јединица записа: Дефиниција предиката.</p><p lang="en-GB">Unit of record: Predicate definition.</p><p><a href="urban/predicate_dictionary.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>predicate</code></td><td>Ознака предиката<br/><span lang="en-GB">Predicate code</span></td></tr><tr><td><code>layer</code></td><td>Слој исказа<br/><span lang="en-GB">Assertion layer</span></td></tr><tr><td><code>label_sr</code></td><td>Српска ознака<br/><span lang="en-GB">Serbian label</span></td></tr><tr><td><code>domain</code></td><td>Домен<br/><span lang="en-GB">Domain</span></td></tr><tr><td><code>range</code></td><td>Опсег<br/><span lang="en-GB">Range</span></td></tr><tr><td><code>restriction</code></td><td>Ограничење употребе<br/><span lang="en-GB">Usage restriction</span></td></tr></tbody></table></div></details><details><summary>urban/theme_vocabulary.csv — 4 поља / fields</summary><p>Јединица записа: Тематски појам.</p><p lang="en-GB">Unit of record: Theme concept.</p><p><a href="urban/theme_vocabulary.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>code</code></td><td>Тематски код<br/><span lang="en-GB">Theme code</span></td></tr><tr><td><code>canonical_label</code></td><td>Канонска ознака<br/><span lang="en-GB">Canonical label</span></td></tr><tr><td><code>count</code></td><td>Број према тематском регистру<br/><span lang="en-GB">Count in theme register</span></td></tr><tr><td><code>original_labels</code></td><td>Изворне ознаке<br/><span lang="en-GB">Original labels</span></td></tr></tbody></table></div></details><details><summary>urban/urban_entities.csv — 4 поља / fields</summary><p>Јединица записа: Семантички чвор.</p><p lang="en-GB">Unit of record: Semantic node.</p><p><a href="urban/urban_entities.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>uri</code></td><td>URI чвора<br/><span lang="en-GB">Node URI</span></td></tr><tr><td><code>type</code></td><td>Тип чвора<br/><span lang="en-GB">Node type</span></td></tr><tr><td><code>id</code></td><td>Локални ID<br/><span lang="en-GB">Local identifier</span></td></tr><tr><td><code>label</code></td><td>Ознака<br/><span lang="en-GB">Label</span></td></tr></tbody></table></div></details><details><summary>urban/urban_relations.csv — 24 поља / fields</summary><p>Јединица записа: Библиографски или аналитички исказ.</p><p lang="en-GB">Unit of record: Bibliographic or analytical assertion.</p><p><a href="urban/urban_relations.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>relation_id</code></td><td>ID исказа<br/><span lang="en-GB">Statement identifier</span></td></tr><tr><td><code>record_id</code></td><td>ID библиографског записа<br/><span lang="en-GB">Bibliographic record identifier</span></td></tr><tr><td><code>predicate</code></td><td>Предикат<br/><span lang="en-GB">Predicate</span></td></tr><tr><td><code>label</code></td><td>Ознака исказа<br/><span lang="en-GB">Statement label</span></td></tr><tr><td><code>scope</code></td><td>Обухват исказа<br/><span lang="en-GB">Assertion scope</span></td></tr><tr><td><code>evidence_level</code></td><td>Врста доказног ослонца<br/><span lang="en-GB">Evidence category</span></td></tr><tr><td><code>source</code></td><td>Порекло<br/><span lang="en-GB">Source</span></td></tr><tr><td><code>evidence</code></td><td>Доказни текст<br/><span lang="en-GB">Evidence</span></td></tr><tr><td><code>mention_id</code></td><td>ID навођења<br/><span lang="en-GB">Mention identifier</span></td></tr><tr><td><code>lexical_candidate_id</code></td><td>ID лексичког кандидата<br/><span lang="en-GB">Lexical candidate identifier</span></td></tr><tr><td><code>author_order</code></td><td>Редослед аутора<br/><span lang="en-GB">Author order</span></td></tr><tr><td><code>identity_policy</code></td><td>Правило идентификације<br/><span lang="en-GB">Identity policy</span></td></tr><tr><td><code>parent_id</code></td><td>Надређени запис<br/><span lang="en-GB">Parent identifier</span></td></tr><tr><td><code>assertion_uri</code></td><td>URI исказа<br/><span lang="en-GB">Assertion URI</span></td></tr><tr><td><code>subject_uri</code></td><td>URI субјекта<br/><span lang="en-GB">Subject URI</span></td></tr><tr><td><code>object_value</code></td><td>Вредност објекта<br/><span lang="en-GB">Object value</span></td></tr><tr><td><code>object_kind</code></td><td>Врста објекта<br/><span lang="en-GB">Object kind</span></td></tr><tr><td><code>layer</code></td><td>Слој<br/><span lang="en-GB">Layer</span></td></tr><tr><td><code>verification_status</code></td><td>Статус провере<br/><span lang="en-GB">Verification status</span></td></tr><tr><td><code>source_version</code></td><td>Верзија извора<br/><span lang="en-GB">Source version</span></td></tr><tr><td><code>evidence_locator</code></td><td>Локатор доказа<br/><span lang="en-GB">Evidence locator</span></td></tr><tr><td><code>projection_status</code></td><td>Статус пројекције<br/><span lang="en-GB">Projection status</span></td></tr><tr><td><code>historical_assertion</code></td><td>Ознака историјског исказа<br/><span lang="en-GB">Historical assertion flag</span></td></tr><tr><td><code>canonical_identity</code></td><td>Ознака канонског идентитета<br/><span lang="en-GB">Canonical identity flag</span></td></tr></tbody></table></div></details><h3><a href="1901/">Историјски спискови из 1901. / Historical lists of 1901</a></h3><p>Јединица је документовано навођење, не нужно јединствена личност. Категорија одликовања може бити изведена из наслова; граничне случајеве треба проверити визуелно.</p><p lang="en-GB">A record is a source attestation, not necessarily a distinct person. Award categories may be inferred from headings; boundary cases need visual review.</p><details><summary>1901/awards-source-attested.csv — 10 поља / fields</summary><p>Јединица записа: Изворно навођење или контролни запис.</p><p lang="en-GB">Unit of record: Source attestation or audit record.</p><p><a href="1901/awards-source-attested.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>record_id</code></td><td>ID изворног записа<br/><span lang="en-GB">Local source record identifier</span></td></tr><tr><td><code>person_name_as_source</code></td><td>Име према извору<br/><span lang="en-GB">Person name in source</span></td></tr><tr><td><code>award_category_as_source</code></td><td>Категорија одликовања према извору<br/><span lang="en-GB">Award category as recorded</span></td></tr><tr><td><code>source_entry</code></td><td>Изворна одредница<br/><span lang="en-GB">Transcribed source entry</span></td></tr><tr><td><code>printed_page</code></td><td>Штампана страна<br/><span lang="en-GB">Printed page locator</span></td></tr><tr><td><code>pdf_page</code></td><td>PDF страна<br/><span lang="en-GB">PDF page locator</span></td></tr><tr><td><code>source_id</code></td><td>ID публикације<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span></td></tr><tr><td><code>person_candidate_id</code></td><td>Кандидатски ID личности<br/><span lang="en-GB">Candidate person identifier, not confirmed identity</span></td></tr><tr><td><code>verification_status</code></td><td>Статус провере<br/><span lang="en-GB">Provenance and verification label; register-specific</span></td></tr><tr><td><code>note</code></td><td>Напомена<br/><span lang="en-GB">Additional explanation or limitation</span></td></tr></tbody></table></div></details><details><summary>1901/senators-source-attested.csv — 10 поља / fields</summary><p>Јединица записа: Изворно навођење или контролни запис.</p><p lang="en-GB">Unit of record: Source attestation or audit record.</p><p><a href="1901/senators-source-attested.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>record_id</code></td><td>ID изворног записа<br/><span lang="en-GB">Local source record identifier</span></td></tr><tr><td><code>category</code></td><td>Категорија<br/><span lang="en-GB">Source category</span></td></tr><tr><td><code>name_as_source</code></td><td>Име према извору<br/><span lang="en-GB">Name as recorded in source</span></td></tr><tr><td><code>source_entry</code></td><td>Изворна одредница<br/><span lang="en-GB">Transcribed source entry</span></td></tr><tr><td><code>printed_page</code></td><td>Штампана страна<br/><span lang="en-GB">Printed page locator</span></td></tr><tr><td><code>pdf_page</code></td><td>PDF страна<br/><span lang="en-GB">PDF page locator</span></td></tr><tr><td><code>status</code></td><td>Статус<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span></td></tr><tr><td><code>source_id</code></td><td>ID публикације<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span></td></tr><tr><td><code>year</code></td><td>Година<br/><span lang="en-GB">Year of publication or edition</span></td></tr><tr><td><code>verification_status</code></td><td>Статус провере<br/><span lang="en-GB">Provenance and verification label; register-specific</span></td></tr></tbody></table></div></details><details><summary>1901/deputies-source-attested.csv — 10 поља / fields</summary><p>Јединица записа: Изворно навођење или контролни запис.</p><p lang="en-GB">Unit of record: Source attestation or audit record.</p><p><a href="1901/deputies-source-attested.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>record_id</code></td><td>ID изворног записа<br/><span lang="en-GB">Local source record identifier</span></td></tr><tr><td><code>person_name_as_printed</code></td><td>Име као у штампаном извору<br/><span lang="en-GB">Person name as printed</span></td></tr><tr><td><code>district</code></td><td>Округ<br/><span lang="en-GB">District as recorded</span></td></tr><tr><td><code>role</code></td><td>Улога<br/><span lang="en-GB">Role as recorded</span></td></tr><tr><td><code>year</code></td><td>Година<br/><span lang="en-GB">Year of publication or edition</span></td></tr><tr><td><code>source_entry</code></td><td>Изворна одредница<br/><span lang="en-GB">Transcribed source entry</span></td></tr><tr><td><code>printed_page</code></td><td>Штампана страна<br/><span lang="en-GB">Printed page locator</span></td></tr><tr><td><code>pdf_page</code></td><td>PDF страна<br/><span lang="en-GB">PDF page locator</span></td></tr><tr><td><code>source_id</code></td><td>ID публикације<br/><span lang="en-GB">Canonical publication identifier supplying evidence</span></td></tr><tr><td><code>status</code></td><td>Статус<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span></td></tr></tbody></table></div></details><details><summary>1901/heading-boundary-audit.csv — 8 поља / fields</summary><p>Јединица записа: Изворно навођење или контролни запис.</p><p lang="en-GB">Unit of record: Source attestation or audit record.</p><p><a href="1901/heading-boundary-audit.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>record_id</code></td><td>ID изворног записа<br/><span lang="en-GB">Local source record identifier</span></td></tr><tr><td><code>pdf_page</code></td><td>PDF страна<br/><span lang="en-GB">PDF page locator</span></td></tr><tr><td><code>printed_page</code></td><td>Штампана страна<br/><span lang="en-GB">Printed page locator</span></td></tr><tr><td><code>award_heading</code></td><td>Наслов категорије<br/><span lang="en-GB">Award section heading</span></td></tr><tr><td><code>boundary_type</code></td><td>Врста границе наслова<br/><span lang="en-GB">Heading boundary category</span></td></tr><tr><td><code>needs_manual_visual_confirmation</code></td><td>Потреба за визуелном провером<br/><span lang="en-GB">Manual visual confirmation flag</span></td></tr><tr><td><code>heading_visible_on_same_or_previous_page</code></td><td>Видљивост наслова<br/><span lang="en-GB">Heading visibility flag</span></td></tr><tr><td><code>review_status</code></td><td>Статус ревизије<br/><span lang="en-GB">Review status</span></td></tr></tbody></table></div></details><h3><a href="heritage/ovcar-kablar-2024/">Иконографски и именски регистри / Iconographic and personal-name indexes</a></h3><p>Регистарска одредница, појављивање на страници и релација нису исте јединице. Подударност локатора са поглављем не доказује атрибуцију. Статус интеграције проверити у манифесту; назив suggested-graph-relations не значи да су све везе још само предлози.</p><p lang="en-GB">Index terms, page occurrences and relations are different units. A locator within a chapter does not establish attribution. Check integration status in the manifest; the filename suggested-graph-relations does not mean all entries remain proposals.</p><details><summary>heritage/ovcar-kablar-2024/personal-name-index.csv — 9 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/personal-name-index.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>term</code></td><td>Регистарска одредница<br/><span lang="en-GB">Index term</span></td></tr><tr><td><code>heading</code></td><td>Наслов у регистру<br/><span lang="en-GB">Index heading</span></td></tr><tr><td><code>printed_pages</code></td><td>Штампане стране<br/><span lang="en-GB">Printed page locators</span></td></tr><tr><td><code>page_count</code></td><td>Број локатора страна<br/><span lang="en-GB">Number of page references as recorded</span></td></tr><tr><td><code>index_page</code></td><td>Страна регистра<br/><span lang="en-GB">Index page locator</span></td></tr><tr><td><code>source_publication_id</code></td><td>ID изворне публикације<br/><span lang="en-GB">Publication identifier supplying data</span></td></tr><tr><td><code>status</code></td><td>Статус<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span></td></tr><tr><td><code>raw_entry</code></td><td>Изворни регистарски запис<br/><span lang="en-GB">Transcribed original index entry</span></td></tr><tr><td><code>person_index_entry_id</code></td><td>ID именске одреднице<br/><span lang="en-GB">Local personal-name index entry identifier</span></td></tr></tbody></table></div></details><details><summary>heritage/ovcar-kablar-2024/iconographic-index.csv — 9 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/iconographic-index.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>term</code></td><td>Регистарска одредница<br/><span lang="en-GB">Index term</span></td></tr><tr><td><code>heading</code></td><td>Наслов у регистру<br/><span lang="en-GB">Index heading</span></td></tr><tr><td><code>printed_pages</code></td><td>Штампане стране<br/><span lang="en-GB">Printed page locators</span></td></tr><tr><td><code>page_count</code></td><td>Број локатора страна<br/><span lang="en-GB">Number of page references as recorded</span></td></tr><tr><td><code>index_page</code></td><td>Страна регистра<br/><span lang="en-GB">Index page locator</span></td></tr><tr><td><code>source_publication_id</code></td><td>ID изворне публикације<br/><span lang="en-GB">Publication identifier supplying data</span></td></tr><tr><td><code>status</code></td><td>Статус<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span></td></tr><tr><td><code>raw_entry</code></td><td>Изворни регистарски запис<br/><span lang="en-GB">Transcribed original index entry</span></td></tr><tr><td><code>term_id</code></td><td>ID иконографске одреднице<br/><span lang="en-GB">Local iconographic term identifier</span></td></tr></tbody></table></div></details><details><summary>heritage/ovcar-kablar-2024/iconography-by-chapter.csv — 7 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/iconography-by-chapter.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>iconographic_term_id</code></td><td>ID иконографског појма<br/><span lang="en-GB">Iconographic term reference</span></td></tr><tr><td><code>iconographic_term</code></td><td>Иконографска одредница<br/><span lang="en-GB">Iconographic term label</span></td></tr><tr><td><code>chapter</code></td><td>Поглавље<br/><span lang="en-GB">Chapter label</span></td></tr><tr><td><code>institution_id</code></td><td>ID установе<br/><span lang="en-GB">Stable institution identifier</span></td></tr><tr><td><code>pages_within_chapter</code></td><td>Стране у поглављу<br/><span lang="en-GB">Page references within chapter</span></td></tr><tr><td><code>relation_status</code></td><td>Статус односа<br/><span lang="en-GB">Relation processing status</span></td></tr><tr><td><code>source_publication_id</code></td><td>ID изворне публикације<br/><span lang="en-GB">Publication identifier supplying data</span></td></tr></tbody></table></div></details><details><summary>heritage/ovcar-kablar-2024/map-places.csv — 7 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/map-places.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>name_sr</code></td><td>Српски назив<br/><span lang="en-GB">Normalised Serbian name</span></td></tr><tr><td><code>feature_type</code></td><td>Тип картографског објекта<br/><span lang="en-GB">Map feature type</span></td></tr><tr><td><code>existing_place_id</code></td><td>Постојећи ID места<br/><span lang="en-GB">Reference to existing place register where available</span></td></tr><tr><td><code>source_locator</code></td><td>Локатор извора<br/><span lang="en-GB">Source locator</span></td></tr><tr><td><code>source_publication_id</code></td><td>ID изворне публикације<br/><span lang="en-GB">Publication identifier supplying data</span></td></tr><tr><td><code>confidence</code></td><td>Ознака поузданости<br/><span lang="en-GB">Qualitative confidence label, not probability</span></td></tr><tr><td><code>notes</code></td><td>Напомене<br/><span lang="en-GB">Explanatory notes</span></td></tr></tbody></table></div></details><details><summary>heritage/ovcar-kablar-2024/monastery-chapters.csv — 5 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/monastery-chapters.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>chapter_name</code></td><td>Назив поглавља<br/><span lang="en-GB">Chapter name</span></td></tr><tr><td><code>from_page</code></td><td>Почетна страна<br/><span lang="en-GB">Beginning page</span></td></tr><tr><td><code>to_page</code></td><td>Завршна страна<br/><span lang="en-GB">Ending page</span></td></tr><tr><td><code>existing_institution_id</code></td><td>Постојећи ID установе<br/><span lang="en-GB">Reference to existing institution where available</span></td></tr><tr><td><code>source_publication_id</code></td><td>ID изворне публикације<br/><span lang="en-GB">Publication identifier supplying data</span></td></tr></tbody></table></div></details><details><summary>heritage/ovcar-kablar-2024/suggested-graph-relations.csv — 6 поља / fields</summary><p>Јединица записа: Регистарска одредница, локатор, поглавље или релација према датотеци.</p><p lang="en-GB">Unit of record: Index entry, locator, chapter or relation according to the file.</p><p><a href="heritage/ovcar-kablar-2024/suggested-graph-relations.csv">Датотека / File</a></p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Поље / Field</th><th scope="col">Значење / Definition</th></tr></thead><tbody><tr><td><code>subject_id</code></td><td>ID субјекта<br/><span lang="en-GB">Identifier of subject entity or publication</span></td></tr><tr><td><code>relation_type</code></td><td>Тип односа<br/><span lang="en-GB">Relation type label</span></td></tr><tr><td><code>object_id</code></td><td>ID објекта<br/><span lang="en-GB">Identifier of object entity or publication</span></td></tr><tr><td><code>evidence_pages</code></td><td>Стране доказа<br/><span lang="en-GB">Evidence page locators</span></td></tr><tr><td><code>evidence_note</code></td><td>Доказна напомена<br/><span lang="en-GB">Evidence or identification note</span></td></tr><tr><td><code>status</code></td><td>Статус<br/><span lang="en-GB">Record or processing status; vocabulary depends on table</span></td></tr></tbody></table></div></details></section><section id="values"><h2>6. Контролисане вредности / Controlled values</h2><details><summary>Контролисане вредности</summary><section>
+<h3>Контролисане вредности</h3>
+<h3>Статус провере</h3>
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Вредност</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>checked</code></td>
+<td>
               Запис је проверен у односу на доступне библиографске
               податке, приступну страну и релевантне спољне
               идентификаторе.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>draft</code></td>
-            <td>
+            <br/><span lang="en-GB">Checked against available metadata</span></td>
+</tr>
+<tr>
+<td><code>draft</code></td>
+<td>
               Запис је унет у радни корпус, али још није потпуно
               проверен или допуњен.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>needs_update</code></td>
-            <td>
+            <br/><span lang="en-GB">Draft record</span></td>
+</tr>
+<tr>
+<td><code>needs_update</code></td>
+<td>
               Запис постоји, али му је потребна исправка, допуна или
               нова синхронизација.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>needs_review</code></td>
-            <td>
+            <br/><span lang="en-GB">Update required</span></td>
+</tr>
+<tr>
+<td><code>needs_review</code></td>
+<td>
               Однос података или идентификатора није довољно јасан и
               потребна је додатна провера.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>waiting_indexing</code></td>
-            <td>
+            <br/><span lang="en-GB">Further review required</span></td>
+</tr>
+<tr>
+<td><code>waiting_indexing</code></td>
+<td>
               Подаци су припремљени, али још нису преузети или
               препознати у одговарајућем спољном агрегатору или
               индексу.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>verified</code></td>
-            <td>
+            <br/><span lang="en-GB">Awaiting indexing</span></td>
+</tr>
+<tr>
+<td><code>verified</code></td>
+<td>
               Спољни идентификатор ентитета проверен је према
               одговарајућем ауторитетском запису.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>candidate</code></td>
-            <td>
+            <br/><span lang="en-GB">Legacy authority verification label</span></td>
+</tr>
+<tr>
+<td><code>candidate</code></td>
+<td>
               Подударање ентитета са спољним идентификатором је вероватно,
               али захтева додатну ручну проверу.
-            </td>
-          </tr>
-
-          <tr>
-            <td><code>local</code></td>
-            <td>
+            <br/><span lang="en-GB">Candidate match, not confirmed</span></td>
+</tr>
+<tr>
+<td><code>local</code></td>
+<td>
               Ентитет има стабилни интерни ID, али још нема потврђен
               спољни ауторитетски идентификатор.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h3>Степен поузданости односа / Relation Confidence</h3>
-      <ul>
-        <li><code>high</code> — однос је непосредно и недвосмислено потврђен у наведеном изворном контексту;</li>
-        <li><code>medium</code> — однос је добро поткрепљен, али захтева интерпретативно повезивање или додатну проверу;</li>
-        <li><code>low</code> — однос је радна хипотеза и не треба га третирати као коначну тврдњу без ручне ревизије.</li>
-      </ul>
-
-      <h3>Типови публикација</h3>
-
-      <p>
+            <br/><span lang="en-GB">Local identifier only</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Степен поузданости односа / Relation Confidence</h3>
+<ul>
+<li><code>high</code> — однос је непосредно и недвосмислено потврђен у наведеном изворном контексту;<br/><span lang="en-GB">Higher evidential support in the recorded context; not independent archival verification.</span></li>
+<li><code>medium</code> — однос је добро поткрепљен, али захтева интерпретативно повезивање или додатну проверу;<br/><span lang="en-GB">Qualified support or further review required.</span></li>
+<li><code>low</code> — однос је радна хипотеза и не треба га третирати као коначну тврдњу без ручне ревизије.<br/><span lang="en-GB">Weak or provisional support; review before use.</span></li>
+</ul>
+<h3>Типови публикација</h3>
+<p>
         У фајлу <code>publications.csv</code> користе се следеће
         контролисане вредности:
       </p>
-
-      <ul>
-        <li><code>book</code> — књига или монографија;</li>
-
-        <li>
-          <code>catalogue</code> — изложбени, музејски или други
+<ul>
+<li><code>book</code> — књига или монографија;</li>
+<li>
+<code>catalogue</code> — изложбени, музејски или други
           каталог;
         </li>
-
-        <li>
-          <code>guidebook</code> — самостална публикација водичког
+<li>
+<code>guidebook</code> — самостална публикација водичког
           типа, укључујући музејске, споменичке и
           културно-историјске водиче;
         </li>
-
-        <li>
-          <code>book_chapter</code> — поглавље или прилог у књизи;
+<li>
+<code>book_chapter</code> — поглавље или прилог у књизи;
         </li>
-
-        <li>
-          <code>conference_paper</code> — рад објављен у зборнику са
+<li>
+<code>conference_paper</code> — рад објављен у зборнику са
           научног или стручног скупа;
         </li>
-
-        <li>
-          <code>article</code> — чланак у часопису или другој
+<li>
+<code>article</code> — чланак у часопису или другој
           периодичној публикацији.
         </li>
-      </ul>
-
-      <p class="small-note">
+</ul>
+<p class="small-note">
         Вредности <code>book_chapter</code> и
         <code>conference_paper</code> представљају различите
         публикационе категорије и не користе се као међусобне замене.
       </p>
-
-      <h3>Типови Wikidata ставки</h3>
-
-      <p>
+<h3>Типови Wikidata ставки</h3>
+<p>
         У актуелном <code>wikidata-items.csv</code> публикационе
         ставке задржавају одговарајући публикациони тип:
         <code>book</code>, <code>catalogue</code>,
         <code>guidebook</code>, <code>book_chapter</code>,
         <code>conference_paper</code> или <code>article</code>.
       </p>
-
-      <p>
+<p>
         Структурни чворови корпуса користе вредности
         <code>research_framework</code> и
         <code>research_cluster</code>. Вредност
@@ -1643,174 +1128,107 @@
         Wikidata ставке која је преусмерена и захтева проверу циљне
         ставке.
       </p>
-    </section>
-
-    <section>
-      <h2>Стабилни идентификатори и односи дела и издања</h2>
-
-      <p>
-        Стабилни <code>id</code> у <code>publications.csv</code>
-        идентификује конкретан публикациони запис у локалном корпусу.
-        Он остаје стабилан приликом накнадног додавања DOI,
-        Wikidata, COBISS или репозиторијумских података.
+<p>Следеће ознаке дословно су преузете из провереног локалног примерка 1.4-rc1. Објашњења су читање назива и контекста, не нова провера појединачних записа. Старе ознаке verified, candidate и local остају документоване као раније конвенције.</p><p lang="en-GB">The following labels are reproduced from the inspected local copy of 1.4-rc1. Glosses explain the labels and context, not a new verification of individual records. Legacy verified, candidate and local conventions remain documented.</p><details><summary>Стварне ознаке провере / Observed verification labels</summary><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Ознака / Code</th><th scope="col">Значење / Meaning</th><th scope="col">Регистар / Register</th></tr></thead><tbody><tr><td><code>manually_verified_page_433_not_authority_matched</code></td><td>Ручно проверена стр. 433 без ауторитетског подударања<br/><span lang="en-GB">Page 433 checked; no authority match</span></td><td>people</td></tr><tr><td><code>review_conflict</code></td><td>Неслагање захтева ревизију<br/><span lang="en-GB">Conflict requires review</span></td><td>people</td></tr><tr><td><code>secondary_military_register_confirmed_2026-11-02</code></td><td>Потврђено у секундарном војном регистру према ознаци<br/><span lang="en-GB">Marked as confirmed in secondary military register</span></td><td>aircraft</td></tr><tr><td><code>source_verified</code></td><td>Проверено у наведеном извору<br/><span lang="en-GB">Checked against cited source</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_authority_pending</code></td><td>Изворно проверено; ауторитетска провера предстоји<br/><span lang="en-GB">Source checked; authority match pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_biographical_entry</code></td><td>Проверено у биографској одредници<br/><span lang="en-GB">Checked in biographical entry</span></td><td>people</td></tr><tr><td><code>source_verified_contextual</code></td><td>Провера у контексту извора<br/><span lang="en-GB">Checked in source context</span></td><td>institutions</td></tr><tr><td><code>source_verified_no_external_id</code></td><td>Изворно проверено без спољног ID<br/><span lang="en-GB">Source checked; no external identifier</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_repository</code></td><td>Изворно проверено уз репозиторијумску везу<br/><span lang="en-GB">Source checked with repository reference</span></td><td>sources</td></tr><tr><td><code>source_verified_successor_pending</code></td><td>Потребна провера институционалног континуитета<br/><span lang="en-GB">Successor identity pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_title</code></td><td>Проверен наслов<br/><span lang="en-GB">Title checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_issn</code></td><td>Проверени наслов и ISSN<br/><span lang="en-GB">Title and ISSN checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_period</code></td><td>Проверени наслов и период<br/><span lang="en-GB">Title and period checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_year</code></td><td>Проверени наслов и година<br/><span lang="en-GB">Title and year checked</span></td><td>sources</td></tr><tr><td><code>transcribed_from_appendix</code></td><td>Транскрибовано из прилога<br/><span lang="en-GB">Transcribed from appendix</span></td><td>people</td></tr><tr><td><code>transcribed_from_appendix_not_crosschecked</code></td><td>Транскрипција без додатне провере<br/><span lang="en-GB">Appendix transcription not cross-checked</span></td><td>aircraft</td></tr><tr><td><code>unidentified_aircraft_source_asterisks</code></td><td>Неидентификована летелица; звездице у извору<br/><span lang="en-GB">Unidentified aircraft; source asterisks</span></td><td>aircraft</td></tr><tr><td><code>verified_authority</code></td><td>Проверена ауторитетска идентификација<br/><span lang="en-GB">Authority match verified</span></td><td>institutions, people, places</td></tr><tr><td><code>verified_authority_no_coordinates</code></td><td>Ауторитетска провера без координата<br/><span lang="en-GB">Authority match without coordinates</span></td><td>places</td></tr></tbody></table></div></details><p>Ознаке confidence нису статистички израчунате вероватноће. Чак и high може обухватити сложен исказ са различитим степенима извесности. Статус предиката pilot_v1 или candidate_v1.2 описује његово место у речнику, а не истинитост релације.</p><p lang="en-GB">Confidence labels are not calculated probabilities. Even high may cover compound statements with varying degrees of certainty. Predicate status pilot_v1 or candidate_v1.2 refers to vocabulary status, not the truth of a relation.</p></section></details></section><section id="integrity"><h2>7. Манифести, верзије и валидација / Manifests, versions and validation</h2><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Манифест / Manifest</th><th scope="col">Структура / Structure</th></tr></thead><tbody><tr><td><a href="manifest.json">manifest.json</a></td><td>files: path, contentUrl, encodingFormat, byteSize, sha256, recordCount</td></tr><tr><td><a href="entities/entity-manifest.json">entities/entity-manifest.json</a></td><td>version, scope; files: path, recordCount, bytes, sha256</td></tr><tr><td><a href="urban/manifest.json">urban/manifest.json</a></td><td>id, version, status, counts, self_excluded, files, licence_policy, validation_policy</td></tr><tr><td><a href="1901/manifest.json">1901/manifest.json</a></td><td>version, release_date, record_counts, files_sha256, verification</td></tr><tr><td><a href="heritage/ovcar-kablar-2024/manifest.json">heritage/ovcar-kablar-2024/manifest.json</a></td><td>dataset_id, source_coverage, counts, important_limitations, graph_integration</td></tr></tbody></table></div><p>Манифести нису међусобно заменљиви. Контролни отисак потврђује подударност бајтова, не историјску истинитост. Формална машинска шема (CSVW или Frictionless) и систематска провера свих ограничења представљају наредну фазу.</p><p lang="en-GB">Manifests are not interchangeable. A checksum verifies byte identity, not historical truth. A formal machine-readable schema (CSVW or Frictionless) and systematic validation of all constraints remain future work.</p><details><summary>Структура фајла manifest.json</summary><section>
+<h3>Структура фајла manifest.json</h3>
+<p>
+<code>manifest.json</code> је технички манифест интегритета
+        главних машински читљивих извоза. Он се регенерише након
+        завршетка измена у контролисаним фајловима.
       </p>
-
-      <p>
-        Различита издања истог дела могу бити представљена као
-        засебни публикациони записи када имају различиту годину,
-        COBISS запис, DOI или другу библиографски значајну
-        идентификацију.
+<div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Поље</th>
+<th scope="col">Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>schemaVersion</code></td>
+<td>
+              Верзија локалног формата манифеста.
+            <br/><span lang="en-GB">Local manifest schema version</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>
+              Назив и функција манифеста.
+            <br/><span lang="en-GB">Name of dataset or manifest</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>dateModified</code></td>
+<td>
+              Датум генерисања актуелне верзије манифеста.
+            <br/><span lang="en-GB">Modification or generation date</span><br/><small>Датум/година као запис / Date or year as recorded</small></td>
+</tr>
+<tr>
+<td><code>algorithm</code></td>
+<td>
+              Алгоритам који се користи за контролни збир.
+              У актуелном моделу користи се <code>SHA-256</code>.
+            <br/><span lang="en-GB">Checksum algorithm</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>files</code></td>
+<td>
+              Низ контролисаних датотека и њихових техничких
+              метаподатака.
+            <br/><span lang="en-GB">Array of controlled files</span><br/><small>Низ / Array</small></td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td>
+              Релативна путања датотеке у репозиторијуму.
+            <br/><span lang="en-GB">File path relative to stated manifest base</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>contentUrl</code></td>
+<td>
+              Јавни URL контролисане датотеке.
+            <br/><span lang="en-GB">Public file URL</span><br/><small>URI / URI</small></td>
+</tr>
+<tr>
+<td><code>encodingFormat</code></td>
+<td>
+              MIME тип или машински читљива ознака формата датотеке.
+            <br/><span lang="en-GB">File media type or format</span><br/><small>Текст/ознака / Text or code</small></td>
+</tr>
+<tr>
+<td><code>byteSize</code></td>
+<td>
+              Тачна величина датотеке у бајтовима у тренутку
+              генерисања манифеста.
+            <br/><span lang="en-GB">File length in bytes</span><br/><small>Број или празно / Number or blank</small></td>
+</tr>
+<tr>
+<td><code>sha256</code></td>
+<td>
+              SHA-256 контролни збир садржаја датотеке. Промена макар
+              једног бајта доводи до промене ове вредности.
+            <br/><span lang="en-GB">SHA-256 content digest</span><br/><small>Ознака (текст) / Identifier (text)</small></td>
+</tr>
+<tr>
+<td><code>recordCount</code></td>
+<td>
+              Логички број записа или чворова у конкретном извозу.
+              Код CSV фајлова заглавље се не рачуна као запис.
+            <br/><span lang="en-GB">Logical record or node count</span><br/><small>Број или празно / Number or blank</small></td>
+</tr>
+</tbody>
+</table></div>
+<p class="small-note">
+        Манифест треба генерисати као последњи корак после свих измена
+        контролисаних датотека, јер свака накнадна промена мења
+        величину и SHA-256 вредност одговарајућег фајла.
       </p>
-
-      <p>
-        Wikidata ставка може, у зависности од начина моделовања на
-        Wikidata, представљати дело у целини или конкретно издање.
-        Зато исти Wikidata QID у изузетним случајевима може бити
-        повезан са више локалних издања. Такав однос мора бити
-        експлицитно документован у пољу <code>notes</code>.
-      </p>
-    </section>
-
-    <section class="license-box">
-      <h2>Лиценца и услови употребе / License and Reuse</h2>
-
-      <p>
-        <strong>Метаподаци:</strong>
-        могу се користити под лиценцом
-        <a
-          href="https://creativecommons.org/licenses/by/4.0/"
-          rel="license"
-        >
-          Creative Commons Attribution 4.0 International (CC BY 4.0)
-        </a>,
-        уз навођење извора.
-      </p>
-
-      <p>
-        <strong>Пуни текстови, фотографије и илустрације:</strong>
-        нису обухваћени овом лиценцом. За њих важе права аутора,
-        издавача, установа, репозиторијума и других носилаца права.
-      </p>
-
-      <p lang="en">
-        <strong>Metadata:</strong>
-        may be reused under the
-        <a
-          href="https://creativecommons.org/licenses/by/4.0/"
-          rel="license"
-        >
-          Creative Commons Attribution 4.0 International License
-          (CC BY 4.0)
-        </a>,
-        with attribution. Full texts, photographs and illustrations are
-        not covered by this license; they remain subject to the rights
-        of authors, publishers, institutions, repositories and other
-        rights holders.
-      </p>
-    </section>
-
-    <section>
-      <h2>Како цитирати речник и податке</h2>
-
-      <div class="citation-box">
-        <p>
-          <strong>Препоручени облик навођења речника:</strong>
-        </p>
-
-        <p>
-          Милош Тимотијевић, „Речник података дигиталног научног
-          корпуса”, у:
-          <em>
-            Miloš Timotijević — Academic Profile and Knowledge Graph
-          </em>,
-          приступљено [датум приступа].
-        </p>
-
-        <p>
-          <strong>English citation form:</strong>
-        </p>
-
-        <p lang="en">
-          Miloš Timotijević, “Data Dictionary of the Digital Scholarly
-          Corpus,” in
-          <em>
-            Miloš Timotijević — Academic Profile and Knowledge Graph
-          </em>,
-          accessed [access date].
-        </p>
-      </div>
-
-      <p>
-        Када се користи одређени CSV, JSON или JSON-LD фајл, у наводу
-        треба назначити назив конкретног фајла, његову адресу и датум
-        приступа.
-      </p>
-
-      <p>
-        За потпуно репродуктивно навођење одређене верзије машински
-        читљивих података могу се додатно навести датум манифеста и
-        SHA-256 вредност конкретног фајла из
-        <code>manifest.json</code>.
-      </p>
-
-      <p>
-        Када се цитира појединачна публикација, предност треба дати
-        самом делу, његовом главном DOI идентификатору, пуном
-        библиографском запису или одговарајућем репозиторијумском
-        запису, а не запису из локалног скупа података.
-      </p>
-    </section>
-
-    <section>
-      <h2>Ограничења</h2>
-
-      <p>
-        Ови подаци представљају структурисани отворени извоз из једног
-        ауторског дигиталног научног корпуса. Они не представљају
-        потпуну националну библиографију нити замену за COBISS, ORCID,
-        Wikidata, DOI регистре, Crossref, Zenodo или друге
-        библиографске и репозиторијумске системе.
-      </p>
-
-      <p>
-        Корпус се постепено проширује и допуњује. Одсуство одређене
-        публикације или идентификатора не значи нужно да публикација или
-        идентификатор не постоје, већ може значити да још нису укључени
-        или проверени у оквиру овог извоза.
-      </p>
-
-      <p>
-        Статус <code>draft</code> означава да је јединица део радног
-        корпуса, али још није укључена у проверене JSON и JSON-LD
-        публикационе извозе.
-      </p>
-
-      <p>
-        Истраживачки кластери су интерпретативне категорије које
-        показују како се публикације повезују у шире истраживачке
-        целине. Они нису једина могућа класификација, већ аналитички
-        слој који помаже читању опуса као повезане целине.
-      </p>
-
-      <p>
-        Сличност наслова, поједностављених насловних ознака,
-        приступних страница или тематских одредница не представља сама
-        по себи доказ да су две публикације истоветне или дуплиране.
-        Посебно се морају разликовати дело, издање, репозиторијумска
-        копија и библиографски запис.
-      </p>
-    </section>
-
-    <section>
-      <h2>Верзионисање и провера интегритета</h2>
-
-      <p>
+</section></details><details><summary>Верзионисање и провера интегритета</summary><section>
+<h3>Верзионисање и провера интегритета</h3>
+<p>
         Машински читљиви фајлови могу се мењати приликом исправке
         метаподатака, додавања нових публикација, идентификатора,
         приступних страна или истраживачких веза.
       </p>
-
-      <p>
+<p>
         Git репозиторијум обезбеђује историју измена, док
         <code>manifest.json</code> за публикациони слој и
         <code>entities/entity-manifest.json</code> за ентитетски слој
@@ -1818,8 +1236,7 @@
         тренутно објављеног фајла одговара верзији за коју су
         израчунати величина и SHA-256 контролни збир.
       </p>
-
-      <p>
+<p>
         После сваке значајније ревизије података препоручени редослед је:
         прво исправка основних CSV података, затим регенерисање
         изведених JSON и JSON-LD фајлова, потом провера међусобне
@@ -1827,58 +1244,111 @@
         одговарајућег манифеста. Манифест се увек генерише последњи,
         после коначног уписа свих контролисаних фајлова.
       </p>
-    </section>
-
-    <p lang="en">
-      For the wider digital humanities context of this data layer, see
-      <a href="../knowledge-graph/about-digital-humanities-project.html">
-        About this Digital Humanities Project
-      </a>.
-    </p>
-
-    <p>
-      <a href="../knowledge-graph/method.html">
-        Метод / Method
-      </a>
-    </p>
-
-    <p class="date-note">
-      Последње ажурирање: 20. септембар 2026. · Ентитетски слој 0.2.
-    </p>
-
-    <nav class="back-link" aria-label="Завршна навигација / Footer navigation">
-      <p>
-        <a href="#top">↑ На врх / Back to top</a>
+</section></details><details><summary>Ограничења</summary><section>
+<h3>Ограничења</h3>
+<p>
+        Ови подаци представљају структурисани отворени извоз из једног
+        ауторског дигиталног научног корпуса. Они не представљају
+        потпуну националну библиографију нити замену за COBISS, ORCID,
+        Wikidata, DOI регистре, Crossref, Zenodo или друге
+        библиографске и репозиторијумске системе.
       </p>
-
-      <p>
-        <a href="index.html">
-          ← Назад на податке / Back to Data
-        </a>
+<p>
+        Корпус се постепено проширује и допуњује. Одсуство одређене
+        публикације или идентификатора не значи нужно да публикација или
+        идентификатор не постоје, већ може значити да још нису укључени
+        или проверени у оквиру овог извоза.
       </p>
-
-      <p>
-        <a href="../knowledge-graph/">
-          ← Назад на граф знања / Back to Knowledge Graph
-        </a>
+<p>
+        Статус <code>draft</code> означава да је јединица део радног
+        корпуса, али још није укључена у проверене JSON и JSON-LD
+        публикационе извозе.
       </p>
-
-      <p>
-        <a href="../index.html">
-          ← Назад на главну страну / Back to main page
-        </a>
+<p>
+        Истраживачки кластери су интерпретативне категорије које
+        показују како се публикације повезују у шире истраживачке
+        целине. Они нису једина могућа класификација, већ аналитички
+        слој који помаже читању опуса као повезане целине.
       </p>
-    </nav>
-
-  
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading">
+<p>
+        Сличност наслова, поједностављених насловних ознака,
+        приступних страница или тематских одредница не представља сама
+        по себи доказ да су две публикације истоветне или дуплиране.
+        Посебно се морају разликовати дело, издање, репозиторијумска
+        копија и библиографски запис.
+      </p>
+</section></details></section><section id="reuse"><h2>8. Лиценце и цитирање / Licence and citation</h2><details><summary>Лиценца и услови употребе / License and Reuse</summary><section class="license-box"><h3>Лиценца / Licence</h3><p>Оригинална библиографска обрада, тематска класификација и структура података доступне су под лиценцом <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, у обиму у којем аутор има право њиховог лиценцирања. Подаци трећих лица задржавају применљиве услове и права. Пуни текстови, фотографије и илустрације трећих лица нису обухваћени.</p><p lang="en-GB">Original bibliographic processing, thematic classification and data structures are available under CC BY 4.0 to the extent of the author’s licensing rights. Third-party data retain applicable terms and rights. Full texts, photographs and third-party illustrations are excluded.</p></section></details><details><summary>Како цитирати речник и податке</summary><section>
+<h3>Како цитирати речник и податке</h3>
+<div class="citation-box">
+<p>
+<strong>Препоручени облик навођења речника:</strong>
+</p>
+<p>
+          Милош Тимотијевић, „Речник података дигиталног научног
+          корпуса”, у:
+          <em>
+            Miloš Timotijević — Academic Profile and Knowledge Graph
+          </em>,
+          приступљено [датум приступа].
+        </p>
+<p>
+<strong>English citation form:</strong>
+</p>
+<p lang="en">
+          Miloš Timotijević, “Data Dictionary of the Digital Scholarly
+          Corpus,” in
+          <em>
+            Miloš Timotijević — Academic Profile and Knowledge Graph
+          </em>,
+          accessed [access date].
+        </p>
+</div>
+<p>
+        Када се користи одређени CSV, JSON или JSON-LD фајл, у наводу
+        треба назначити назив конкретног фајла, његову адресу и датум
+        приступа.
+      </p>
+<p>
+        За потпуно репродуктивно навођење одређене верзије машински
+        читљивих података могу се додатно навести датум манифеста и
+        SHA-256 вредност конкретног фајла из
+        <code>manifest.json</code>.
+      </p>
+<p>
+        Када се цитира појединачна публикација, предност треба дати
+        самом делу, његовом главном DOI идентификатору, пуном
+        библиографском запису или одговарајућем репозиторијумском
+        запису, а не запису из локалног скупа података.
+      </p>
+</section></details></section><section id="standards"><h2>9. Референтни стандарди / Reference standards</h2><details><summary>Документација / Documentation</summary><p>Референтни оквири, не декларација потпуне усаглашености. / Reference frameworks, not a declaration of full conformance.</p><ul><li><a href="https://ukdataservice.ac.uk/learning-hub/data-producer-support/preparing-data-for-sharing-and-reuse/documenting-and-describing-data/data-leveldocumentation/">UK Data Service</a> — документација поља / field documentation</li><li><a href="https://ddialliance.org/ddi_codebook_v2.1">DDI Codebook</a> — метаподаци и кодиране вредности / metadata and codes</li><li><a href="https://www.w3.org/TR/tabular-metadata/">CSVW</a> — табеларни метаподаци / tabular metadata</li><li><a href="https://specs.frictionlessdata.io/table-schema/">Frictionless Table Schema</a> — машинске спецификације / machine-readable schemas</li><li><a href="https://cidoc-crm.org/">CIDOC CRM</a> — семантичко моделовање / semantic modelling</li><li><a href="https://www.w3.org/TR/skos-reference/">SKOS</a> — контролисани појмови / controlled concepts</li><li><a href="https://schema.datacite.org/">DataCite</a> — идентификација ресурса / resource identification</li><li><a href="https://doi.org/10.1038/sdata.2016.18">FAIR</a> — управљање подацима / data stewardship</li></ul></details></section><section aria-labelledby="harvard-dataverse-heading" id="harvard-dataverse-release">
 <h2 id="harvard-dataverse-heading">Академско издање графа знања / Published Dataset</h2>
 <p lang="sr-Cyrl">Објављено издање података 1.0 (27. новембар 2026) представља селективан, фиксиран корпус, а не целокупан живи граф на сајту. Овај речник описује живи скуп података на сајту; за архивирано издање користити речник приложен у депозиту.</p>
 <p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. This dictionary describes the live website data; use the dictionary included in the deposit for the archived release.</p>
 <p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
 <p lang="sr-Cyrl">CC BY 4.0 за оригиналне податке; MIT за оригинални програмски код; садржај трећих страна задржава изворне услове.</p>
 <p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
-</section>
+</section><p class="date-note">Документација / Documentation: 2026-12-05. Верзије података: одговарајући манифести / Dataset versions: see individual manifests.</p>
+<nav aria-label="Завршна навигација / Footer navigation" class="back-link">
+<p>
+<a href="#top">↑ На врх / Back to top</a>
+</p>
+<p>
+<a href="index.html">
+          ← Назад на податке / Back to Data
+        </a>
+</p>
+<p>
+<a href="../knowledge-graph/">
+          ← Назад на граф знања / Back to Knowledge Graph
+        </a>
+</p>
+<p>
+<a href="../index.html">
+          ← Назад на главну страну / Back to main page
+        </a>
+</p>
+</nav>
+
 </main>
 </body>
 </html>
