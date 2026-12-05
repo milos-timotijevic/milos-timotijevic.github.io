@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this academic website or its open bibliographic data, please cite it using these metadata."
+message: "Cite this evolving website repository when referring to the research infrastructure. For a particular dataset or publication, use its own citation, version and identifier; see https://milos-timotijevic.github.io/citation/."
 title: "Miloš Timotijević — Academic Profile and Knowledge Graph"
-type: dataset
+type: software
 authors:
   - family-names: "Timotijević"
     given-names: "Miloš"
     orcid: "https://orcid.org/0000-0002-0457-6125"
-abstract: "A bilingual academic website, bibliography, knowledge graph and open-data corpus describing the scholarly work of historian Miloš Timotijević."
+abstract: "Static bilingual academic website and historiography-based research infrastructure, including bibliography, research knowledge graph, documentation and modular research data. The repository is distinct from the fixed academic release in Harvard Dataverse. Rights and licences are resource-specific."
 keywords:
   - bibliography
   - knowledge graph
   - digital humanities
+  - research data
   - public history
   - Serbian history
-license: CC-BY-4.0
+  - Southeast Europe
 repository-code: "https://github.com/milos-timotijevic/milos-timotijevic.github.io"
 url: "https://milos-timotijevic.github.io/"

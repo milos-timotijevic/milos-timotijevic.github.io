@@ -1,6 +1,6 @@
 # Miloš Timotijević — Academic Profile and Knowledge Graph
 
-> Bilingual Serbian-English academic website of historian Miloš Timotijević, with a complete bibliography, publication landing pages, research clusters, a knowledge graph and open machine-readable data.
+> Bilingual Serbian-English academic website of historian Miloš Timotijević, with a bibliography, research knowledge graph, methodological documentation and modular research data.
 
 The site documents modern Serbian and Yugoslav history, local modernity, political rituals, war and memory, nationalism, cultural heritage, museums, public history and religious life. Serbian titles are commonly shown together with English titles or summaries. Stable publication identifiers must be treated as distinct records even when two works discuss the same subject or share a landing page.
 
@@ -12,18 +12,30 @@ The site documents modern Serbian and Yugoslav history, local modernity, politic
 - [Digital humanities project](https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html): English description of the project's aims, structure and scholarly context.
 - [Method](https://milos-timotijevic.github.io/knowledge-graph/method.html): Methodological explanation of identifiers, evidence, research clusters and data maintenance.
 
+- [Project description (Serbian)](https://milos-timotijevic.github.io/knowledge-graph/o-projektu-digitalne-humanistike.html): Serbian account of the research project.
+- [Entity graph](https://milos-timotijevic.github.io/knowledge-graph/entities/): Scholarly presentation of historical entities and documented relations.
+- [Citation guidance](https://milos-timotijevic.github.io/citation/): Cite the particular resource and version used.
+
 ## Machine-readable data
 
 - [Published academic dataset — Harvard Dataverse](https://doi.org/10.7910/DVN/LYPAQH): Fixed, selective data release 1.0, published 2026-11-27; 108 bibliographic records, 1,454 relation statements, seven clusters and 143 publication-to-cluster links. Not identical to the evolving website graph. Complete ZIP, documentation, code and validation reports are available in the repository. Original data CC BY 4.0, original code MIT.
 - [Wikidata dataset identity](https://www.wikidata.org/wiki/Q142312195): Identity of the archived dataset, distinct from the umbrella research concept and the author.
 
-- [Open data](https://milos-timotijevic.github.io/data/): Human-readable description and download page for the open bibliographic data.
+- [Open data](https://milos-timotijevic.github.io/data/): Catalogue of bibliographic, entity, urban, historical and heritage research datasets.
 - [Data dictionary](https://milos-timotijevic.github.io/data/data-dictionary.html): Field definitions, status values, identifier rules, licensing and citation guidance.
-- [Bibliography JSON-LD](https://milos-timotijevic.github.io/data/publications.jsonld): Schema.org Dataset graph with one stable node for each verified publication record.
+- [Bibliography JSON-LD](https://milos-timotijevic.github.io/data/publications.jsonld): Schema.org graph with one node per included publication record, including drafts; consult CSV or JSON for status.
 - [Knowledge graph JSON-LD](https://milos-timotijevic.github.io/data/knowledge-graph.jsonld): Machine-readable graph of the author, website, research framework and thematic clusters.
-- [Bibliography JSON](https://milos-timotijevic.github.io/data/publications.json): Normalized JSON export corresponding to the CSV source.
-- [Bibliography CSV](https://milos-timotijevic.github.io/data/publications.csv): Primary tabular source for verified publication metadata.
+- [Bibliography JSON](https://milos-timotijevic.github.io/data/publications.json): Normalized JSON export of all CSV records, retaining status.
+- [Bibliography CSV](https://milos-timotijevic.github.io/data/publications.csv): Primary tabular register including checked and draft records.
 - [Integrity manifest](https://milos-timotijevic.github.io/data/manifest.json): SHA-256 checksums, byte sizes and record counts for the principal data exports.
+
+- [Entity data](https://milos-timotijevic.github.io/data/entities/): Entity registers, relation statements, predicate vocabulary and manifest.
+- [Entity graph JSON-LD](https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld): Machine-readable entity-relation export.
+- [Historiography of socialist cities](https://milos-timotijevic.github.io/data/urban/): Separate bibliographic and analytical module; not a register of historical facts.
+- [Historical lists, 1901](https://milos-timotijevic.github.io/data/1901/): Source attestations, not a count of distinct identified people.
+- [Heritage indexes](https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/): Iconographic and personal-name indexes from the 2024 monastery monograph.
+
+These evolving resources are distinct from the fixed Dataverse release. Consult their manifests and documentation for scope, evidence and licensing; thematic navigation is not a formal historical assertion.
 
 ## Research framework and clusters
 
