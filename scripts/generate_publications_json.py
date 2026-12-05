@@ -42,7 +42,7 @@ def main() -> int:
     payload = {
         "name": "Open Data of the Digital Scholarly Corpus of Miloš Timotijević",
         "alternateName": "Отворени подаци дигиталног научног корпуса Милоша Тимотијевића",
-        "description": "Machine-readable export of verified bibliography records.",
+        "description": "Machine-readable export of all bibliography records, including checked and draft records; consult each record status.",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://milos-timotijevic.github.io/data/publications.csv",
         "dateModified": date.today().isoformat(),
