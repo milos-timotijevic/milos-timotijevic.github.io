@@ -1,23 +1,120 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="sr-Cyrl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Историографија социјалистичких градова — KG-URBAN-001</title>
-<meta name="description" content="Библиографско-тематски граф знања о историографији социјалистичких градова: библиографија, тематске одреднице, подаци о пореклу исказа и датотеке за претраживање и преузимање.">
-<link rel="canonical" href="https://milos-timotijevic.github.io/data/urban/">
+<meta content="Библиографско-тематски граф знања о историографији социјалистичких градова: библиографија, тематске одреднице, подаци о пореклу исказа и датотеке за претраживање и преузимање." name="description"/>
+<link href="https://milos-timotijevic.github.io/data/urban/" rel="canonical"/>
 <style>
 *{box-sizing:border-box}html{background:#fff}body{max-width:980px;margin:0 auto;padding:2.5rem 1.5rem;color:#172c3a;font:17px/1.6 Georgia,"Times New Roman",serif}a{color:#164b71;text-decoration:underline;text-underline-offset:.15em}a:focus-visible{outline:2px solid #164b71;outline-offset:3px}.skip-link{position:absolute;left:1rem;top:-8rem;background:#fff;padding:.6rem;border:2px solid #164b71}.skip-link:focus{top:1rem}h1,h2{line-height:1.25}h1{font-size:2rem;margin-bottom:.3rem}h2{font-size:1.35rem;border-bottom:1px solid #d8e0e5;padding-bottom:.3rem}nav{border-bottom:1px solid #d8e0e5;padding-bottom:.8rem}.note{background:#f1f5f7;border-left:4px solid #668796;padding:.8rem 1rem}.muted{color:#425866;font-size:.95rem}.files{overflow-wrap:anywhere}footer{border-top:1px solid #d8e0e5;margin-top:2rem;padding-top:.6rem}@media(max-width:600px){body{padding:1.4rem 1rem;font-size:16px}h1{font-size:1.65rem}}
 </style>
-</head>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/data/urban/#page",
+      "url": "https://milos-timotijevic.github.io/data/urban/",
+      "name": "Историографија социјалистичких градова",
+      "alternateName": "Historiography of Socialist Cities",
+      "dateModified": "2026-12-05",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/urban/#dataset",
+      "name": "Historiography of Socialist Cities",
+      "alternateName": "Историографија социјалистичких градова",
+      "url": "https://milos-timotijevic.github.io/data/urban/",
+      "description": "An evolving bibliography and thematic classification for the historiography of socialist cities, with provenance and verification metadata. Formal SHACL validation is deferred. CC BY 4.0 applies only to original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain applicable.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "bibliography.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/bibliography.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "theme_vocabulary.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/theme_vocabulary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "predicate_dictionary.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/predicate_dictionary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban_entities.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban_entities.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban_relations.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban_relations.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-knowledge-graph.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-knowledge-graph.ttl",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.ttl",
+          "encodingFormat": "text/turtle"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-search-index.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-search-index.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-search-index.ttl",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-search-index.ttl",
+          "encodingFormat": "text/turtle"
+        }
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+      },
+      "identifier": "KG-URBAN-001",
+      "version": "1.0-rc1",
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      },
+      "subjectOf": {
+        "@type": "DigitalDocument",
+        "url": "https://milos-timotijevic.github.io/data/urban/manifest.json",
+        "name": "Integrity manifest"
+      }
+    }
+  ]
+}</script></head>
 <body>
 <a class="skip-link" href="#main-content">Прескочи на главни садржај / <span lang="en-GB">Skip to main content</span></a>
 <nav aria-label="Навигација"><a href="/">Главна страна / <span lang="en-GB">Home</span></a> · <a href="/data/">Подаци / <span lang="en-GB">Data</span></a> · <a href="/knowledge-graph/">Граф знања / <span lang="en-GB">Knowledge Graph</span></a></nav>
 <main id="main-content">
 <header>
 <p class="muted">KG-URBAN-001 · v1.0-rc1 · <strong>Истраживачки модул / <span lang="en-GB">Research module</span></strong></p>
-<h1>Историографија социјалистичких градова</h1>
-<p lang="en-GB" class="muted">Historiography of Socialist Cities</p>
+<h1 id="dataset">Историографија социјалистичких градова</h1>
+<p class="muted" lang="en-GB">Historiography of Socialist Cities</p>
 </header>
 <p>Скуп података настао је у оквиру истраживања историографије социјалистичких градова, са тежиштем на процесима индустријализације, урбанизације, модернизације и друштвених промена у Србији и Југославији, уз уважавање ширег источноевропског и међународног контекста.</p>
 <p>Циљ истраживања је систематизација научне литературе из различитих дисциплина, повезивање публикација са истраживачким темама, сагледавање досадашњих праваца истраживања и уочавање недовољно проучених проблема. Укључивање структурираних података у граф знања омогућава сложеније претраживање, упоредне анализе и откривање веза између различитих области научног истраживања.</p>
@@ -25,7 +122,7 @@
 <p lang="en-GB">This dataset was developed as part of a study of the historiography of socialist cities, focusing on industrialisation, urbanisation, modernisation and social change in Serbia and Yugoslavia within a broader Eastern European and international context.</p>
 <p lang="en-GB">The research aims to organise scholarly literature across different disciplines, connect publications with research themes, examine existing historiographical trends and identify understudied problems. Incorporating structured data into a knowledge graph enables more complex searches, comparative analyses and the identification of connections between different fields of scholarly research.</p>
 <p lang="en-GB">The dataset currently comprises 343 bibliographic records, 26 thematic categories and 1,870 bibliographic and thematic statements. It is conceived as an open research resource to be developed through the inclusion of additional literature, the expansion of its thematic framework and connections with other components of the knowledge graph.</p>
-<h2>Обим и начин употребе / <span lang="en-GB">Scope and use</span></h2>
+<h2>Обим и начин употребе / <span lang="en-GB">Scope and use</span></h2><p>Основни JSON-LD и TTL извоз документују квалификоване исказе, док је изведени индекс намењен проналажењу библиографских веза. Индекс није независан корпус историјских тврдњи. Сложени упити захтевају преузимање датотека и одговарајуће спољне алате; ова страница не пружа интерактивни претраживач нити SPARQL сервис.</p><p lang="en-GB">The primary JSON-LD and TTL exports document qualified statements; the derived index facilitates discovery of bibliographic links. The index is not an independent corpus of historical claims. Complex queries require downloaded files and appropriate external tools; this page does not provide an interactive search interface or SPARQL service.</p>
 <p>Основни граф чува податке о пореклу и статусу провере исказа. Засебни индекс служи претраживању. Библиографске одреднице не представљају саме по себи историјске чињенице нити потврђене идентитете личности, установа и места. Овај скуп није део персоналне библиографије аутора и није укључен у збир ентитета и релација матичног графа.</p>
 <p lang="en-GB">The main graph preserves the provenance and verification status of statements; a separate derived index supports search. Bibliographic labels do not establish historical facts or confirmed identities. The corpus is distinct from the author’s personal bibliography and the entity and relation counts of the parent graph.</p>
 <div class="note"><p><strong>Статус:</strong> Засебан истраживачки модул академског сајта. Програмске контроле интегритета су извршене; формална SHACL валидација одложена је уз одобрење аутора. Модул није ново издање скупа података у Harvard Dataverse.</p><p lang="en-GB"><strong>Status:</strong> A separate research module of the academic website. Programmatic integrity checks have been performed; formal SHACL validation has been deferred with the author's approval. This module is not a new Harvard Dataverse dataset release.</p></div>
@@ -35,19 +132,20 @@
 <p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 — Creative Commons</a></p>
 <h2>Датотеке за преузимање / <span lang="en-GB">Download files</span></h2>
 <ul class="files">
-  <li><a href="urban-knowledge-graph.jsonld">urban-knowledge-graph.jsonld</a></li>
-  <li><a href="urban-knowledge-graph.ttl">urban-knowledge-graph.ttl</a></li>
-  <li><a href="urban-search-index.jsonld">urban-search-index.jsonld</a></li>
-  <li><a href="urban-search-index.ttl">urban-search-index.ttl</a></li>
-  <li><a href="urban_entities.csv">urban_entities.csv</a></li>
-  <li><a href="urban_relations.csv">urban_relations.csv</a></li>
-  <li><a href="theme_vocabulary.csv">theme_vocabulary.csv</a></li>
-  <li><a href="predicate_dictionary.csv">predicate_dictionary.csv</a></li>
-  <li><a href="bibliography.csv">bibliography.csv</a></li>
-  <li><a href="README.md">README.md</a></li>
-  <li><a href="manifest.json">manifest.json</a></li>
+<li><a href="urban-knowledge-graph.jsonld">urban-knowledge-graph.jsonld</a></li>
+<li><a href="urban-knowledge-graph.ttl">urban-knowledge-graph.ttl</a></li>
+<li><a href="urban-search-index.jsonld">urban-search-index.jsonld</a></li>
+<li><a href="urban-search-index.ttl">urban-search-index.ttl</a></li>
+<li><a href="urban_entities.csv">urban_entities.csv</a></li>
+<li><a href="urban_relations.csv">urban_relations.csv</a></li>
+<li><a href="theme_vocabulary.csv">theme_vocabulary.csv</a></li>
+<li><a href="predicate_dictionary.csv">predicate_dictionary.csv</a></li>
+<li><a href="bibliography.csv">bibliography.csv</a></li>
+<li><a href="README.md">README.md</a></li>
+<li><a href="manifest.json">manifest.json</a></li>
 </ul>
-</main>
+<h2>Документација и цитирање / Documentation and citation</h2><p><a href="../data-dictionary.html">Речник података / Data dictionary</a> · <a href="../../knowledge-graph/method.html">Методологија / Methodology</a> · <a href="../../citation/">Цитирање / Citation</a></p><p>Тимотијевић, Милош. <em>Историографија социјалистичких градова</em>. Верзија 1.0-rc1, KG-URBAN-001. https://milos-timotijevic.github.io/data/urban/. Приступљено: [датум].</p><p lang="en-GB">Timotijević, Miloš. <em>Historiography of Socialist Cities</em>. Version 1.0-rc1, KG-URBAN-001. Cite the dataset URL and access date; specify the distribution used.</p></main>
 <footer><p>Последње ажурирање странице: 5. децембар 2026. / <span lang="en-GB">Page last updated: 5 December 2026.</span></p></footer>
 </body>
 </html>
+
