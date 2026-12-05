@@ -18,5 +18,42 @@
     "Ниједан нови канонски ID за личности или мотиве није уведен у главни ентитетски граф.",
     "Географски елементи са карте нису координатно геокодирани."
   ],
-  "graph_integration": "15 предложених релација уграђено у главни граф; R2190–R2204."
+  "graph_integration": "15 предложених релација уграђено у главни граф; R2190–R2204.",
+  "version": "1.0-rc1",
+  "version_note": "Identifier assigned to the existing unchanged CSV snapshot during documentation review; not a claim about the original publication date.",
+  "documentation_updated": "2026-12-05",
+  "source_work_doi": "10.65627/nmuc_ok_manastiri.2024",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "iconographic-index.csv",
+      "bytes": 44749,
+      "sha256": "f7fda33888cf98ef9bb195879a787d6989b1ebb367d2f888273bc424b7dd8b58"
+    },
+    {
+      "path": "iconography-by-chapter.csv",
+      "bytes": 68199,
+      "sha256": "143c14b7b53b260a48fd64be345226f5fb730aac5d53572a656a6be342ea7770"
+    },
+    {
+      "path": "map-places.csv",
+      "bytes": 5590,
+      "sha256": "af2af0f45750cc80fd0d21297c171d63a3312d5ee4d1e92b95103842e13722a2"
+    },
+    {
+      "path": "monastery-chapters.csv",
+      "bytes": 726,
+      "sha256": "393d1a041525733eed696c98ada82a807858eae6b30cfc611dd2fd0d47829c49"
+    },
+    {
+      "path": "personal-name-index.csv",
+      "bytes": 76782,
+      "sha256": "039a8d6009dd02d78cb8bc92148e58c565079476b97e3c4a761cf984c2982f7c"
+    },
+    {
+      "path": "suggested-graph-relations.csv",
+      "bytes": 2361,
+      "sha256": "4ef8131920a16c2f039eff8ae07c4b87e0d480116082c16ad5b2bbfcd7790215"
+    }
+  ]
 }
