@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Integrity manifest for the machine-readable data exports",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-05",
   "algorithm": "SHA-256",
   "files": [
     {
@@ -16,16 +16,16 @@
       "path": "data/publications.json",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.json",
       "encodingFormat": "application/json",
-      "byteSize": 121190,
-      "sha256": "94e5715805aed922c552a25820a054f5f6f90837fd94bf8f256a29e69179e924",
+      "byteSize": 121250,
+      "sha256": "913e987c0a919db8a70816607e2162f78753068649fa7e29b7618b929d97b113",
       "recordCount": 118
     },
     {
       "path": "data/publications.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 207003,
-      "sha256": "c02d64d25996dd77b1e61b6c475384e0592d1e1a5d00c27a33a2f5cd35ef5636",
+      "byteSize": 207037,
+      "sha256": "6ba6a5cf0841eb874cee7f91f94add70d8c35793383b07781a26c3a42eeea1bc",
       "recordCount": 119
     },
     {
@@ -48,9 +48,9 @@
       "path": "data/knowledge-graph.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 431590,
-      "sha256": "dd0af67b50e2cd1bcfffdd5cad1078d9c29b2fedc83caa1536b7850c617c0bee",
-      "recordCount": 319
+      "byteSize": 458644,
+      "sha256": "d2bba36e0f0f4f01af657b27f5d7b78c2ba351dcba78946d910f2301931f00ac",
+      "recordCount": 336
     }
   ]
 }

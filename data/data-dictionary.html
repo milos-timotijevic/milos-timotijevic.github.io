@@ -161,25 +161,6 @@
 <h1>Речник истраживачких података</h1>
 <p class="subtitle"><strong lang="en-GB">Research Data Dictionary</strong><br/>Структура, значење, идентификатори и правила употребе / <span lang="en-GB">Structure, meaning, identifiers and usage rules</span></p>
 <section class="intro"><p>Речник представља централну документацију структуре, значења и начина употребе истраживачких података насталих у оквиру историографских и музејских истраживања. Обухвата библиографске записе, ентитетске регистре, документоване исказе, контролисане речнике и специјализоване скупове.</p><p lang="en-GB">This dictionary is the central documentation of the structure, meaning and use of research data derived from historical and museum-based research. It covers bibliographic records, entity registers, documented statements, controlled vocabularies and specialised datasets.</p><p>За актуелне верзије, бројеве записа и контролне отиске користити документацију конкретних скупова и манифесте. Речник не замењује изворе, библиографске регистре нити <a href="../knowledge-graph/method.html">методолошку документацију</a>.</p><p lang="en-GB">Consult the individual dataset documentation and manifests for current versions, counts and checksums. This dictionary does not replace sources, bibliographic registers or the <a href="../knowledge-graph/method.html">methodological documentation</a>.</p></section><nav aria-label="Садржај речника / Dictionary contents" class="toc"><a href="#general">Општа правила / Conventions</a><a href="#bibliography">Библиографски слој / Bibliography</a><a href="#entity-layer">Ентитетски слој / Entities</a><a href="#vocabularies">Семантички речници / Vocabularies</a><a href="#modules">Посебни модули / Modules</a><a href="#values">Контролисане вредности / Codes</a><a href="#integrity">Манифести и валидација / Integrity</a><a href="#reuse">Лиценце и цитирање / Reuse</a><a href="#standards">Стандарди / Standards</a></nav>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p lang="en">
       For the wider digital humanities context of this data layer, see
       <a href="../knowledge-graph/about-digital-humanities-project.html">
@@ -209,7 +190,7 @@
 <article class="data-card">
 <h3>publications.json</h3>
 <p>
-            Машински читљив JSON извоз проверених библиографских записа
+            Машински читљив JSON извоз библиографских записа
             из основне публикационе табеле. Садржи метаподатке скупа,
             списак поља и низ <code>records</code>.
           </p>
@@ -222,7 +203,7 @@
 <article class="data-card">
 <h3>publications.jsonld</h3>
 <p>
-            Семантички JSON-LD извоз проверених публикационих записа,
+            Семантички JSON-LD извоз публикационих записа,
             заснован на речнику Schema.org. Публикације су представљене
             као повезани чворови унутар поља <code>@graph</code>.
           </p>
@@ -295,21 +276,16 @@
 </p>
 </article>
 </div>
-<p><a href="entities/aircraft.csv">aircraft.csv</a> · <a href="urban/">Урбани модул / Urban module</a> · <a href="1901/">Спискови 1901 / Historical lists</a> · <a href="heritage/ovcar-kablar-2024/">Баштински регистри / Heritage indexes</a></p></section></details><details><summary>Општа правила / General conventions</summary><section><h3>Општа правила / <span lang="en-GB">General conventions</span></h3><p>CSV датотеке имају заглавља; матичне табеле користе запету, урбани модул тачку са запетом, а другачије дијалекте треба читати према документацији скупа. Заглавља се не преводе нити преименују приликом учитавања. UTF-8 датотеке могу имати BOM. Користити CSV парсер који подржава наводнике и угнежђене сепараторе, не ручно раздвајање редова.</p><p lang="en-GB">CSV files have headers; core tables use commas, the urban module uses semicolons, and other dialects must be read according to dataset documentation. Do not translate or rename headers on import. UTF-8 files may include a BOM. Use a CSV parser supporting quotation and embedded separators, not manual line splitting.</p><p>Вишеструке вредности раздвајају се према правилима конкретног поља; тачка са запетом или усправна црта нису универзална правила. Празно поље и JSON null нису негативан исказ. Непознато, неприменљиво и необрађено нису увек посебно кодирани. Идентификаторе, године са неизвесношћу, серијске бројеве и локаторе треба очувати у изворном облику.</p><p lang="en-GB">Multivalued fields use field-specific separators; semicolons and vertical bars are not universal rules. Blank fields and JSON null are not negative assertions. Unknown, inapplicable and unprocessed values are not always separately encoded. Preserve identifiers, uncertain years, serial numbers and locators as recorded.</p><p>Типови у овом речнику су смернице за читање, а не извршива шема. Обавезност и кардиналност се наводе само када произлазе из документованог правила. CSV вредности су лексички текст; конверзију вршити опрезно.</p><p lang="en-GB">Types in this dictionary are reading guidance, not an executable schema. Requiredness and cardinality are stated only when supported by documented rules. CSV values are lexical strings; convert with care.</p></section></details></section><section id="bibliography"><h2>2. Библиографски слој / Bibliographic layer</h2><details><summary>Однос између публикационих извоза</summary><section>
+<p><a href="entities/aircraft.csv">aircraft.csv</a> · <a href="urban/">Урбани модул / Urban module</a> · <a href="1901/">Спискови 1901 / Historical lists</a> · <a href="heritage/ovcar-kablar-2024/">Баштински регистри / Heritage indexes</a></p></section></details><details><summary>Општа правила / General conventions</summary><section><h3>Општа правила / <span lang="en-GB">General conventions</span></h3><p>CSV датотеке имају заглавља; матичне табеле користе запету, урбани модул тачку са запетом, а другачије дијалекте треба читати према документацији скупа. Заглавља се не преводе нити преименују приликом учитавања. UTF-8 датотеке могу имати BOM. Користити CSV парсер који подржава наводнике и угнежђене сепараторе, не ручно раздвајање редова.</p><p lang="en-GB">CSV files have headers; core tables use commas, the urban module uses semicolons, and other dialects must be read according to dataset documentation. Do not translate or rename headers on import. UTF-8 files may include a BOM. Use a CSV parser supporting quotation and embedded separators, not manual line splitting.</p><p>Вишеструке вредности раздвајају се према правилима конкретног поља; тачка са запетом или усправна црта нису универзална правила. Празно поље и JSON null нису негативан исказ. Непознато, неприменљиво и необрађено нису увек посебно кодирани. Идентификаторе, године са неизвесношћу, серијске бројеве и локаторе треба очувати у изворном облику.</p><p lang="en-GB">Multivalued fields use field-specific separators; semicolons and vertical bars are not universal rules. Blank fields and JSON null are not negative assertions. Unknown, inapplicable and unprocessed values are not always separately encoded. Preserve identifiers, uncertain years, serial numbers and locators as recorded.</p><p>Типови у овом речнику су смернице за читање, а не извршива шема. Обавезност и кардиналност се наводе само када произлазе из документованог правила. CSV вредности су лексички текст; конверзију вршити опрезно.</p><p lang="en-GB">Types in this dictionary are reading guidance, not an executable schema. Requiredness and cardinality are stated only when supported by documented rules. CSV values are lexical strings; convert with care.</p></section></details></section><section id="bibliography"><h2>2. Библиографски слој / Bibliographic layer</h2><p>Идентификатор <code>data/#dataset</code> означава главне отворене извозе, <code>data/#bibliographic-data</code> библиографски део, а <code>data/publications.jsonld#dataset</code> његов JSON-LD приказ. То нису нови независни историјски корпуси.</p><p lang="en-GB">The identifier data/#dataset denotes the principal open exports, data/#bibliographic-data their bibliographic component, and data/publications.jsonld#dataset its JSON-LD representation. These are not new independent historical corpora.</p><details><summary>Однос између публикационих извоза</summary><section>
 <h3>Однос између публикационих извоза</h3>
+<p lang="en-GB">Both publication exports include all records, including draft records. JSON retains status; use canonical IDs and CSV or JSON to filter JSON-LD records. Export membership does not imply verification.</p>
 <p>
 <code>publications.csv</code> је основни табеларни извор
         публикационог корпуса. Он може садржати и потпуно проверене
         записе и записе који су још у статусу припреме или додатне
         провере.
       </p>
-<p>
-<code>publications.json</code> и
-        <code>publications.jsonld</code> представљају машински читљиве
-        извозе проверених библиографских записа. Због тога број записа
-        у овим фајловима може бити мањи од укупног броја редова у
-        <code>publications.csv</code>.
-      </p>
+<p><code>publications.json</code> и <code>publications.jsonld</code> обухватају све записе основне табеле, укључујући <code>draft</code>. JSON задржава статус; за филтрирање JSON-LD чворова користити канонске ID ознаке из CSV или JSON табеле.</p>
 <p>
         CSV остаје основни радни табеларни слој, JSON служи за
         једноставну машинску обраду, док JSON-LD додаје семантичке
@@ -466,7 +442,7 @@
 <h3>Структура фајла publications.json</h3>
 <p>
         Фајл <code>publications.json</code> представља машински читљив
-        JSON извоз проверених библиографских записа из
+        JSON извоз библиографских записа из
         <code>publications.csv</code>.
       </p>
 <div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
@@ -530,7 +506,7 @@
 <tr>
 <td><code>records</code></td>
 <td>
-              Низ проверених публикационих записа. Поља одговарају
+              Низ публикационих записа. Поља одговарају
               структури <code>publications.csv</code>; празне CSV
               вредности могу бити представљене као <code>null</code>.
             <br/><span lang="en-GB">Array of publication records</span><br/><small>Низ / Array</small></td>
@@ -541,7 +517,7 @@
 <h3>Структура фајла publications.jsonld</h3>
 <p>
         Фајл <code>publications.jsonld</code> представља семантички
-        извоз проверених публикационих записа. Користи JSON-LD и
+        извоз публикационих записа. Користи JSON-LD и
         Schema.org речник.
       </p>
 <p>
@@ -843,8 +819,6 @@
       </p>
 </section></details></section><section id="entity-layer">
 <h2>3. Ентитетски и релациони слој / <span lang="en-GB">Entity and relation layer</span></h2><p>Ентитетски слој повезује публикације, личности, установе, места, историјске изворе и летелице. Обухват и верзија: <a href="entities/">документација скупа</a> и <a href="entities/entity-manifest.json">манифест</a>. Сви source_id у relations.csv морају упућивати на publications.id.</p><p lang="en-GB">The entity layer connects publications, people, institutions, places, historical sources and aircraft. See the dataset documentation and manifest for scope and version. Every source_id in relations.csv must resolve to publications.id.</p>
-
-
 <div class="note">
 <p>
 <strong>Два значења „извора”:</strong> у
@@ -889,8 +863,6 @@
 <tr><td><code>note</code></td><td>Додатна напомена о имену, идентитету или ограничењу.<br/><span lang="en-GB">Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <details><summary>institutions.csv — 16 поља / fields</summary><h3>institutions.csv</h3><p>Регистар установа, организација и сакралних институција.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
 <tbody>
@@ -904,8 +876,6 @@
 <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <details><summary>places.csv — 16 поља / fields</summary><h3>places.csv</h3><p>Регистар насеља, локалитета, меморијалних и сакралних простора.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
 <tbody>
@@ -920,8 +890,6 @@
 <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <details><summary>sources.csv — 16 поља / fields</summary><h3>sources.csv</h3><p>Регистар историјских извора моделованих као ентитети.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
 <tbody>
@@ -937,8 +905,6 @@
 <tr><td><code>verification_status</code>, <code>note</code></td><td>Статус провере и додатна напомена.<br/><span lang="en-GB">Provenance and verification label; register-specific; Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <details><summary>relations.csv — 8 поља / fields</summary><h3>relations.csv</h3><p>Централна табела тврдњи у облику субјекат → однос → објекат.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
 <tbody>
@@ -952,8 +918,6 @@
 <tr><td><code>confidence</code></td><td><code>high</code>, <code>medium</code> или <code>low</code>.<br/><span lang="en-GB">Qualitative confidence label, not probability</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <details><summary>relation-types.csv — 16 поља / fields</summary><h3>relation-types.csv</h3><p>Контролисани речник предиката дозвољених у централној табели односа.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th scope="col">Поље</th><th scope="col">Значење</th></tr></thead>
 <tbody>
@@ -970,8 +934,6 @@
 <tr><td><code>note</code></td><td>Правило употребе или ограничење.<br/><span lang="en-GB">Additional explanation or limitation</span><br/><small>Текст/ознака / Text or code</small></td></tr>
 </tbody>
 </table></div></details>
-
-
 <h3>entity-graph.jsonld</h3>
 <p>JSON-LD извоз садржи опис скупа, публикације, ентитете, типове односа и документоване исказе. Број @graph чворова није број јединствених историјских ентитета.<br/><p lang="en-GB">The JSON-LD export contains dataset metadata, publications, entities, relation types and documented statements. The number of @graph nodes is not the number of distinct historical entities.<br/></p></p>
 <h3>entity-manifest.json</h3>
@@ -1128,7 +1090,7 @@
         Wikidata ставке која је преусмерена и захтева проверу циљне
         ставке.
       </p>
-<p>Следеће ознаке дословно су преузете из провереног локалног примерка 1.4-rc1. Објашњења су читање назива и контекста, не нова провера појединачних записа. Старе ознаке verified, candidate и local остају документоване као раније конвенције.</p><p lang="en-GB">The following labels are reproduced from the inspected local copy of 1.4-rc1. Glosses explain the labels and context, not a new verification of individual records. Legacy verified, candidate and local conventions remain documented.</p><details><summary>Стварне ознаке провере / Observed verification labels</summary><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Ознака / Code</th><th scope="col">Значење / Meaning</th><th scope="col">Регистар / Register</th></tr></thead><tbody><tr><td><code>manually_verified_page_433_not_authority_matched</code></td><td>Ручно проверена стр. 433 без ауторитетског подударања<br/><span lang="en-GB">Page 433 checked; no authority match</span></td><td>people</td></tr><tr><td><code>review_conflict</code></td><td>Неслагање захтева ревизију<br/><span lang="en-GB">Conflict requires review</span></td><td>people</td></tr><tr><td><code>secondary_military_register_confirmed_2026-11-02</code></td><td>Потврђено у секундарном војном регистру према ознаци<br/><span lang="en-GB">Marked as confirmed in secondary military register</span></td><td>aircraft</td></tr><tr><td><code>source_verified</code></td><td>Проверено у наведеном извору<br/><span lang="en-GB">Checked against cited source</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_authority_pending</code></td><td>Изворно проверено; ауторитетска провера предстоји<br/><span lang="en-GB">Source checked; authority match pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_biographical_entry</code></td><td>Проверено у биографској одредници<br/><span lang="en-GB">Checked in biographical entry</span></td><td>people</td></tr><tr><td><code>source_verified_contextual</code></td><td>Провера у контексту извора<br/><span lang="en-GB">Checked in source context</span></td><td>institutions</td></tr><tr><td><code>source_verified_no_external_id</code></td><td>Изворно проверено без спољног ID<br/><span lang="en-GB">Source checked; no external identifier</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_repository</code></td><td>Изворно проверено уз репозиторијумску везу<br/><span lang="en-GB">Source checked with repository reference</span></td><td>sources</td></tr><tr><td><code>source_verified_successor_pending</code></td><td>Потребна провера институционалног континуитета<br/><span lang="en-GB">Successor identity pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_title</code></td><td>Проверен наслов<br/><span lang="en-GB">Title checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_issn</code></td><td>Проверени наслов и ISSN<br/><span lang="en-GB">Title and ISSN checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_period</code></td><td>Проверени наслов и период<br/><span lang="en-GB">Title and period checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_year</code></td><td>Проверени наслов и година<br/><span lang="en-GB">Title and year checked</span></td><td>sources</td></tr><tr><td><code>transcribed_from_appendix</code></td><td>Транскрибовано из прилога<br/><span lang="en-GB">Transcribed from appendix</span></td><td>people</td></tr><tr><td><code>transcribed_from_appendix_not_crosschecked</code></td><td>Транскрипција без додатне провере<br/><span lang="en-GB">Appendix transcription not cross-checked</span></td><td>aircraft</td></tr><tr><td><code>unidentified_aircraft_source_asterisks</code></td><td>Неидентификована летелица; звездице у извору<br/><span lang="en-GB">Unidentified aircraft; source asterisks</span></td><td>aircraft</td></tr><tr><td><code>verified_authority</code></td><td>Проверена ауторитетска идентификација<br/><span lang="en-GB">Authority match verified</span></td><td>institutions, people, places</td></tr><tr><td><code>verified_authority_no_coordinates</code></td><td>Ауторитетска провера без координата<br/><span lang="en-GB">Authority match without coordinates</span></td><td>places</td></tr></tbody></table></div></details><p>Ознаке confidence нису статистички израчунате вероватноће. Чак и high може обухватити сложен исказ са различитим степенима извесности. Статус предиката pilot_v1 или candidate_v1.2 описује његово место у речнику, а не истинитост релације.</p><p lang="en-GB">Confidence labels are not calculated probabilities. Even high may cover compound statements with varying degrees of certainty. Predicate status pilot_v1 or candidate_v1.2 refers to vocabulary status, not the truth of a relation.</p></section></details></section><section id="integrity"><h2>7. Манифести, верзије и валидација / Manifests, versions and validation</h2><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Манифест / Manifest</th><th scope="col">Структура / Structure</th></tr></thead><tbody><tr><td><a href="manifest.json">manifest.json</a></td><td>files: path, contentUrl, encodingFormat, byteSize, sha256, recordCount</td></tr><tr><td><a href="entities/entity-manifest.json">entities/entity-manifest.json</a></td><td>version, scope; files: path, recordCount, bytes, sha256</td></tr><tr><td><a href="urban/manifest.json">urban/manifest.json</a></td><td>id, version, status, counts, self_excluded, files, licence_policy, validation_policy</td></tr><tr><td><a href="1901/manifest.json">1901/manifest.json</a></td><td>version, release_date, record_counts, files_sha256, verification</td></tr><tr><td><a href="heritage/ovcar-kablar-2024/manifest.json">heritage/ovcar-kablar-2024/manifest.json</a></td><td>dataset_id, source_coverage, counts, important_limitations, graph_integration</td></tr></tbody></table></div><p>Манифести нису међусобно заменљиви. Контролни отисак потврђује подударност бајтова, не историјску истинитост. Формална машинска шема (CSVW или Frictionless) и систематска провера свих ограничења представљају наредну фазу.</p><p lang="en-GB">Manifests are not interchangeable. A checksum verifies byte identity, not historical truth. A formal machine-readable schema (CSVW or Frictionless) and systematic validation of all constraints remain future work.</p><details><summary>Структура фајла manifest.json</summary><section>
+<p>Следеће ознаке дословно су преузете из провереног локалног примерка 1.4-rc1. Објашњења су читање назива и контекста, не нова провера појединачних записа. Старе ознаке verified, candidate и local остају документоване као раније конвенције.</p><p lang="en-GB">The following labels are reproduced from the inspected local copy of 1.4-rc1. Glosses explain the labels and context, not a new verification of individual records. Legacy verified, candidate and local conventions remain documented.</p><details><summary>Стварне ознаке провере / Observed verification labels</summary><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Ознака / Code</th><th scope="col">Значење / Meaning</th><th scope="col">Регистар / Register</th></tr></thead><tbody><tr><td><code>manually_verified_page_433_not_authority_matched</code></td><td>Ручно проверена стр. 433 без ауторитетског подударања<br/><span lang="en-GB">Page 433 checked; no authority match</span></td><td>people</td></tr><tr><td><code>review_conflict</code></td><td>Неслагање захтева ревизију<br/><span lang="en-GB">Conflict requires review</span></td><td>people</td></tr><tr><td><code>secondary_military_register_confirmed_2026-11-02</code></td><td>Потврђено у секундарном војном регистру према ознаци<br/><span lang="en-GB">Marked as confirmed in secondary military register</span></td><td>aircraft</td></tr><tr><td><code>source_verified</code></td><td>Проверено у наведеном извору<br/><span lang="en-GB">Checked against cited source</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_authority_pending</code></td><td>Изворно проверено; ауторитетска провера предстоји<br/><span lang="en-GB">Source checked; authority match pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_biographical_entry</code></td><td>Проверено у биографској одредници<br/><span lang="en-GB">Checked in biographical entry</span></td><td>people</td></tr><tr><td><code>source_verified_contextual</code></td><td>Провера у контексту извора<br/><span lang="en-GB">Checked in source context</span></td><td>institutions</td></tr><tr><td><code>source_verified_no_external_id</code></td><td>Изворно проверено без спољног ID<br/><span lang="en-GB">Source checked; no external identifier</span></td><td>institutions, people, places, sources</td></tr><tr><td><code>source_verified_repository</code></td><td>Изворно проверено уз репозиторијумску везу<br/><span lang="en-GB">Source checked with repository reference</span></td><td>sources</td></tr><tr><td><code>source_verified_successor_pending</code></td><td>Потребна провера институционалног континуитета<br/><span lang="en-GB">Successor identity pending</span></td><td>institutions</td></tr><tr><td><code>source_verified_title</code></td><td>Проверен наслов<br/><span lang="en-GB">Title checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_issn</code></td><td>Проверени наслов и ISSN<br/><span lang="en-GB">Title and ISSN checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_period</code></td><td>Проверени наслов и период<br/><span lang="en-GB">Title and period checked</span></td><td>sources</td></tr><tr><td><code>source_verified_title_year</code></td><td>Проверени наслов и година<br/><span lang="en-GB">Title and year checked</span></td><td>sources</td></tr><tr><td><code>transcribed_from_appendix</code></td><td>Транскрибовано из прилога<br/><span lang="en-GB">Transcribed from appendix</span></td><td>people</td></tr><tr><td><code>transcribed_from_appendix_not_crosschecked</code></td><td>Транскрипција без додатне провере<br/><span lang="en-GB">Appendix transcription not cross-checked</span></td><td>aircraft</td></tr><tr><td><code>unidentified_aircraft_source_asterisks</code></td><td>Неидентификована летелица; звездице у извору<br/><span lang="en-GB">Unidentified aircraft; source asterisks</span></td><td>aircraft</td></tr><tr><td><code>verified_authority</code></td><td>Проверена ауторитетска идентификација<br/><span lang="en-GB">Authority match verified</span></td><td>institutions, people, places</td></tr><tr><td><code>verified_authority_no_coordinates</code></td><td>Ауторитетска провера без координата<br/><span lang="en-GB">Authority match without coordinates</span></td><td>places</td></tr></tbody></table></div></details><p>Ознаке confidence нису статистички израчунате вероватноће. Чак и high може обухватити сложен исказ са различитим степенима извесности. Статус предиката pilot_v1 или candidate_v1.2 описује његово место у речнику, а не истинитост релације.</p><p lang="en-GB">Confidence labels are not calculated probabilities. Even high may cover compound statements with varying degrees of certainty. Predicate status pilot_v1 or candidate_v1.2 refers to vocabulary status, not the truth of a relation.</p></section></details></section><section id="integrity"><h2>7. Манифести, верзије и валидација / Manifests, versions and validation</h2><p>Баштински манифест сада бележи верзију снимка 1.0-rc1, величине и SHA-256 отиске шест CSV датотека. Датум првобитног објављивања није утврђен.</p><p lang="en-GB">The heritage manifest now identifies snapshot 1.0-rc1 and records sizes and SHA-256 digests for six CSV files. The original publication date is not established.</p><div aria-label="Табела / Table" class="table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Манифест / Manifest</th><th scope="col">Структура / Structure</th></tr></thead><tbody><tr><td><a href="manifest.json">manifest.json</a></td><td>files: path, contentUrl, encodingFormat, byteSize, sha256, recordCount</td></tr><tr><td><a href="entities/entity-manifest.json">entities/entity-manifest.json</a></td><td>version, scope; files: path, recordCount, bytes, sha256</td></tr><tr><td><a href="urban/manifest.json">urban/manifest.json</a></td><td>id, version, status, counts, self_excluded, files, licence_policy, validation_policy</td></tr><tr><td><a href="1901/manifest.json">1901/manifest.json</a></td><td>version, release_date, record_counts, files_sha256, verification</td></tr><tr><td><a href="heritage/ovcar-kablar-2024/manifest.json">heritage/ovcar-kablar-2024/manifest.json</a></td><td>dataset_id, version, version_note, documentation_updated, source_publication_id, source_work_doi, source_coverage, counts, important_limitations, graph_integration, algorithm; files: path, bytes, sha256</td></tr></tbody></table></div><p>Манифести нису међусобно заменљиви. Контролни отисак потврђује подударност бајтова, не историјску истинитост. Формална машинска шема (CSVW или Frictionless) и систематска провера свих ограничења представљају наредну фазу.</p><p lang="en-GB">Manifests are not interchangeable. A checksum verifies byte identity, not historical truth. A formal machine-readable schema (CSVW or Frictionless) and systematic validation of all constraints remain future work.</p><details><summary>Структура фајла manifest.json</summary><section>
 <h3>Структура фајла manifest.json</h3>
 <p>
 <code>manifest.json</code> је технички манифест интегритета
@@ -1261,8 +1223,7 @@
       </p>
 <p>
         Статус <code>draft</code> означава да је јединица део радног
-        корпуса, али још није укључена у проверене JSON и JSON-LD
-        публикационе извозе.
+        корпуса и захтева додатну обраду или проверу. Такав запис је укључен у садашње JSON и JSON-LD извозе; само присуство у извозу не означава провереност.
       </p>
 <p>
         Истраживачки кластери су интерпретативне категорије које
@@ -1348,7 +1309,7 @@
         </a>
 </p>
 </nav>
-
 </main>
 </body>
 </html>
+

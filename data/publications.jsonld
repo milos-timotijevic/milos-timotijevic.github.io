@@ -7,8 +7,8 @@
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "@type": "Dataset",
-      "name": "Open Data of the Digital Scholarly Corpus of Miloš Timotijević",
-      "alternateName": "Отворени подаци дигиталног научног корпуса Милоша Тимотијевића",
+      "name": "Bibliographic Data — JSON-LD representation",
+      "alternateName": "Библиографски подаци — JSON-LD приказ",
       "url": "https://milos-timotijevic.github.io/data/",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2026-11-26",
@@ -378,7 +378,10 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889"
         }
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city",

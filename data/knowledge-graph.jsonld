@@ -35,14 +35,20 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/citation/#page"
         }
       ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page",
       "@type": "CollectionPage",
-      "name": "Граф знања и дигитална видљивост",
-      "alternateName": "Knowledge Graph and Digital Visibility",
+      "name": "Истраживачки граф знања",
+      "alternateName": "Research Knowledge Graph",
       "url": "https://milos-timotijevic.github.io/knowledge-graph/",
       "isPartOf": {
         "@id": "https://milos-timotijevic.github.io/#website"
@@ -50,14 +56,101 @@
       "about": {
         "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#framework"
       },
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-05",
       "inLanguage": [
         "sr-Cyrl",
         "en-GB"
       ],
       "mentions": [
         {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#framework"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#research-cluster"
+        },
+        {
           "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/method.html#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/data-dictionary.html#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/citation/#page"
+        }
+      ],
+      "description": "Истраживачка инфраструктура за повезивање научних публикација, тематских кластера, историјских ентитета и засебних скупова података о Србији и југоисточној Европи.",
+      "hasPart": [
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/entities/#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#page"
         }
       ]
     },
@@ -68,7 +161,7 @@
       "alternateName": "Отворени подаци дигиталног научног корпуса Милоша Тимотијевића",
       "url": "https://milos-timotijevic.github.io/data/",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-05",
       "creator": {
         "@type": "Person",
         "@id": "https://milos-timotijevic.github.io/#person",
@@ -112,7 +205,14 @@
           "encodingFormat": "application/ld+json",
           "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld"
         }
-      ]
+      ],
+      "description": "Principal open-data exports: bibliographic data and the structural knowledge graph. Distinct from the catalogue and specialised datasets.",
+      "subjectOf": {
+        "@id": "https://milos-timotijevic.github.io/data/#page"
+      },
+      "hasPart": {
+        "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#framework",
@@ -9256,6 +9356,539 @@
           "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster"
         }
       ]
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "Истраживачки подаци",
+      "url": "https://milos-timotijevic.github.io/data/",
+      "inLanguage": [
+        "sr",
+        "en"
+      ],
+      "dateModified": "2026-12-05",
+      "about": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      },
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      },
+      "mentions": {
+        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "description": "Research data catalogue: bibliographic data, entity and relation data, thematic and source-based datasets, and the fixed Harvard Dataverse release.",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      },
+      "@id": "https://milos-timotijevic.github.io/data/#page",
+      "alternateName": "Research Data"
+    },
+    {
+      "@type": "DataCatalog",
+      "@id": "https://milos-timotijevic.github.io/data/#catalog",
+      "name": "Research Data Catalogue",
+      "alternateName": "Каталог истраживачких података",
+      "url": "https://milos-timotijevic.github.io/data/",
+      "dataset": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data",
+      "name": "Bibliographic Data of the Digital Scholarly Corpus",
+      "alternateName": "Библиографски подаци дигиталног научног корпуса",
+      "url": "https://milos-timotijevic.github.io/data/#bibliographic-data",
+      "description": "Bibliographic register and associated DOI and authority tables, distinct from the broader structural knowledge-graph export.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "publications.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "publications.json",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "publications.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "wikidata-items.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/wikidata-items.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "doi-list.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/doi-list.csv",
+          "encodingFormat": "text/csv"
+        }
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+      },
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/#dataset"
+      },
+      "hasPart": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/data/entities/#page",
+      "name": "Подаци ентитетског графа — пилотски скуп",
+      "alternateName": "Entity Graph Data — Pilot Dataset",
+      "url": "https://milos-timotijevic.github.io/data/entities/",
+      "inLanguage": [
+        "sr",
+        "en"
+      ],
+      "dateModified": "2026-12-05",
+      "description": "Документација ентитетско-релационог скупа: регистри личности, установа, места, извора и летелица, публикације, доказни искази, верзије и поновна употреба.",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/#page"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Miloš Timotijević",
+        "alternateName": "Милош Тимотијевић",
+        "sameAs": [
+          "https://orcid.org/0000-0002-0457-6125",
+          "https://www.wikidata.org/wiki/Q112514230",
+          "https://openalex.org/authors/a5137924014"
+        ],
+        "@id": "https://milos-timotijevic.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+      },
+      "about": [
+        "entity graph",
+        "research knowledge graph",
+        "people",
+        "institutions",
+        "places",
+        "relations",
+        "data provenance",
+        "digital humanities"
+      ],
+      "mentions": {
+        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "relatedLink": "https://milos-timotijevic.github.io/knowledge-graph/entities/"
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/entities/#dataset",
+      "@type": "Dataset",
+      "name": "Entity and Relation Data of the Research Corpus — Pilot",
+      "alternateName": "Ентитети и односи истраживачког корпуса — пилот",
+      "url": "https://milos-timotijevic.github.io/data/entities/",
+      "description": "Source-based entity and relation data linking publications, people, institutions, places, historical sources and aircraft; includes Operation Halyard records. Evidence confidence distinguishes source extraction from independent archival verification.",
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/data/urban/#page",
+      "url": "https://milos-timotijevic.github.io/data/urban/",
+      "name": "Историографија социјалистичких градова",
+      "alternateName": "Historiography of Socialist Cities",
+      "dateModified": "2026-12-05",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/urban/#dataset",
+      "@type": "Dataset",
+      "name": "Historiography of Socialist Cities",
+      "alternateName": "Историографија социјалистичких градова",
+      "url": "https://milos-timotijevic.github.io/data/urban/",
+      "description": "An evolving bibliography and thematic classification for the historiography of socialist cities, with provenance and verification metadata. Formal SHACL validation is deferred. CC BY 4.0 applies only to original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain applicable.",
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/data/1901/#page",
+      "url": "https://milos-timotijevic.github.io/data/1901/",
+      "name": "Спискови одликованих, сенатора и посланика 1901.",
+      "alternateName": "Historical Lists, 1901",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "dateModified": "2026-12-05",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+      },
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/1901/#dataset",
+      "@type": "Dataset",
+      "name": "Historical Lists, 1901",
+      "alternateName": "Историјски спискови из 1901.",
+      "url": "https://milos-timotijevic.github.io/data/1901/",
+      "description": "Source-attested records of awards, senators and deputies, derived from the 2025 monograph. Entries are not counts of distinct identified persons.",
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#page",
+      "url": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/",
+      "name": "Манастири Овчарско-кабларске клисуре — регистри (2024)",
+      "alternateName": "Iconographic and Name Indexes — Ovčar-Kablar Monasteries",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "dateModified": "2026-12-05",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+      },
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset",
+      "@type": "Dataset",
+      "name": "Iconographic and Name Indexes — Ovčar-Kablar Monasteries",
+      "alternateName": "Иконографски и именски регистри — Манастири Овчарско-кабларске клисуре",
+      "url": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/",
+      "description": "Structured indexes derived from the third edition (2024), with print-page and chapter locators; chapter matches are not artwork attributions.",
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://milos-timotijevic.github.io/knowledge-graph/entities/#page",
+      "name": "Ентитетски граф истраживачког корпуса",
+      "alternateName": "Entity Graph of the Research Corpus",
+      "url": "https://milos-timotijevic.github.io/knowledge-graph/entities/",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "dateModified": "2026-12-05",
+      "description": "Истраживачки приступ ентитетима, документованим односима и доказном контексту селективног историографског корпуса.",
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page",
+        "name": "Истраживачки граф знања",
+        "url": "https://milos-timotijevic.github.io/knowledge-graph/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Miloš Timotijević",
+        "alternateName": "Милош Тимотијевић",
+        "sameAs": [
+          "https://orcid.org/0000-0002-0457-6125",
+          "https://www.wikidata.org/wiki/Q112514230",
+          "https://openalex.org/authors/a5137924014"
+        ],
+        "@id": "https://milos-timotijevic.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+      },
+      "about": [
+        "entity graph",
+        "research knowledge graph",
+        "people",
+        "institutions",
+        "places",
+        "historical sources",
+        "publications",
+        "relations",
+        "data provenance",
+        "digital humanities",
+        "political rituals",
+        "dynastic representation",
+        "places of memory",
+        "western Serbia",
+        "aircraft"
+      ],
+      "mentions": {
+        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "relatedLink": [
+        "https://milos-timotijevic.github.io/data/entities/",
+        "https://milos-timotijevic.github.io/knowledge-graph/method.html"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Методологија конструисања и истраживачке употребе графа знања",
+      "alternateName": "Methodology of Knowledge Graph Construction and Research Use",
+      "url": "https://milos-timotijevic.github.io/knowledge-graph/method.html",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "dateModified": "2026-12-05",
+      "description": "Историографска методологија, моделовање знања, порекло исказа, валидација, истраживачка употреба, интероперабилност и отворена наука.",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Miloš Timotijević",
+        "alternateName": [
+          "Милош Тимотијевић",
+          "Miloš M. Timotijević",
+          "Милош М. Тимотијевић"
+        ],
+        "sameAs": [
+          "https://orcid.org/0000-0002-0457-6125",
+          "https://www.wikidata.org/wiki/Q112514230",
+          "https://openalex.org/authors/a5137924014"
+        ]
+      },
+      "about": [
+        "knowledge graph",
+        "digital humanities",
+        "research clusters",
+        "landing pages",
+        "Wikidata",
+        "DOI",
+        "ORCID",
+        "Zenodo",
+        "OpenAlex",
+        "scholarly metadata",
+        "machine readability",
+        "local history",
+        "microhistory",
+        "public history",
+        "entity graph",
+        "scholarly relations",
+        "comparative literature",
+        "research datasets",
+        "data provenance",
+        "open data"
+      ],
+      "relatedLink": [
+        "https://milos-timotijevic.github.io/knowledge-graph/entities/",
+        "https://milos-timotijevic.github.io/knowledge-graph/entities/#downloads",
+        "https://milos-timotijevic.github.io/data/entities/",
+        "https://milos-timotijevic.github.io/data/",
+        "https://milos-timotijevic.github.io/data/urban/",
+        "https://milos-timotijevic.github.io/data/1901/",
+        "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/"
+      ],
+      "keywords": "knowledge graph, digital humanities, research clusters, entity graph, scholarly relations, comparative literature, research datasets, data provenance, landing pages, Wikidata, DOI, ORCID, Zenodo, OpenAlex, scholarly metadata, machine readability, open data, local history, microhistory, public history, Miloš Timotijević, historical epistemology, competency questions, FAIR, provenance, validation, reproducibility",
+      "mentions": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        }
+      ],
+      "@id": "https://milos-timotijevic.github.io/knowledge-graph/method.html#page"
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/data-dictionary.html#page",
+      "@type": "WebPage",
+      "name": "Речник истраживачких података / Research Data Dictionary",
+      "alternateName": "Research Data Dictionary",
+      "url": "https://milos-timotijevic.github.io/data/data-dictionary.html",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "dateModified": "2026-12-05",
+      "description": "Речник истраживачких података: библиографски и ентитетски регистри, семантички речници, специјализовани модули, идентификатори, порекло и интегритет.",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      },
+      "author": {
+        "@id": "https://milos-timotijevic.github.io/#person"
+      },
+      "about": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        }
+      ],
+      "keywords": [
+        "data dictionary",
+        "open data",
+        "digital humanities",
+        "scholarly metadata",
+        "DOI",
+        "Wikidata",
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "knowledge graph",
+        "SHA-256",
+        "Miloš Timotijević"
+      ],
+      "mentions": {
+        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "relatedLink": [
+        "https://milos-timotijevic.github.io/data/",
+        "https://milos-timotijevic.github.io/knowledge-graph/method.html"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milos-timotijevic.github.io/citation/#page",
+      "url": "https://milos-timotijevic.github.io/citation/",
+      "name": "Како цитирати сајт и податке",
+      "alternateName": "How to Cite the Website and Data",
+      "inLanguage": [
+        "sr",
+        "en"
+      ],
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      },
+      "about": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      },
+      "author": {
+        "@id": "https://milos-timotijevic.github.io/#person"
+      },
+      "mentions": {
+        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "dateModified": "2026-12-05"
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#webpage",
+      "@type": "CollectionPage",
+      "name": "Локална модерност и симболичка моћ у југоисточној Европи",
+      "alternateName": "Local Modernity and Symbolic Power in Southeast Europe",
+      "url": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html",
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ],
+      "description": "Кровни истраживачки оквир који повезује локалну модерност, симболичку моћ, рат, националну идеологију, културну репрезентацију, културно наслеђе, јавну историју и религијски живот као повезана аналитичка поља.",
+      "author": {
+        "@id": "https://milos-timotijevic.github.io/#person"
+      },
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#framework"
+      },
+      "about": {
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/local-modernity-symbolic-power.html#framework"
+      },
+      "hasPart": [
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/national-ideology-intellectual-debates.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#webpage"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#webpage"
+        }
+      ],
+      "keywords": "local modernity, symbolic power, Southeast Europe, Čačak, western Serbia, Serbia, Yugoslav space, Balkans, modernization, urban transformation, institution-building, public space, war history, occupation, propaganda, memory culture, museum practice, public history, political rituals, national ideology, cultural representation, visual culture, cultural heritage, religious life, sacred spaces, collective identity",
+      "dateModified": "2026-09-25"
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
+      "@type": "Dataset",
+      "name": "Bibliographic Data — JSON-LD representation",
+      "alternateName": "Библиографски подаци — JSON-LD приказ",
+      "url": "https://milos-timotijevic.github.io/data/",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld"
+      }
     }
   ]
 }
