@@ -1,68 +1,27 @@
-<!doctype html>
-<html lang="sr">
+<!DOCTYPE html>
+
+<html lang="sr-Cyrl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ентитетски граф истраживачког корпуса / Entity Graph of the Research Corpus</title>
-  <meta name="robots" content="index, follow">
-  <meta name="description" content="Пилотски ентитетски граф истраживачког корпуса Милоша Тимотијевића: публикације, личности, установе, места, историјски извори и проверљиви односи међу њима.">
-  <link rel="canonical" href="https://milos-timotijevic.github.io/knowledge-graph/entities/">
-  <link rel="alternate" type="application/ld+json" href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" title="Machine-readable entity and relation graph">
-
-  <meta property="og:title" content="Ентитетски граф истраживачког корпуса">
-  <meta property="og:description" content="Људски читљиви слој који повезује публикације, личности, установе, места и историјске изворе кроз проверљиве односе.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://milos-timotijevic.github.io/knowledge-graph/entities/">
-  <meta property="og:site_name" content="Miloš Timotijević — Academic Profile and Knowledge Graph">
-  <meta property="og:locale" content="sr_RS">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Entity Graph of the Research Corpus">
-  <meta name="twitter:description" content="A pilot entity graph connecting publications, people, institutions, places and historical sources through verifiable relations.">
-
-  <style>
-    :root { --text:#111; --muted:#555; --line:#d8d8d8; --link:#0645ad; --soft:#f4f4f4; }
-    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.6; max-width: 980px; margin: 60px auto; padding: 0 24px; color: var(--text); background:#fff; font-size:17px; }
-    h1,h2,h3,h4 { line-height:1.25; color:var(--text); }
-    h1 { font-size:2.05em; margin-bottom:.2em; }
-    h2 { margin-top:2em; border-bottom:1px solid #ddd; padding-bottom:.25em; }
-    h3 { margin-top:1.35em; font-size:1.13em; }
-    a { color:var(--link); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    p { margin:.100em 0; }
-    ul li,ol li { margin-bottom:.65em; }
-    code { font-family:Consolas,"Liberation Mono",monospace; font-size:.92em; background:#f2f2f2; padding:.08em .25em; overflow-wrap:anywhere; }
-    blockquote { margin:1.4em 0; padding:.85em 1em; background:#f8f8f8; border-left:4px solid #777; }
-    blockquote p { margin:.25em 0; }
-    .subtitle { font-size:1.18em; margin-bottom:1.5em; color:#444; }
-    .intro,.note,.identifier-box,.status-box { background:#f8f8f8; border-left:4px solid #bbb; padding:1em; margin:1.5em 0 2em; }
-    .intro p,.note p,.identifier-box p,.status-box p { margin:.35em 0; }
-    .route-links { display:flex; flex-wrap:wrap; gap:.35rem 1rem; margin:1em 0 1.6em; padding:.100rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-    .entity-grid,.relation-grid,.publication-grid,.architecture,.download-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1em; margin-top:1em; }
-    .entity-card,.relation-card,.publication-card,.step,.download-card { background:#fbfbfb; border:1px solid #e2e2e2; padding:1em; }
-    .entity-card h3,.relation-card h3,.publication-card h3,.download-card h3 { margin-top:0; }
-    .entity-card p,.relation-card p,.publication-card p,.download-card p { margin:.4em 0; }
-    .entity-number { display:block; font-size:2em; line-height:1; margin-bottom:.25em; color:#333; }
-    .relation-line { font-size:1.13em; line-height:1.5; }
-    .relation-line .predicate { color:#555; font-style:italic; }
-    .relation-source { margin-top:.7em; color:#555; font-size:.93em; }
-    .step strong { display:block; margin-bottom:.25em; }
-    .data-fields { margin-top:1em; padding-left:1.25em; }
-    .data-fields strong { display:inline-block; min-width:9em; }
-    .small-note { color:var(--muted); font-size:.96em; }
-    .back-link { margin-top:2.5em; border-top:1px solid #ddd; padding-top:1em; }
-    .skip-link { position:absolute; left:1rem; top:-5rem; z-index:1000; padding:.100rem .100rem; border:2px solid var(--link); color:#fff; background:var(--link); }
-    .skip-link:focus { top:1rem; color:#fff; }
-    @media (max-width:680px) {
-      body { margin:0 auto; padding:24px 18px; font-size:16px; }
-      h1 { font-size:1.7em; }
-      .entity-grid,.relation-grid,.publication-grid,.architecture,.download-grid { grid-template-columns:1fr; }
-      .entity-card,.relation-card,.publication-card,.download-card,.step { padding:.85em; }
-      .data-fields strong { display:block; min-width:0; }
-    }
-  </style>
-
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Ентитетски граф истраживачког корпуса / Entity Graph of the Research Corpus</title>
+<meta content="index, follow" name="robots"/>
+<meta content="Истраживачки приступ ентитетима, документованим односима и доказном контексту селективног историографског корпуса." name="description"/>
+<link href="https://milos-timotijevic.github.io/knowledge-graph/entities/" rel="canonical"/>
+<link href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" rel="alternate" title="Machine-readable entity and relation graph" type="application/ld+json"/>
+<meta content="Ентитетски граф истраживачког корпуса" property="og:title"/>
+<meta content="Истраживачки приступ ентитетима, документованим односима и доказном контексту селективног историографског корпуса." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://milos-timotijevic.github.io/knowledge-graph/entities/" property="og:url"/>
+<meta content="Miloš Timotijević — Academic Profile and Knowledge Graph" property="og:site_name"/>
+<meta content="sr_RS" property="og:locale"/><meta content="en_GB" property="og:locale:alternate"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Entity Graph of the Research Corpus" name="twitter:title"/>
+<meta content="Research access to entities, documented relations and evidential context in a selective historiographical corpus." name="twitter:description"/>
+<style>
+:root{--text:#222;--muted:#525c64;--line:#d7e0e5;--link:#174880;--soft:#f6f8f9;--accent:#658794}*{box-sizing:border-box}body{font:17px/1.6 Georgia,"Times New Roman",serif;max-width:1100px;margin:36px auto;padding:0 24px;color:var(--text);background:white}h1,h2,h3{line-height:1.28;color:#193b55}h1{font-size:2em;margin:1em 0 .15em}h2{font-size:1.45em;margin:2em 0 .7em;border-bottom:1px solid var(--line);padding-bottom:.3em}h3{font-size:1.06em;margin:.2em 0 .6em}p{margin:.65em 0}a{color:var(--link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}a:hover{color:#193b55}a:focus-visible,summary:focus-visible{outline:3px solid #174880;outline-offset:3px}code{font: .9em Consolas,monospace;overflow-wrap:anywhere;background:#f1f3f5;padding:.1em .2em}li{margin:.3em 0}section[id]{scroll-margin-top:1em}.subtitle,.small-note{color:var(--muted)}.subtitle{font-size:1.13em}.small-note{font-size:.92em}.route-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem;border-block:1px solid var(--line);padding:.65rem 0;margin:1rem 0;font-size:.92em}.contents{background:var(--soft);padding:.75rem}.entity-grid,.route-grid,.relation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}.route-grid,.relation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.entity-card,.route-grid article,.relation-card,.example{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--soft);padding:1rem;min-width:0}.entity-number{display:block;font-size:1.9em;line-height:1.2;color:#193b55}.metrics{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:.7rem 0;border-bottom:1px solid var(--line)}.metrics strong{font-size:1.2em}.example{margin:1rem 0}.chain{max-width:600px;text-align:center;margin:1rem auto}.chain div{border:1px solid #b8c9d3;background:white;padding:.6rem}.chain p{margin:.3em}.identifier-box,.status-box{border-left:3px solid var(--accent);background:var(--soft);padding:.7rem 1rem;margin:1rem 0}details{border:1px solid var(--line);border-radius:4px;padding:.7rem 1rem;margin:1rem 0}summary{cursor:pointer;color:var(--link);font-weight:bold}details section h2{font-size:1.1em;margin-top:1em}.publication-grid{display:block}.publication-card{padding:.7rem 0;border-bottom:1px solid var(--line)}.publication-card h3,.publication-card p{margin:.25em 0}.publication-card p{font-size:.94em}.relation-line{font-weight:500}.relation-source{color:var(--muted)}.skip-link{position:absolute;left:1rem;top:-8rem;padding:.6rem 1rem;color:white;background:#174880;z-index:100}.skip-link:focus{top:1rem;color:white} @media(max-width:700px){body{margin:20px auto;padding:0 16px;font-size:16px}h1{font-size:1.65em}.entity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.route-grid,.relation-grid{grid-template-columns:1fr}.metrics{display:block}.metrics span{display:block}} @media(max-width:360px){.entity-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -73,15 +32,15 @@
       "alternateName": "Entity Graph of the Research Corpus",
       "url": "https://milos-timotijevic.github.io/knowledge-graph/entities/",
       "inLanguage": [
-        "sr",
-        "en"
+        "sr-Cyrl",
+        "en-GB"
       ],
-      "dateModified": "2026-11-27",
-      "description": "Пилотски ентитетски граф који повезује 64 публикације са личностима, установама, местима и историјским изворима посредством проверљивих односа.",
+      "dateModified": "2026-12-05",
+      "description": "Истраживачки приступ ентитетима, документованим односима и доказном контексту селективног историографског корпуса.",
       "isPartOf": {
         "@type": "CollectionPage",
         "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page",
-        "name": "Граф знања и дигитална видљивост",
+        "name": "Истраживачки граф знања",
         "url": "https://milos-timotijevic.github.io/knowledge-graph/"
       },
       "author": {
@@ -92,91 +51,11 @@
           "https://orcid.org/0000-0002-0457-6125",
           "https://www.wikidata.org/wiki/Q112514230",
           "https://openalex.org/authors/a5137924014"
-        ]
+        ],
+        "@id": "https://milos-timotijevic.github.io/#person"
       },
       "mainEntity": {
-        "@type": "Dataset",
-        "@id": "https://milos-timotijevic.github.io/data/entities/#dataset",
-        "name": "Entity and Relation Data of the Research Corpus — Pilot",
-        "alternateName": "Ентитети и односи истраживачког корпуса — пилот",
-        "url": "https://milos-timotijevic.github.io/data/entities/",
-        "version": "1.4-rc1",
-        "datePublished": "2026-09-20",
-        "dateModified": "2026-11-26",
-        "description": "Pilot dataset comprising 64 publications, 570 people, 121 institutions, 90 places, 58 historical sources, 24 relation types and 2287 source-based relations.",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "creator": {
-          "@type": "Person",
-          "name": "Miloš Timotijević",
-          "sameAs": "https://orcid.org/0000-0002-0457-6125"
-        },
-        "variableMeasured": [
-          "publications",
-          "people",
-          "institutions",
-          "places",
-          "historical sources",
-          "relation types",
-          "relations",
-          "provenance",
-          "confidence"
-        ],
-        "distribution": [
-          {
-            "@type": "DataDownload",
-            "name": "people.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/people.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "institutions.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/institutions.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "places.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/places.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "sources.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/sources.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "relations.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/relations.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "relation-types.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/relation-types.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "entity-graph.jsonld",
-            "encodingFormat": "application/ld+json",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "entity-manifest.json",
-            "encodingFormat": "application/json",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
-          },
-          {
-            "@type": "DataDownload",
-            "name": "aircraft.csv",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://milos-timotijevic.github.io/data/entities/aircraft.csv"
-          }
-        ]
+        "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
       },
       "about": [
         "entity graph",
@@ -192,11 +71,16 @@
         "political rituals",
         "dynastic representation",
         "places of memory",
-        "western Serbia"
+        "western Serbia",
+        "aircraft"
       ],
       "mentions": {
         "@id": "https://doi.org/10.7910/DVN/LYPAQH"
-      }
+      },
+      "relatedLink": [
+        "https://milos-timotijevic.github.io/data/entities/",
+        "https://milos-timotijevic.github.io/knowledge-graph/method.html"
+      ]
     },
     {
       "@id": "https://doi.org/10.7910/DVN/LYPAQH",
@@ -257,624 +141,427 @@
 }
 </script>
 </head>
-
 <body id="top">
 <a class="skip-link" href="#main-content">Пређи на главни садржај / Skip to main content</a>
-
-<main id="main-content">
-  <p><a href="../">← Назад на граф знања / Back to Knowledge Graph</a></p>
-  <p><a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a></p>
-
-  <h1>Ентитетски граф истраживачког корпуса</h1>
-  <p><strong lang="en">Entity Graph of the Research Corpus</strong></p>
-  <p class="subtitle">
-    Личности, установе, места, историјски извори, публикације и проверљиве везе<br>
-    <em lang="en">People, Institutions, Places, Historical Sources, Publications and Verifiable Relations</em>
-  </p>
-
-  <nav class="route-links" aria-label="Навигација странице / Page navigation">
-    <a href="#about">Шта је граф? / What is it?</a>
-    <a href="#pilot-corpus">Пилот-корпус / Pilot Corpus</a>
-    <a href="#entities">Ентитети / Entities</a>
-    <a href="#reading">Како се чита? / How to Read</a>
-    <a href="#provenance">Проверљивост / Verifiability</a>
-    <a href="#downloads">Подаци / Data</a>
-  </nav>
-
-  <div class="intro">
-    <p>Ова страница представља људски читљиви слој ентитетског графа изграђеног на основу изабраних публикација Милоша Тимотијевића. Његов циљ није да понови библиографију, већ да покаже ко, шта и где повезује појединачна истраживања и на којим историјским изворима су поједине тврдње засноване.</p>
-    <p lang="en">This page presents the human-readable layer of an entity graph derived from selected publications by Miloš Timotijević. Its purpose is not to repeat the bibliography, but to show who, what and where connects individual studies and which historical sources support particular claims.</p>
-  </div>
-
-  <section id="about" aria-labelledby="about-heading">
-    <h2 id="about-heading">Шта је ентитетски граф? / <span lang="en">What Is an Entity Graph?</span></h2>
-
-    <p>Седам тематских кластера на главној страници <a href="../">графа знања</a> организује публикације према истраживачким проблемима: локалној модерности, политичким ритуалима, националној идеологији, рату и памћењу, културној репрезентацији, јавној историји и религијском животу.</p>
-    <p lang="en">The seven thematic clusters on the main <a href="../">Knowledge Graph</a> page organize publications according to research problems: local modernity, political rituals, national ideology, war and memory, cultural representation, public history and religious life.</p>
-
-    <p>Ентитетски граф уводи другу перспективу. Он издваја конкретне личности, установе, места и историјске изворе који се јављају у радовима, додељује им стабилне интерне ознаке и бележи односе међу њима. Тако постаје видљиво да исти владар, манастир, музеј, град, место сећања или историјски извор може повезивати више тематски различитих истраживања.</p>
-    <p lang="en">The entity graph introduces a different perspective. It identifies specific people, institutions, places and historical sources found in the publications, assigns them stable internal identifiers and records the relations among them. This reveals how the same ruler, monastery, museum, town, site of memory or historical source may connect several thematically different studies.</p>
-
-    <div class="architecture" aria-label="Однос слојева / Relationship between layers">
-      <div class="step">
-        <strong>1. Истраживачки кластери</strong>
-        <span>Објашњавају тематску и интерпретативну структуру корпуса.</span><br>
-        <span lang="en">Explain the thematic and interpretative structure of the corpus.</span>
-      </div>
-      <div class="step">
-        <strong>2. Публикације</strong>
-        <span>Носе аргументе, библиографске идентификаторе и доказни контекст.</span><br>
-        <span lang="en">Carry arguments, bibliographic identifiers and evidential context.</span>
-      </div>
-      <div class="step">
-        <strong>3. Ентитети и односи</strong>
-        <span>Повезују личности, установе, места и историјске изворе са конкретним радовима.</span><br>
-        <span lang="en">Connect people, institutions, places and historical sources with specific works.</span>
-      </div>
-      <div class="step">
-        <strong>4. Отворени подаци</strong>
-        <span>Омогућавају проверу, преузимање и машинску обраду.</span><br>
-        <span lang="en">Enable verification, download and machine processing.</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="pilot-corpus" aria-labelledby="pilot-corpus-heading">
-    <h2 id="pilot-corpus-heading">Пилот-корпус / <span lang="en">Pilot Corpus</span></h2>
-
-    <p>Пилот обухвата 64 публикације и повезује политичку културу, локалну модерност, религиозност, наслеђе, Холокауст, ратну свакодневицу, окупациону управу, медијски дискурс, криминал и механизме друштвене контроле.</p>
-    <p lang=\"en\">The pilot comprises 64 publications and connects political culture, local modernity, religion, heritage, the Holocaust, wartime everyday life, occupation government, media discourse, crime and mechanisms of social control.</p>
-
-    <div class="publication-grid">
-      <article class="publication-card">
-        <h3><a href="../../articles/kult-svetitelja-mesta-secanja-politicki-mitovi-vujan.html">Култ светитеља, места сећања и политички митови</a></h3>
-        <p>Манастир Вујан, породица Луњевица и променљиви слојеви јавног памћења.</p>
-        <p lang="en">Vujan Monastery, the Lunjevica family and changing layers of public memory.</p>
-        <p class="small-note">2016 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/ritual-politika-knjiga-kumstva.html">Ритуал и политика: „Књига кумства” краља Александра I Карађорђевића 1921–1934.</a></h3>
-        <p>Краљевско кумство као ритуални механизам повезивања монарха, поданика и државе.</p>
-        <p lang="en">Royal godparenthood as a ritual mechanism connecting monarch, subjects and state.</p>
-        <p class="small-note">2025 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/boj-na-ljubicu-reprezentativna-kultura-cacka.html">Бој на Љубићу у званичној репрезентативној култури Чачка</a></h3>
-        <p>Промене комеморативних пракси и политичке употребе места сећања током XIX и XX века.</p>
-        <p lang="en">Changing commemorative practices and political uses of a site of memory during the nineteenth and twentieth centuries.</p>
-        <p class="small-note">2016 · поглавље у зборнику / book chapter</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/efemerni-spektakl-knez-mihailo.html">Ефемерни спектакл и владарске посете кнеза Михаила Обреновића варошима Србије</a></h3>
-        <p>Јавне свечаности, путовања, војска и политичка комуникација у Србији XIX века.</p>
-        <p lang="en">Public ceremonies, travel, the military and political communication in nineteenth-century Serbia.</p>
-        <p class="small-note">2024 · поглавље у зборнику / book chapter</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/vladari-i-varosi.html">Владари и вароши</a></h3>
-        <p>Штампа о посетама Обреновића и Карађорђевића Краљеву, Чачку и Горњем Милановцу.</p>
-        <p lang="en">Press coverage of visits by the Obrenović and Karađorđević dynasties to Kraljevo, Čačak and Gornji Milanovac.</p>
-        <p class="small-note">2023 · поглавље у зборнику / book chapter</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/usklici-iskrenog-odusevljenja.html">Усклици искреног одушевљења</a></h3>
-        <p>Ефемерни спектакл и путовање краља Александра и краљице Драге Обреновић по Србији 1901. године.</p>
-        <p lang="en">Ephemeral spectacle and the journey of King Alexander and Queen Draga Obrenović through Serbia in 1901.</p>
-        <p class="small-note">2025 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/nadezda-petrovic-life-art-service-nation.html">Надежда Петровић: живот и уметност у служби нације</a></h3>
-        <p>Биографска и интерпретативна синтеза о уметности, национализму, југословенству, модерности и јавној делатности Надежде Петровић.</p>
-        <p lang="en">A biographical and interpretative synthesis of Nadežda Petrović’s art, nationalism, Yugoslavism, modernity and public engagement.</p>
-        <p class="small-note">2025 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta.html">Југословенско опредељење Надежде Петровић</a></h3>
-        <p>Култура, модернизам и конструкција идентитета кроз изложбе, уметничку сарадњу и југословенски културни пројекат.</p>
-        <p lang="en">Culture, modernism and identity construction through exhibitions, artistic cooperation and the Yugoslav cultural project.</p>
-        <p class="small-note">2026 · чланак / article · DOI 10.65627/zrnmuc.2026.56.2</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/heroizacija-nadezde-petrovic.html">Хероизација сликарке Надежде Петровић (1915–1941)</a></h3>
-        <p>Обликовање култа, пренос посмртних остатака, патриотска жртва и постепена интеграција у национални модернистички канон.</p>
-        <p lang="en">The shaping of her cult, the transfer of her remains, patriotic sacrifice and gradual integration into the national modernist canon.</p>
-        <p class="small-note">2026 · чланак / article · DOI 10.31212/tokovi.2026.1.tim.128-152</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/politika-umetnost-stvaranje-tradicija.html">Политика, уметност и стварање традиција</a></h3>
-        <p>Подизање споменика Надежди Петровић у Чачку 1955. године и улога локалне политике, Ивана Мештровића и јавног памћења.</p>
-        <p lang="en">The erection of the Nadežda Petrović monument in Čačak in 1955 and the role of local politics, Ivan Meštrović and public memory.</p>
-        <p class="small-note">2001 · чланак / article · repository DOI 10.5281/zenodo.20819219</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/modernizacija-balkanskog-grada.html">Модернизација балканског града</a></h3>
-        <p>Упоредно истраживање развоја Чачка и Благоевграда у доба социјализма.</p>
-        <p lang="en">A comparative study of the development of Čačak and Blagoevgrad during socialism.</p>
-        <p class="small-note">2012 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../catalogues/cacak-u-doba-socijalizma.html">Чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи</a></h3>
-        <p>Фотографија, јавни простор и визуелна репрезентација политичке моћи у социјалистичком граду.</p>
-        <p lang="en">Photography, public space and the visual representation of political power in the socialist city.</p>
-        <p class="small-note">2013 · изложбени каталог / exhibition catalogue</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/prvi-gradjanin-male-varosi.html">„Први грађанин мале вароши”</a></h3>
-        <p>Локална политичка елита, јавна власт и друштвена улога председника општине.</p>
-        <p lang="en">Local political elites, public authority and the social role of a municipal president.</p>
-        <p class="small-note">2009 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/industrijalizacija-cacka-1944-1956.html">Индустријализација Чачка 1944–1956.</a></h3>
-        <p>Послератна индустријализација, предузећа, радништво и преображај локалне привреде.</p>
-        <p lang="en">Post-war industrialization, enterprises, workers and the transformation of the local economy.</p>
-        <p class="small-note">2010 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/spomen-kosturnica-centralni-trg-cacak-1945-1955.html">„Иако телесно ви нисте живи…”: спомен-костурница на централном тргу у Чачку (1945–1955)</a></h3>
-        <p>Политика сећања, јавни простор и судбина послератног меморијала у центру Чачка.</p>
-        <p lang="en">Memory politics, public space and the fate of a post-war memorial in central Čačak.</p>
-        <p class="small-note">2013 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/elektrifikacija-srbije-posle-1945-hidroelektrane-ovcarsko-kablarska-klisura.html">Електрификација Србије после 1945: хидроелектране у Овчарско-кабларској клисури</a></h3>
-        <p>Енергетска инфраструктура, хидроелектране и модернизација простора Овчарско-кабларске клисуре.</p>
-        <p lang="en">Energy infrastructure, hydroelectric plants and the modernization of the Ovčar–Kablar Gorge.</p>
-        <p class="small-note">2024 · рад у зборнику / conference paper</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/osnivanje-rad-preduzeca-sloboda-cacak-1948-1958.html">Оснивање и рад предузећа „Слобода – Чачак” 1948–1958.</a></h3>
-        <p>Оснивање војно-индустријског предузећа, организација рада и локални друштвени преображај.</p>
-        <p lang="en">The founding of a military-industrial enterprise, the organization of labour and local social transformation.</p>
-        <p class="small-note">2025 · рад у зборнику / conference paper</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/gradski-centar-arhitektonsko-nasledje-socijalizma-cacak.html">Градски центар и архитектонско наслеђе социјализма у Чачку</a></h3>
-        <p>Планирање градског центра, модернистичка архитектура и вредновање наслеђа социјализма.</p>
-        <p lang="en">City-centre planning, modernist architecture and the evaluation of socialist heritage.</p>
-        <p class="small-note">2019 · рад у зборнику / conference paper</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../book-chapters/grad-u-unutrasnjosti.html">Град у унутрашњости</a></h3>
-        <p>Урбани развој, локално друштво и модернизацијски процеси у унутрашњости Србије.</p>
-        <p lang="en">Urban development, local society and modernization processes in Serbia’s interior.</p>
-        <p class="small-note">2007 · поглавље у књизи / book chapter</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/predsednici-opstine-cacak-1944-2010.html">Председници општине Чачак (1944–2010)</a></h3>
-        <p>Хронологија локалне власти, политичке биографије и институционалне промене после 1944. године.</p>
-        <p lang="en">A chronology of local government, political biographies and institutional change after 1944.</p>
-        <p class="small-note">2009 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/kulturna-riznica-cacka.html">Културна ризница Чачка: од праисторије до савременог доба</a></h3>
-        <p>Синтетички преглед археолошког, историјског, уметничког и етнолошког наслеђа Чачка.</p>
-        <p lang="en">A synthetic overview of the archaeological, historical, artistic and ethnological heritage of Čačak.</p>
-        <p class="small-note">2008 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../book-chapters/sest-decenija-rada-narodnog-muzeja-cacak-1952-2012.html">Шест деценија рада Народног музеја у Чачку (1952–2012)</a></h3>
-        <p>Институционални развој музеја, збирки, стручних одељења, изложби и истраживачког рада.</p>
-        <p lang="en">The institutional development of the museum, its collections, departments, exhibitions and research.</p>
-        <p class="small-note">2013 · поглавље у књизи / book chapter</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/istorijsko-odeljenje-narodnog-muzeja-cacak-stalna-postavka-1953-2006.html">Историјско одељење Народног музеја у Чачку</a></h3>
-        <p>Повест баштињења и структура сталне музејске поставке између 1953. и 2006. године.</p>
-        <p lang="en">The history of collecting and the structure of the permanent museum exhibition between 1953 and 2006.</p>
-        <p class="small-note">2016 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/hram-vaznesenja-gospodnjeg-u-cacku.html">Храм Светог Вазнесења Господњег у Чачку</a></h3>
-        <p>Историја храма, црквене установе, свештенство, обнова и сакрално наслеђе Чачка.</p>
-        <p lang="en">The history of the church, its clergy, restoration and the sacred heritage of Čačak.</p>
-        <p class="small-note">2021 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/stalna-muzejska-postavka-ustanci-ratovi-1804-1941-konak-jovana-obrenovica-cacak.html">Стална музејска поставка „Устанци и ратови 1804–1941”</a></h3>
-        <p>Музеолошко обликовање националне и локалне ратне прошлости у Конаку Јована Обреновића.</p>
-        <p lang="en">The museological presentation of national and local wartime history in Jovan Obrenović's Residence.</p>
-        <p class="small-note">2024 · чланак / article</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../catalogues/album-starog-cacka-1870-1941.html">Албум старог Чачка: 1870–1941</a></h3>
-        <p>Фотографска документација урбаног простора, установа и свакодневног живота Чачка.</p>
-        <p lang="en">Photographic documentation of Čačak's urban space, institutions and everyday life.</p>
-        <p class="small-note">2010 · изложбени каталог / exhibition catalogue</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/manastiri-ovcarsko-kablarske-klisure.html">Манастири Овчарско-кабларске клисуре</a></h3>
-        <p>Историја, простор и сакрална баштина манастира Овчарско-кабларске клисуре.</p>
-        <p lang="en">The history, landscape and sacred heritage of the monasteries of the Ovčar–Kablar Gorge.</p>
-        <p class="small-note">2012 · књига / book</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/deca-svetog-save-zavetna-zajednica.html">Деца Светог Саве: порекло и смисао заветне заједнице код Срба</a></h3>
-        <p>Светосавље, немањићка владарска идеологија, Косовско предање и обликовање заветне заједнице.</p>
-        <p lang="en">Saint Sava, Nemanjić rulership, the Kosovo tradition and the formation of a covenantal community.</p>
-        <p class="small-note">2021 · чланак / article · repository DOI 10.5281/zenodo.20675171</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/interwar-attitudes-bishop-nikolaj-velimirovic-communists.html">Interwar Attitudes of Bishop Nikolaj Velimirović toward the Communists</a></h3>
-        <p>Николај Велимировић, антикомунизам, Русија, богомољачки покрет и идеолошке расправе међуратног доба.</p>
-        <p lang="en">Nikolaj Velimirović, anti-communism, Russia, the God-worshipper movement and interwar ideological debates.</p>
-        <p class="small-note">2022 · рад у зборнику / conference paper · repository DOI 10.5281/zenodo.20546789</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941.html">Ставови епископа Николаја Велимировића о потреби жртвовања за отаџбину (1936–1941)</a></h3>
-        <p>Православље, патриотизам, рат, жртва и политичка мобилизација пред Други светски рат.</p>
-        <p lang="en">Orthodoxy, patriotism, war, sacrifice and political mobilization before the Second World War.</p>
-        <p class="small-note">2026 · чланак / article · DOI 10.18485/ms_zmsi.2026.113.6</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/dunuli-su-vihorni-vetrovi-nikolaj-velimirovic.html">„Дунули су вихорни ветрови”</a></h3>
-        <p>Ставови епископа Николаја према Јеврејима, либерализму, комунизму и нацизму у штампи Жичке епархије.</p>
-        <p lang="en">Bishop Nikolaj’s views on Jews, liberalism, communism and Nazism in the Žiča Eparchy press.</p>
-        <p class="small-note">2007 · чланак / article · repository DOI 10.5281/zenodo.20560394</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../articles/manastir-stjenik-pod-jelicom.html">Манастир Стјеник под Јелицом: стварна и измишљена традиција</a></h3>
-        <p>Настанак локалног култа, конструисање предања и однос црквеног, националног и политичког памћења.</p>
-        <p lang="en">The making of a local cult, invented traditions and the interaction of ecclesiastical, national and political memory.</p>
-        <p class="small-note">2008 · чланак / article · repository DOI 10.5281/zenodo.20560203</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../books/vek-sumnje-religioznost.html">Век сумње: религиозност у чачанском крају 1886–2008</a></h3>
-        <p>Дуга историја побожности, секуларизације, црквених покрета и државне политике према религији у локалном и ширем контексту.</p>
-        <p lang="en">A long history of piety, secularization, church movements and state policy toward religion in local and wider contexts.</p>
-        <p class="small-note">2009 · књига / book · repository DOI 10.5281/zenodo.20465231</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/crvena-ili-sveta-rusija-krleza-vasic.html">„Црвена” или „света” Русија: компарација путописа Мирослава Крлеже и Драгише Васића о првој земљи социјализма</a></h3>
-        <p>Компаративна анализа путописа, идеологије и симболичке слике Совјетске Русије.</p>
-        <p class="small-note">2023 · рад у зборнику / conference paper · repository DOI 10.5281/zenodo.20551100</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../books/sokoli-cacka.html">Соколи Чачка 1910–1941</a></h3>
-        <p>Монографска анализа соколства, физичке културе, југословенства и локалне модерности.</p>
-        <p class="small-note">2006 · књига / book · repository DOI 10.5281/zenodo.20465407</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../books/dragisa-vasic-serbian-national-idea.html">Драгиша Васић и српска национална идеја</a></h3>
-        <p>Интелектуална и политичка биографија Драгише Васића у оквиру српске националне идеје.</p>
-        <p class="small-note">2019 · књига / book · repository DOI 10.5281/zenodo.20483785</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../books/mitovi-novije-srpske-istorije.html">Митови новије српске историје</a></h3>
-        <p>Студије о историјским митовима, култури сећања, рату и симболичкој политици.</p>
-        <p class="small-note">2022 · књига / book · repository DOI 10.5281/zenodo.20476296</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/prostitucija-u-cacku-tokom-xx-veka.html">Проституција у Чачку током XX века</a></h3>
-        <p>Социјална и урбана историја проституције, кафанског живота, јавног морала и здравственог надзора у Чачку.</p>
-        <p class="small-note">2007 · чланак / article · repository DOI 10.5281/zenodo.20623542</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/nazivi-ulica-cacka-1893-1992.html">Називи улица Чачка 1893–1992: један век изграђивања колективног идентитета</a></h3>
-        <p>Називи улица као инструмент династичког, националног, ратног и идеолошког обликовања колективног идентитета.</p>
-        <p class="small-note">2000 · чланак / article · repository DOI 10.5281/zenodo.20562154</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../books/karneval-u-guci.html">Карневал у Гучи: Сабор трубача 1961–2004</a></h3>
-        <p>Монографска анализа Сабора трубача као масовног спектакла, музичке традиције, политичке симболике и светског културног феномена.</p>
-        <p class="small-note">2005 · књига / book · repository DOI 10.5281/zenodo.20462195</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/nebeski-znaci-zemaljske-prilike-srbija-1941.html">Небески знаци и земаљске прилике: астрономске појаве, метеоролошке промене и геолошка активност у Србији 1941. године</a></h3>
-        <p>Историја природних појава, свакодневице и апокалиптичких тумачења у Србији током ратне 1941. године.</p>
-        <p class="small-note">2020 · чланак / article · repository DOI 10.5281/zenodo.20682186</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/sudbina-srebra-uzicke-republike.html">Судбина сребра Ужичке републике</a></h3>
-        <p>Реконструкција преузимања, транспорта, скривања и употребе сребрног новца Ужичке републике.</p>
-        <p class="small-note">2018 · чланак / article · repository DOI 10.5281/zenodo.20569174</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/finansije-jvuo-u-srbiji-1941-1944.html">Finansije JVuO u Srbiji 1941–1944.</a></h3>
-        <p>Анализа домаћих и савезничких канала финансирања ЈВуО, као и преласка на неформално прибављање новца 1944.</p>
-        <p class="small-note">2019 · чланак / article · DOI 10.29362/IST20VEKA.2019.2.TIM.137-156</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../books/zlato-cetnika-i-partizana.html">Злато четника и партизана: деконструкција једног мита — финансије и отпор окупатору у Србији и Југославији 1941–1945</a></h3>
-        <p>Монографска анализа ратних финансија, окупационе пљачке и мита о четничком и партизанском злату.</p>
-        <p class="small-note">2018 · књига / book · repository DOI 10.5281/zenodo.20476473</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/cacak-predvecerje-drugog-svetskog-rata-1938-1941.html">Чачак у предвечерје Другог светског рата 1938–1941: социјална, економска и политичка структура</a></h3>
-        <p>Социјална, економска и политичка структура Чачка пред слом Краљевине Југославије.</p>
-        <p class="small-note">1999 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/u-lavirintu-unutrasnjih-granica.html">У лавиринту унутрашњих граница: положај Чачка у територијалној подели Србије 1804–2009. године</a></h3>
-        <p>Два века територијалних подела, локалне самоуправе и регионалног положаја Чачка.</p>
-        <p class="small-note">2008 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/opstinska-vlast-cacak-izmedju-dva-rata.html">Општинска власт у Чачку између два светска рата</a></h3>
-        <p>Развој, политички састав и свакодневни рад општинске власти између два светска рата.</p>
-        <p class="small-note">1997 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/zena-i-rat-druga-strana-okupacije-1941-1945-cacanski-kraj.html">Жена и рат: „друга страна” окупације 1941–1945. године на простору чачанског краја</a></h3>
-        <p>Родни односи, насиље и свакодневно искуство жена у чачанском крају током окупације.</p>
-        <p class="small-note">2003 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/cacak-pod-okupacijom-1941-1944-privreda-drustvo.html">Чачак под окупацијом 1941–1944: привреда и друштво</a></h3>
-        <p>Привреда, друштвена структура и механизми власти у окупираном Чачку 1941–1944.</p>
-        <p class="small-note">2000 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/tramvaj-fijaker-bicikl-okupirani-beograd-1941.html">Трамвај, фијакер и бицикл: саобраћајна свакодневица у окупираном Београду 1941. године</a></h3>
-        <p>Саобраћајне рутине, ограничења кретања и дисциплиновање становништва окупираног Београда.</p>
-        <p class="small-note">2021 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../conference-papers/grad-i-okupacija-svakodnevni-zivot-cacka-1941.html">Град и окупација – свакодневни живот Чачка 1941. године</a></h3>
-        <p>Јавни простор, забране, казне и свакодневне праксе у Чачку током 1941.</p>
-        <p class="small-note">2021 · рад у зборнику / conference paper</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="https://www.wikidata.org/wiki/Q139550124">Документа о страдању Јевреја у Чачку 1941–1942. године</a></h3>
-        <p>Издање докумената о пописивању, дискриминацији и прогону Јевреја у Чачку 1941–1942.</p>
-        <p class="small-note">2019 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/stradanje-spasavanje-jevreja-cacak-1941-1944.html">Страдање и спасавање Јевреја у Чачку и околини 1941–1944. године</a></h3>
-        <p>Страдање, отпор и мреже спасавања Јевреја у Чачку и западној Србији током окупације.</p>
-        <p class="small-note">2014 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941.html">Варалице, џепароши и проститутке: дискурс колаборационистичке штампе о ’лакшим’ облицима криминала у градовима окупиране Србије 1941. године</a></h3>
-        <p>Лакши облици градског криминала и њихово представљање у колаборационистичкој штампи.</p>
-        <p class="small-note">2024 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/krv-medju-bracom-kriminal-sela-okupirana-srbija-1941.html">’Крв међу браћом’: писање колаборационистичке штампе о криминалу у селима окупиране Србије 1941. године</a></h3>
-        <p>Криминал у селима окупиране Србије и границе пропагандног дискурса 1941. године.</p>
-        <p class="small-note">2021 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941.html">Град и злочин: писање колаборационистичке штампе о најтежим криминалним делима у градовима окупиране Србије 1941. године</a></h3>
-        <p>Најтежа криминална дела, градска свакодневица и медијска контрола у окупираној Србији.</p>
-        <p class="small-note">2021 · чланак / article</p>
-      </article>
-      <article class="publication-card">
-        <h3><a href="../../articles/borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941.html">Борба против ’разбојника’, ’силоватеља’ и ’звер-жена’: анализа дискурса колаборационистичке штампе о комунистима у окупираној Србији 1941. године</a></h3>
-        <p>Дехуманизујући пропагандни дискурс о комунистима, партизанима и женама у покрету отпора.</p>
-        <p class="small-note">2021 · чланак / article</p>
-      </article>
-<article class="publication-card"><h3><a href="../../books/brave-partisans-evil-chetniks.html">„Храбри“ партизани и „зли“ четници: студије о Србији у Другом светском рату (1941–1945)</a></h3><p>Студије о рату, антифашизму, Холокаусту и култури сећања у Србији.</p><p class="small-note">2019 · књига / book</p></article>
-<article class="publication-card"><h3><a href="../../books/ravna-gora.html">Равна гора</a></h3><p>Природна, насеобинска, историјска и меморијална географија Равне горе.</p><p class="small-note">2014 · књига / book</p></article>
-<article class="publication-card"><h3><a href="../../books/zvonko-vuckovic-ratna-biografija.html">Звонко Вучковић: ратна биографија 1941–1944: расправа о проблемима прошлости и садашњости</a></h3><p>Ратна биографија Звонка Вучковића и историја Првог равногорског корпуса.</p><p class="small-note">2015 · књига / book</p></article>
-      <article class="publication-card"><h3><a href="../../books/manastiri-ovcarsko-kablarske-klisure.html">Манастири Овчарско-кабларске клисуре</a></h3><p lang="en">Monasteries of the Ovčar-Kablar Gorge</p><p class="small-note">2024 · book · DOI 10.65627/nmuc_ok_manastiri.2024</p></article>
-      <article class="publication-card"><h3><a href="../../books/misija-halyard.html">Мисија „Халијард”: ратна пропаганда, бомбардовање српских градова и евакуација савезничких авијатичара 1943–1944. године</a></h3><p lang="en">Operation “Halyard”: War Propaganda, the Bombing of Serbian Cities, and the Evacuation of Allied Airmen, 1943–1944</p><p class="small-note">2020 · book</p></article>
-      <article class="publication-card"><h3><a href="../../books/kako-je-cacak-postao-grad-kosarke.html">Како је Чачак постао град кошарке (1945–1969): спорт и идентитет</a></h3><p lang="en">How Čačak Became the City of Basketball, 1945–1969: Sport and Identity</p><p class="small-note">2023 · book</p></article>
-      <article class="publication-card"><h3><a href="../../articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html">Сакрализација монархије: краљевско миропомазање и јавни политички ритуали у Србији 1889. године</a></h3><p lang="en">Sacralizing the Monarchy: Royal Anointing and Public Political Rituals in Serbia, 1889</p><p class="small-note">2026 · article · DOI 10.21301/eap.v21i3.9</p></article>
-    </div>
-  </section>
-
-  <section id="entities" aria-labelledby="entities-heading">
-    <h2 id="entities-heading">Основни ентитети / <span lang="en">Core Entities</span></h2>
-
-    <p>Подаци су организовани у четири ентитетске табеле — личности, установе, места и историјски извори — док се 64 публикације преузима из главног публикационог скупа. Посебни слојеви садрже контролисани речник типова односа и саме релације. Четири ентитетске табеле тренутно садрже 839 ентитетских записа. Бројеви описују садашњи пилот, а не целокупан истраживачки опус.</p>
-    <p lang="en">The data are organized into four entity tables — people, institutions, places and historical sources — while 64 publications are referenced from the main publication dataset. Separate layers contain the controlled relation vocabulary and the relations themselves. The four entity tables currently contain 839 entity records. The figures describe the current pilot, not the complete research corpus.</p>
-
-    <div class="entity-grid">
-      <article class="entity-card">
-        <span class="entity-number">570</span>
-        <h3>Личности / <span lang="en">People</span></h3>
-        <p>Владари, чланови династија, устаници, уметници, књижевници, хуманитарни радници, црквене личности и политичари.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">121</span>
-        <h3>Установе / <span lang="en">Institutions</span></h3>
-        <p>Музеји, архиви, цркве, манастири, школе, државна тела, издавачи и уметничка или хуманитарна удружења.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">90</span>
-        <h3>Места / <span lang="en">Places</span></h3>
-        <p>Државе, градови, вароши, села, локалитети и меморијални простори у Србији и европском контексту.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">58</span>
-        <h3>Историјски извори / <span lang="en">Historical Sources</span></h3>
-        <p>Матичне и парохијске књиге, рукописи, архивски фондови, новине и друга документарна грађа.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">64</span>
-        <h3>Публикације / <span lang="en">Publications</span></h3>
-        <p>Канонске публикационе јединице повезане са главним <code>publications.csv</code>.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">24</span>
-        <h3>Типа односа / <span lang="en">Relation Types</span></h3>
-        <p>Контролисани предикати који одређују дозвољене типове субјеката и објеката.</p>
-      </article>
-      <article class="entity-card">
-        <span class="entity-number">2287</span>
-        <h3>Односа / <span lang="en">Relations</span></h3>
-        <p>Проверљиве везе са доказним контекстом, страницом, напоменом и степеном поузданости.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="reading" aria-labelledby="reading-heading">
-    <h2 id="reading-heading">Како се граф чита? / <span lang="en">How to Read the Graph</span></h2>
-
-    <p>Свака тврдња у графу има облик: <strong>субјекат → однос → објекат</strong>. Публикација наведена у пољу <code>source_id</code> служи као доказни или аналитички контекст у коме је веза установљена.</p>
-    <p lang="en">Each statement in the graph has the form <strong>subject → relation → object</strong>. The publication recorded in <code>source_id</code> serves as the evidential or analytical context in which the relation is established.</p>
-
-    <div class="relation-grid">
-      <article class="relation-card">
-        <h3>Владарска посета</h3>
-        <p class="relation-line"><strong>Александар Обреновић</strong> <span class="predicate">→ visited →</span> <strong>Смедерево</strong></p>
-        <p class="relation-source">Доказни контекст: путовање краљевског пара по Србији 1901. године.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Публикација и личност</h3>
-        <p class="relation-line"><strong>„Усклици искреног одушевљења”</strong> <span class="predicate">→ concernsPerson →</span> <strong>Драга Обреновић</strong></p>
-        <p class="relation-source">Доказни контекст: монографија посвећена путовању Александра и Драге Обреновић.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Личност и место</h3>
-        <p class="relation-line"><strong>Танаско Рајић</strong> <span class="predicate">→ diedAt →</span> <strong>Љубић</strong></p>
-        <p class="relation-source">Доказни контекст: истраживање Боја на Љубићу и каснијих комеморативних пракси.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Установа и историјски извор</h3>
-        <p class="relation-line"><strong>Црква Вазнесења Господњег у Чачку</strong> <span class="predicate">→ preservesSource →</span> <strong>Књига кумства краља Александра I Карађорђевића 1921–1934.</strong></p>
-        <p class="relation-source">Установа се повезује са извором који чува.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Публикација и историјски извор</h3>
-        <p class="relation-line"><strong>Ритуал и политика: „Књига кумства”</strong> <span class="predicate">→ usesSource →</span> <strong>Књига кумства краља Александра I Карађорђевића 1921–1934.</strong></p>
-        <p class="relation-source">Овај тип везе раздваја историјски извор као ентитет од публикације која га анализира.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Место рођења</h3>
-        <p class="relation-line"><strong>Надежда Петровић</strong> <span class="predicate">→ bornIn →</span> <strong>Чачак</strong></p>
-        <p class="relation-source">Доказни контекст: монографија о животу и уметности Надежде Петровић, PDF 47.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Оснивање удружења</h3>
-        <p class="relation-line"><strong>Надежда Петровић</strong> <span class="predicate">→ founded →</span> <strong>Коло српских сестара</strong></p>
-        <p class="relation-source">Доказни контекст: поглавље о оснивању Кола српских сестара, PDF 81.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Град и културно памћење</h3>
-        <p class="relation-line"><strong>Чачак</strong> <span class="predicate">→ commemorates →</span> <strong>Надежда Петровић</strong></p>
-        <p class="relation-source">Доказни контекст: споменик, Меморијал и Уметничка галерија „Надежда Петровић”.</p>
-      </article>
-
-      <article class="relation-card">
-        <h3>Установа и рукописна грађа</h3>
-        <p class="relation-line"><strong>Народни музеј Србије</strong> <span class="predicate">→ preservesSource →</span> <strong>Рукописи Надежде и Растка Петровића, К-2</strong></p>
-        <p class="relation-source">Доказни контекст: научни рад о хероизацији Надежде Петровић, PDF 13.</p>
-      </article>
-    </div>
-
-    <div class="note">
-      <p><strong>Важно:</strong> граф не третира све односе као исте. Ауторство, посета, место смрти, чување извора, коришћење извора и предмет истраживања представљају различите врсте веза и зато имају засебне контролисане предикате.</p>
-      <p lang="en"><strong>Important:</strong> the graph does not treat all relations as equivalent. Authorship, visits, place of death, preservation of a source, use of a source and subject matter are different kinds of relations and therefore use separate controlled predicates.</p>
-    </div>
-  </section>
-
-  <section id="provenance" aria-labelledby="provenance-heading">
-    <h2 id="provenance-heading">Извори и проверљивост / <span lang="en">Sources and Verifiability</span></h2>
-
-    <p>Језгро графа није списак ентитета, већ табела односа. Свака веза мора бити повезана са публикацијом из које је изведена и са довољно прецизним местом у тексту да се тврдња може проверити.</p>
-    <p lang="en">The core of the graph is not the entity list but the relations table. Every relation must be linked to the publication from which it was derived and to a sufficiently precise location in the text for the claim to be verified.</p>
-
-    <ul class="data-fields">
-      <li><strong><code>source_id</code></strong> канонски ID публикације која потврђује или образлаже однос;</li>
-      <li><strong><code>evidence_page</code></strong> страница, распон страница или одељак;</li>
-      <li><strong><code>evidence_note</code></strong> кратко објашњење зашто је веза унета;</li>
-      <li><strong><code>confidence</code></strong> степен поузданости: <code>high</code>, <code>medium</code> или <code>low</code>.</li>
-    </ul>
-
-    <div class="identifier-box">
-      <p><strong>Два значења „извора”:</strong> поље <code>source_id</code> у <code>relations.csv</code> садржи ID публикације која служи као доказни контекст за тврдњу. Насупрот томе, <code>S001–S058</code> у <code>sources.csv</code> представљају историјске изворе као самосталне ентитете.</p>
-      <p lang="en"><strong>Two meanings of “source”:</strong> the <code>source_id</code> field in <code>relations.csv</code> contains the ID of the publication that provides the evidential context for a statement. By contrast, <code>S001–S058</code> in <code>sources.csv</code> are historical sources modelled as entities in their own right.</p>
-    </div>
-
-    <p>Однос <code>usesSource</code> повезује публикацију са историјским извором који користи, док <code>preservesSource</code> повезује установу која извор чува са тим извором. На тај начин историјски извор није сведен на библиографску напомену него постаје чвор у графу.</p>
-    <p lang="en">The <code>usesSource</code> relation links a publication to a historical source it uses, while <code>preservesSource</code> links a holding institution to that source. In this way a historical source is not reduced to a bibliographic note but becomes a node in the graph.</p>
-
-    <p>Спољни идентификатори имају посебан статус провере. Ознака <code>verified_authority</code> значи да је идентитет проверен према ауторитетском запису. Статуси који почињу са <code>source_verified</code> означавају да је ентитет потврђен у публикацији, али поједини спољни или институционални подаци могу још бити отворени. Суфикс <code>pending</code> јасно означава да је потребна додатна ауторитетска провера. Када не постоји сигуран спољни идентификатор, задржава се само стабилан интерни ID.</p>
-    <p lang="en">External identifiers have a separate verification status. <code>verified_authority</code> means that the identity has been checked against an authority record. Status values beginning with <code>source_verified</code> indicate that the entity is confirmed in a publication, although some external or institutional metadata may remain open. The <code>pending</code> suffix explicitly marks the need for further authority review. When no reliable external identifier is available, only the stable internal ID is retained.</p>
-  </section>
-
-  <section id="downloads" aria-labelledby="downloads-heading">
-    <h2 id="downloads-heading">Преузимање података / <span lang="en">Data Downloads</span></h2>
-
-    <p>Подаци ентитетског слоја су објављени на посебној страници <a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a>. Ова страница пружа истраживачко објашњење графа, док Data слој служи као каталог за преузимање, проверу и машинску обраду.</p>
-    <p lang="en">Entity-layer data are published on the dedicated <a href="../../data/entities/">Entity Graph Data</a> page. This page provides the scholarly explanation of the graph, while the Data layer serves as a catalogue for download, verification and machine processing.</p>
-
-    <div class="download-grid">
-      <article class="download-card"><h3><a href="../../data/entities/people.csv"><code>people.csv</code></a></h3><p>570 личност / 570 people</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/institutions.csv"><code>institutions.csv</code></a></h3><p>121 установа / 121 institutions</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/places.csv"><code>places.csv</code></a></h3><p>90 места / 90 places</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/sources.csv"><code>sources.csv</code></a></h3><p>58 историјска извора / 58 historical sources</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/relations.csv"><code>relations.csv</code></a></h3><p>2287 односа / 2287 relations</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/relation-types.csv"><code>relation-types.csv</code></a></h3><p>24 типа односа / 24 relation types</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/entity-graph.jsonld"><code>entity-graph.jsonld</code></a></h3><p>3277 чворова / 3277 machine-readable nodes</p></article>
-      <article class="download-card"><h3><a href="../../data/entities/entity-manifest.json"><code>entity-manifest.json</code></a></h3><p>Контролни отисци / Integrity checksums</p></article>
-    </div>
-  </section>
-
-  <section id="pilot-status" aria-labelledby="pilot-status-heading">
-    <h2 id="pilot-status-heading">Статус пилота / <span lang="en">Pilot Status</span></h2>
-
-    <blockquote class="status-box">
-      <p><strong>Пилот-верзија 1.4-rc1 обухвата 64 публикације и служи провери модела. Не представља потпун именски, институционални, географски или изворни регистар целокупног опуса.</strong></p>
-      <p lang="en"><strong>Pilot version 1.4-rc1 covers 64 publications and is intended to test the model. It is not a complete index of the people, institutions, places or historical sources represented in the entire corpus.</strong></p>
-    </blockquote>
-
-    <p>Пилот служи за проверу модела података, речника односа, provenance правила и начина повезивања са постојећим публикационим корпусом. Нови записи додаваће се постепено, после провере интерних ID ознака, спољних идентификатора и изворне заснованости сваке везе.</p>
-    <p lang="en">The pilot is intended to test the data model, relation vocabulary, provenance rules and connection with the existing publication corpus. New records will be added gradually after checking internal IDs, external identifiers and the evidential basis of every relation.</p>
-  </section>
-
-  <p class="back-link">
-    <a href="#top">↑ На врх / Back to top</a><br>
-    <a href="../">← Назад на граф знања / Back to Knowledge Graph</a><br>
-    <a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data →</a><br>
-    <a href="../../data/">Подаци / Data →</a>
-  </p>
-
-
-<section id="halyard-candidate-update" aria-label="Статус података / Dataset status"><h2>Претходна допуна / Previous update: ваздухопловни подаци 1.2</h2><p>Допуњени ваздухопловни подаци (379 авијатичара, 62 летелице) засновани су на прилозима монографије „Мисија Халијард“. Идентификације и спорна места захтевају даљу независну архивску проверу. Напомена: ауторски збир од 63 летелице не подудара се са 62 издвојена табеларна реда.</p><p lang="en">Candidate v1.2: aviation records are sourced to the book’s appendices and are not all independently matched to archival aircrew files. The book's stated total of 63 aircraft differs from the 62 transcribed table rows.</p><p><a href="/data/entities/aircraft.csv">Летелице / Aircraft CSV</a> · <a href="/data/entities/entity-manifest.json">Manifest</a></p></section>
-<section id="sacralization-update-2026-11-26"><h2>Допуна 1.3 / Update 1.3</h2><p>Унет је чланак <a href="../../articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html">„Сакрализација монархије: краљевско миропомазање и јавни политички ритуали у Србији 1889. године”</a>. Додате су 83 изворно образложене релације; наведене су странице PDF-а и штампаног издања. Историјске личности, места и извори који су већ у регистру поново су повезани истим ID ознакама. Нови ентитети немају непроверене спољне идентификаторе. Догађаји су документовани у доказним напоменама, без увођења новог типа ентитета.</p><p lang="en">Version 1.3 adds the 1889 article and 83 source-based relations with PDF and printed page references. Existing entity identifiers are reused; new entities do not assert unverified external authority IDs. Events are described in evidence notes rather than introduced as a new entity class.</p></section>
-
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading">
+<main id="main-content"><nav aria-label="Главна навигација / Main navigation" class="route-links"><a href="../../index.html">Главна страна / Home</a><a href="../">Граф знања / Knowledge Graph</a><a href="../method.html">Методологија / Methodology</a><a href="../../data/">Истраживачки подаци / Research Data</a><a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a></nav><h1>Ентитетски граф истраживачког корпуса</h1><p class="subtitle" lang="en-GB">Entity Graph of the Research Corpus</p><nav aria-label="Садржај / Contents" class="route-links contents"><a href="#about">Научна сврха / Purpose</a><a href="#entities">Обим / Scope</a><a href="#research-use">Истраживање / Research</a><a href="#reading">Искази / Statements</a><a href="#provenance">Докази / Evidence</a><a href="#pilot-corpus">Публикације / Publications</a><a href="#downloads">Подаци / Data</a><a href="#pilot-status">Ограничења / Limitations</a><a href="#harvard-dataverse-release">Академско издање / Published dataset</a></nav><section aria-labelledby="about-heading" id="about"><h2 id="about-heading">Научна сврха / <span lang="en-GB">Research purpose</span></h2><p>Ентитетски граф представља истраживачки слој графа знања заснованог на историографским и музејским истраживањима. Издваја личности, установе, места, историјске изворе и друге документоване ентитете из изабраних публикација и повезује их структурираним исказима. Омогућава праћење веза које превазилазе границе појединачних публикација и тема.</p><p lang="en-GB">The entity graph is a research layer of the knowledge graph based on historiographical and museum research. It identifies people, institutions, places, historical sources and other documented entities in selected publications and connects them through structured statements. It supports the study of relationships across individual publications and research themes.</p><div class="route-grid"><article><h3>Истраживачки приказ / <span lang="en-GB">Research view</span></h3><p>Ова страница: научни примери, обим корпуса и читање исказа.</p><p lang="en-GB">This page: scholarly examples, corpus scope and interpretation of statements.</p><a href="../">Истраживачки граф знања / Research Knowledge Graph</a></article><article><h3>Податковна документација / <span lang="en-GB">Dataset documentation</span></h3><p>Исти скуп: регистри, дистрибуције, речник, манифест, лиценца и цитирање.</p><p lang="en-GB">The same dataset: registers, distributions, vocabulary, manifest, licensing and citation.</p><a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a></article></div><p class="small-note">Не постоје два засебна графа. / <span lang="en-GB">These are two views of one dataset.</span></p></section><section aria-labelledby="entities-heading" id="entities"><h2 id="entities-heading">Обим и структура корпуса / <span lang="en-GB">Corpus scope and structure</span></h2><p class="small-note">1.4-rc1 · 26.11.2026 · <a href="../../data/entities/entity-manifest.json">Контролни манифест / Manifest</a></p><div class="entity-grid"><article class="entity-card"><span class="entity-number">570</span><h3><a href="../../data/entities/people.csv">Личности / <span lang="en-GB">People</span></a></h3></article><article class="entity-card"><span class="entity-number">121</span><h3><a href="../../data/entities/institutions.csv">Установе / <span lang="en-GB">Institutions</span></a></h3></article><article class="entity-card"><span class="entity-number">90</span><h3><a href="../../data/entities/places.csv">Места / <span lang="en-GB">Places</span></a></h3></article><article class="entity-card"><span class="entity-number">58</span><h3><a href="../../data/entities/sources.csv">Историјски извори / <span lang="en-GB">Historical sources</span></a></h3></article><article class="entity-card"><span class="entity-number">62</span><h3><a href="../../data/entities/aircraft.csv">Летелице / <span lang="en-GB">Aircraft</span></a></h3></article><article class="entity-card"><span class="entity-number">64</span><h3><a href="#pilot-corpus">Публикације / <span lang="en-GB">Publications</span></a></h3></article></div><div class="metrics"><span><strong>2.287</strong> исказа / <span lang="en-GB">statements</span></span><span><strong>24</strong> типа односа / <span lang="en-GB">relation types</span></span><span><strong>3.277</strong> JSON-LD чворова / <span lang="en-GB">nodes</span></span></div><p>Пет ентитетских регистара садрже 901 запис (839 у четири основна регистра и 62 летелице). Публикације, искази и JSON-LD чворови су различите категорије бројања.</p><p lang="en-GB">The five entity registers contain 901 records (839 in the four core registers and 62 aircraft). Publication units, statements and JSON-LD nodes are distinct counting categories.</p></section><section id="research-use"><h2>Истраживачки приступ / <span lang="en-GB">Research access</span></h2><p>Постојећи регистри и табела исказа омогућавају истраживање следећих питања преузимањем и обрадом података. Интерактивна претрага још није доступна.</p><p lang="en-GB">The existing registers and statement table support the following questions through download and data analysis. Interactive search is not yet available.</p><div class="route-grid"><article><h3>Личности и установе / <span lang="en-GB">People and institutions</span></h3><p>Који актери и установе повезују различите публикације?</p><p lang="en-GB">Which actors and institutions connect different publications?</p><a href="../../data/entities/relations.csv">Релациони записи / Relation records</a></article><article><h3>Извори и публикације / <span lang="en-GB">Sources and publications</span></h3><p>Које публикације користе исти извор?</p><p lang="en-GB">Which publications use the same source?</p><a href="../../data/entities/sources.csv">Регистар извора / Source register</a></article><article><h3>Историјска географија / <span lang="en-GB">Historical geography</span></h3><p>Која места повезују владарске посете и студије памћења?</p><p lang="en-GB">Which places connect royal visits and studies of memory?</p><a href="../../data/entities/places.csv">Регистар места / Place register</a></article><article><h3>Ваздухопловни записи / <span lang="en-GB">Aviation records</span></h3><p>Како су авијатичари повезани са летелицама у изворном корпусу?</p><p lang="en-GB">How are aircrew linked to aircraft in the source corpus?</p><a href="/data/entities/aircraft.csv">Регистар летелица / Aircraft register</a></article></div><p><a href="../../data/entities/relation-types.csv">Контролисани речник односа / Relation vocabulary</a> · <a href="../method.html">Методологија / Methodology</a></p></section><section aria-labelledby="reading-heading" id="reading">
+<h2 id="reading-heading">Како се граф чита? / <span lang="en-GB">How to Read the Graph</span></h2>
+<p>Свака тврдња у графу има облик: <strong>субјекат → однос → објекат</strong>. Публикација наведена у пољу <code>source_id</code> служи као доказни или аналитички контекст у коме је веза установљена.</p>
+<p lang="en-GB">Each statement in the graph has the form <strong>subject → relation → object</strong>. The publication recorded in <code>source_id</code> serves as the evidential or analytical context in which the relation is established.</p>
+
+<div class="note">
+<p><strong>Важно:</strong> граф не третира све односе као исте. Ауторство, посета, место смрти, чување извора, коришћење извора и предмет истраживања представљају различите врсте веза и зато имају засебне контролисане предикате.</p>
+<p lang="en-GB"><strong>Important:</strong> the graph does not treat all relations as equivalent. Authorship, visits, place of death, preservation of a source, use of a source and subject matter are different kinds of relations and therefore use separate controlled predicates.</p>
+</div>
+<div class="example"><h3>Историјски извор као чвор / <span lang="en-GB">A historical source as a node</span></h3><div class="chain"><div><strong>Ритуал и политика: „Књига кумства”</strong><br/><a href="../../articles/ritual-politika-knjiga-kumstva.html">Публикација / Publication (2025)</a></div><p>↓ <code>usesSource</code> · R026</p><div><strong>Књига кумства 1921–1934.</strong><br/>S001 · <span lang="en-GB">Historical source</span></div><p>↑ <code>preservesSource</code> · R025</p><div><strong>Црква Вазнесења Господњег у Чачку</strong><br/>I009 · <span lang="en-GB">Institution</span></div></div><p>Оба исказа: наведена публикација, PDF 2, <code>confidence: high</code>. Ознака не подразумева независну архивску проверу.</p><p lang="en-GB">Both statements cite the publication above, PDF page 2, with confidence high; this does not imply independent archival verification.</p></div><div class="example"><h3>Време и извесност / <span lang="en-GB">Time and uncertainty</span></h3><p><strong>R060</strong> · Кнез Михаило (P008) → <code>visited</code> → Чачак (PL002).</p><p>Напомена у запису разликује документовану посету 1861. и вероватну посету 1864. Ознака <code>high</code> односи се на релациони запис, а не на независну потврду сваког појединачног догађаја.</p><p lang="en-GB">The note distinguishes a documented visit in 1861 from a probable visit in 1864. The high confidence label belongs to the relation record, not to an independent confirmation of each individual event.</p><p><a href="../../conference-papers/efemerni-spektakl-knez-mihailo.html">Доказна публикација / Evidential publication</a> · pp. 196 (print)</p></div><details><summary>Додатни примери / <span lang="en-GB">Further examples</span></summary><div class="relation-grid">
+<article class="relation-card">
+<h3>Владарска посета</h3>
+<p class="relation-line"><strong>Александар Обреновић</strong> <span class="predicate">→ visited →</span> <strong>Смедерево</strong></p>
+<p class="relation-source">Доказни контекст: путовање краљевског пара по Србији 1901. године.</p>
+</article>
+<article class="relation-card">
+<h3>Публикација и личност</h3>
+<p class="relation-line"><strong>„Усклици искреног одушевљења”</strong> <span class="predicate">→ concernsPerson →</span> <strong>Драга Обреновић</strong></p>
+<p class="relation-source">Доказни контекст: монографија посвећена путовању Александра и Драге Обреновић.</p>
+</article>
+<article class="relation-card">
+<h3>Личност и место</h3>
+<p class="relation-line"><strong>Танаско Рајић</strong> <span class="predicate">→ diedAt →</span> <strong>Љубић</strong></p>
+<p class="relation-source">Доказни контекст: истраживање Боја на Љубићу и каснијих комеморативних пракси.</p>
+</article>
+<article class="relation-card">
+<h3>Установа и историјски извор</h3>
+<p class="relation-line"><strong>Црква Вазнесења Господњег у Чачку</strong> <span class="predicate">→ preservesSource →</span> <strong>Књига кумства краља Александра I Карађорђевића 1921–1934.</strong></p>
+<p class="relation-source">Установа се повезује са извором који чува.</p>
+</article>
+<article class="relation-card">
+<h3>Публикација и историјски извор</h3>
+<p class="relation-line"><strong>Ритуал и политика: „Књига кумства”</strong> <span class="predicate">→ usesSource →</span> <strong>Књига кумства краља Александра I Карађорђевића 1921–1934.</strong></p>
+<p class="relation-source">Овај тип везе раздваја историјски извор као ентитет од публикације која га анализира.</p>
+</article>
+<article class="relation-card">
+<h3>Место рођења</h3>
+<p class="relation-line"><strong>Надежда Петровић</strong> <span class="predicate">→ bornIn →</span> <strong>Чачак</strong></p>
+<p class="relation-source">Доказни контекст: монографија о животу и уметности Надежде Петровић, PDF 47.</p>
+</article>
+<article class="relation-card">
+<h3>Оснивање удружења</h3>
+<p class="relation-line"><strong>Надежда Петровић</strong> <span class="predicate">→ founded →</span> <strong>Коло српских сестара</strong></p>
+<p class="relation-source">Доказни контекст: поглавље о оснивању Кола српских сестара, PDF 81.</p>
+</article>
+<article class="relation-card">
+<h3>Град и културно памћење</h3>
+<p class="relation-line"><strong>Чачак</strong> <span class="predicate">→ commemorates →</span> <strong>Надежда Петровић</strong></p>
+<p class="relation-source">Доказни контекст: споменик, Меморијал и Уметничка галерија „Надежда Петровић”.</p>
+</article>
+<article class="relation-card">
+<h3>Установа и рукописна грађа</h3>
+<p class="relation-line"><strong>Народни музеј Србије</strong> <span class="predicate">→ preservesSource →</span> <strong>Рукописи Надежде и Растка Петровића, К-2</strong></p>
+<p class="relation-source">Доказни контекст: научни рад о хероизацији Надежде Петровић, PDF 13.</p>
+</article>
+</div></details></section><section aria-labelledby="provenance-heading" id="provenance">
+<h2 id="provenance-heading">Извори и проверљивост / <span lang="en-GB">Sources and Verifiability</span></h2>
+<p>Језгро графа није списак ентитета, већ табела односа. Свака веза мора бити повезана са публикацијом из које је изведена и са довољно прецизним местом у тексту да се тврдња може проверити.</p>
+<p lang="en-GB">The core of the graph is not the entity list but the relations table. Every relation must be linked to the publication from which it was derived and to a sufficiently precise location in the text for the claim to be verified.</p>
+<ul class="data-fields">
+<li><strong><code>source_id</code></strong> канонски ID публикације која потврђује или образлаже однос;</li>
+<li><strong><code>evidence_page</code></strong> страница, распон страница или одељак;</li>
+<li><strong><code>evidence_note</code></strong> кратко објашњење зашто је веза унета;</li>
+<li><strong><code>confidence</code></strong> степен поузданости: <code>high</code>, <code>medium</code> или <code>low</code>.</li>
+</ul>
+<div class="identifier-box">
+<p><strong>Два значења „извора”:</strong> поље <code>source_id</code> у <code>relations.csv</code> садржи ID публикације која служи као доказни контекст за тврдњу. Насупрот томе, <code>S001–S058</code> у <code>sources.csv</code> представљају историјске изворе као самосталне ентитете.</p>
+<p lang="en-GB"><strong>Two meanings of “source”:</strong> the <code>source_id</code> field in <code>relations.csv</code> contains the ID of the publication that provides the evidential context for a statement. By contrast, <code>S001–S058</code> in <code>sources.csv</code> are historical sources modelled as entities in their own right.</p>
+</div>
+<p>Однос <code>usesSource</code> повезује публикацију са историјским извором који користи, док <code>preservesSource</code> повезује установу која извор чува са тим извором. На тај начин историјски извор није сведен на библиографску напомену него постаје чвор у графу.</p>
+<p lang="en-GB">The <code>usesSource</code> relation links a publication to a historical source it uses, while <code>preservesSource</code> links a holding institution to that source. In this way a historical source is not reduced to a bibliographic note but becomes a node in the graph.</p>
+<p>Спољни идентификатори имају посебан статус провере. Ознака <code>verified_authority</code> значи да је идентитет проверен према ауторитетском запису. Статуси који почињу са <code>source_verified</code> означавају да је ентитет потврђен у публикацији, али поједини спољни или институционални подаци могу још бити отворени. Суфикс <code>pending</code> јасно означава да је потребна додатна ауторитетска провера. Када не постоји сигуран спољни идентификатор, задржава се само стабилан интерни ID.</p>
+<p lang="en-GB">External identifiers have a separate verification status. <code>verified_authority</code> means that the identity has been checked against an authority record. Status values beginning with <code>source_verified</code> indicate that the entity is confirmed in a publication, although some external or institutional metadata may remain open. The <code>pending</code> suffix explicitly marks the need for further authority review. When no reliable external identifier is available, only the stable internal ID is retained.</p>
+</section><section aria-labelledby="pilot-corpus-heading" id="pilot-corpus"><h2 id="pilot-corpus-heading">Публикациони корпус / <span lang="en-GB">Publication corpus</span></h2><p>Изабране публикације из којих су издвојени ентитети и искази. Различита издања истог дела остају засебне публикационе јединице.</p><p lang="en-GB">Selected publications from which entities and statements were extracted. Different editions remain distinct publication units.</p><details><summary>Преглед свих публикација / <span lang="en-GB">View all publications</span></summary><div class="publication-grid">
+<article class="publication-card">
+<h3><a href="../../articles/kult-svetitelja-mesta-secanja-politicki-mitovi-vujan.html">Култ светитеља, места сећања и политички митови</a></h3>
+<p>Манастир Вујан, породица Луњевица и променљиви слојеви јавног памћења.</p>
+<p lang="en-GB">Vujan Monastery, the Lunjevica family and changing layers of public memory.</p>
+<p class="small-note">2016 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/ritual-politika-knjiga-kumstva.html">Ритуал и политика: „Књига кумства” краља Александра I Карађорђевића 1921–1934.</a></h3>
+<p>Краљевско кумство као ритуални механизам повезивања монарха, поданика и државе.</p>
+<p lang="en-GB">Royal godparenthood as a ritual mechanism connecting monarch, subjects and state.</p>
+<p class="small-note">2025 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/boj-na-ljubicu-reprezentativna-kultura-cacka.html">Бој на Љубићу у званичној репрезентативној култури Чачка</a></h3>
+<p>Промене комеморативних пракси и политичке употребе места сећања током XIX и XX века.</p>
+<p lang="en-GB">Changing commemorative practices and political uses of a site of memory during the nineteenth and twentieth centuries.</p>
+<p class="small-note">2016 · поглавље у зборнику / book chapter</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/efemerni-spektakl-knez-mihailo.html">Ефемерни спектакл и владарске посете кнеза Михаила Обреновића варошима Србије</a></h3>
+<p>Јавне свечаности, путовања, војска и политичка комуникација у Србији XIX века.</p>
+<p lang="en-GB">Public ceremonies, travel, the military and political communication in nineteenth-century Serbia.</p>
+<p class="small-note">2024 · поглавље у зборнику / book chapter</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/vladari-i-varosi.html">Владари и вароши</a></h3>
+<p>Штампа о посетама Обреновића и Карађорђевића Краљеву, Чачку и Горњем Милановцу.</p>
+<p lang="en-GB">Press coverage of visits by the Obrenović and Karađorđević dynasties to Kraljevo, Čačak and Gornji Milanovac.</p>
+<p class="small-note">2023 · поглавље у зборнику / book chapter</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/usklici-iskrenog-odusevljenja.html">Усклици искреног одушевљења</a></h3>
+<p>Ефемерни спектакл и путовање краља Александра и краљице Драге Обреновић по Србији 1901. године.</p>
+<p lang="en-GB">Ephemeral spectacle and the journey of King Alexander and Queen Draga Obrenović through Serbia in 1901.</p>
+<p class="small-note">2025 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/nadezda-petrovic-life-art-service-nation.html">Надежда Петровић: живот и уметност у служби нације</a></h3>
+<p>Биографска и интерпретативна синтеза о уметности, национализму, југословенству, модерности и јавној делатности Надежде Петровић.</p>
+<p lang="en-GB">A biographical and interpretative synthesis of Nadežda Petrović’s art, nationalism, Yugoslavism, modernity and public engagement.</p>
+<p class="small-note">2025 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta.html">Југословенско опредељење Надежде Петровић</a></h3>
+<p>Култура, модернизам и конструкција идентитета кроз изложбе, уметничку сарадњу и југословенски културни пројекат.</p>
+<p lang="en-GB">Culture, modernism and identity construction through exhibitions, artistic cooperation and the Yugoslav cultural project.</p>
+<p class="small-note">2026 · чланак / article · DOI 10.65627/zrnmuc.2026.56.2</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/heroizacija-nadezde-petrovic.html">Хероизација сликарке Надежде Петровић (1915–1941)</a></h3>
+<p>Обликовање култа, пренос посмртних остатака, патриотска жртва и постепена интеграција у национални модернистички канон.</p>
+<p lang="en-GB">The shaping of her cult, the transfer of her remains, patriotic sacrifice and gradual integration into the national modernist canon.</p>
+<p class="small-note">2026 · чланак / article · DOI 10.31212/tokovi.2026.1.tim.128-152</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/politika-umetnost-stvaranje-tradicija.html">Политика, уметност и стварање традиција</a></h3>
+<p>Подизање споменика Надежди Петровић у Чачку 1955. године и улога локалне политике, Ивана Мештровића и јавног памћења.</p>
+<p lang="en-GB">The erection of the Nadežda Petrović monument in Čačak in 1955 and the role of local politics, Ivan Meštrović and public memory.</p>
+<p class="small-note">2001 · чланак / article · repository DOI 10.5281/zenodo.20819219</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/modernizacija-balkanskog-grada.html">Модернизација балканског града</a></h3>
+<p>Упоредно истраживање развоја Чачка и Благоевграда у доба социјализма.</p>
+<p lang="en-GB">A comparative study of the development of Čačak and Blagoevgrad during socialism.</p>
+<p class="small-note">2012 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../catalogues/cacak-u-doba-socijalizma.html">Чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи</a></h3>
+<p>Фотографија, јавни простор и визуелна репрезентација политичке моћи у социјалистичком граду.</p>
+<p lang="en-GB">Photography, public space and the visual representation of political power in the socialist city.</p>
+<p class="small-note">2013 · изложбени каталог / exhibition catalogue</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/prvi-gradjanin-male-varosi.html">„Први грађанин мале вароши”</a></h3>
+<p>Локална политичка елита, јавна власт и друштвена улога председника општине.</p>
+<p lang="en-GB">Local political elites, public authority and the social role of a municipal president.</p>
+<p class="small-note">2009 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/industrijalizacija-cacka-1944-1956.html">Индустријализација Чачка 1944–1956.</a></h3>
+<p>Послератна индустријализација, предузећа, радништво и преображај локалне привреде.</p>
+<p lang="en-GB">Post-war industrialization, enterprises, workers and the transformation of the local economy.</p>
+<p class="small-note">2010 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/spomen-kosturnica-centralni-trg-cacak-1945-1955.html">„Иако телесно ви нисте живи…”: спомен-костурница на централном тргу у Чачку (1945–1955)</a></h3>
+<p>Политика сећања, јавни простор и судбина послератног меморијала у центру Чачка.</p>
+<p lang="en-GB">Memory politics, public space and the fate of a post-war memorial in central Čačak.</p>
+<p class="small-note">2013 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/elektrifikacija-srbije-posle-1945-hidroelektrane-ovcarsko-kablarska-klisura.html">Електрификација Србије после 1945: хидроелектране у Овчарско-кабларској клисури</a></h3>
+<p>Енергетска инфраструктура, хидроелектране и модернизација простора Овчарско-кабларске клисуре.</p>
+<p lang="en-GB">Energy infrastructure, hydroelectric plants and the modernization of the Ovčar–Kablar Gorge.</p>
+<p class="small-note">2024 · рад у зборнику / conference paper</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/osnivanje-rad-preduzeca-sloboda-cacak-1948-1958.html">Оснивање и рад предузећа „Слобода – Чачак” 1948–1958.</a></h3>
+<p>Оснивање војно-индустријског предузећа, организација рада и локални друштвени преображај.</p>
+<p lang="en-GB">The founding of a military-industrial enterprise, the organization of labour and local social transformation.</p>
+<p class="small-note">2025 · рад у зборнику / conference paper</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/gradski-centar-arhitektonsko-nasledje-socijalizma-cacak.html">Градски центар и архитектонско наслеђе социјализма у Чачку</a></h3>
+<p>Планирање градског центра, модернистичка архитектура и вредновање наслеђа социјализма.</p>
+<p lang="en-GB">City-centre planning, modernist architecture and the evaluation of socialist heritage.</p>
+<p class="small-note">2019 · рад у зборнику / conference paper</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../book-chapters/grad-u-unutrasnjosti.html">Град у унутрашњости</a></h3>
+<p>Урбани развој, локално друштво и модернизацијски процеси у унутрашњости Србије.</p>
+<p lang="en-GB">Urban development, local society and modernization processes in Serbia’s interior.</p>
+<p class="small-note">2007 · поглавље у књизи / book chapter</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/predsednici-opstine-cacak-1944-2010.html">Председници општине Чачак (1944–2010)</a></h3>
+<p>Хронологија локалне власти, политичке биографије и институционалне промене после 1944. године.</p>
+<p lang="en-GB">A chronology of local government, political biographies and institutional change after 1944.</p>
+<p class="small-note">2009 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/kulturna-riznica-cacka.html">Културна ризница Чачка: од праисторије до савременог доба</a></h3>
+<p>Синтетички преглед археолошког, историјског, уметничког и етнолошког наслеђа Чачка.</p>
+<p lang="en-GB">A synthetic overview of the archaeological, historical, artistic and ethnological heritage of Čačak.</p>
+<p class="small-note">2008 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../book-chapters/sest-decenija-rada-narodnog-muzeja-cacak-1952-2012.html">Шест деценија рада Народног музеја у Чачку (1952–2012)</a></h3>
+<p>Институционални развој музеја, збирки, стручних одељења, изложби и истраживачког рада.</p>
+<p lang="en-GB">The institutional development of the museum, its collections, departments, exhibitions and research.</p>
+<p class="small-note">2013 · поглавље у књизи / book chapter</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/istorijsko-odeljenje-narodnog-muzeja-cacak-stalna-postavka-1953-2006.html">Историјско одељење Народног музеја у Чачку</a></h3>
+<p>Повест баштињења и структура сталне музејске поставке између 1953. и 2006. године.</p>
+<p lang="en-GB">The history of collecting and the structure of the permanent museum exhibition between 1953 and 2006.</p>
+<p class="small-note">2016 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/hram-vaznesenja-gospodnjeg-u-cacku.html">Храм Светог Вазнесења Господњег у Чачку</a></h3>
+<p>Историја храма, црквене установе, свештенство, обнова и сакрално наслеђе Чачка.</p>
+<p lang="en-GB">The history of the church, its clergy, restoration and the sacred heritage of Čačak.</p>
+<p class="small-note">2021 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/stalna-muzejska-postavka-ustanci-ratovi-1804-1941-konak-jovana-obrenovica-cacak.html">Стална музејска поставка „Устанци и ратови 1804–1941”</a></h3>
+<p>Музеолошко обликовање националне и локалне ратне прошлости у Конаку Јована Обреновића.</p>
+<p lang="en-GB">The museological presentation of national and local wartime history in Jovan Obrenović's Residence.</p>
+<p class="small-note">2024 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../catalogues/album-starog-cacka-1870-1941.html">Албум старог Чачка: 1870–1941</a></h3>
+<p>Фотографска документација урбаног простора, установа и свакодневног живота Чачка.</p>
+<p lang="en-GB">Photographic documentation of Čačak's urban space, institutions and everyday life.</p>
+<p class="small-note">2010 · изложбени каталог / exhibition catalogue</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/manastiri-ovcarsko-kablarske-klisure.html">Манастири Овчарско-кабларске клисуре</a></h3>
+<p>Историја, простор и сакрална баштина манастира Овчарско-кабларске клисуре.</p>
+<p lang="en-GB">The history, landscape and sacred heritage of the monasteries of the Ovčar–Kablar Gorge.</p>
+<p class="small-note">2012 · књига / book</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/deca-svetog-save-zavetna-zajednica.html">Деца Светог Саве: порекло и смисао заветне заједнице код Срба</a></h3>
+<p>Светосавље, немањићка владарска идеологија, Косовско предање и обликовање заветне заједнице.</p>
+<p lang="en-GB">Saint Sava, Nemanjić rulership, the Kosovo tradition and the formation of a covenantal community.</p>
+<p class="small-note">2021 · чланак / article · repository DOI 10.5281/zenodo.20675171</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/interwar-attitudes-bishop-nikolaj-velimirovic-communists.html">Interwar Attitudes of Bishop Nikolaj Velimirović toward the Communists</a></h3>
+<p>Николај Велимировић, антикомунизам, Русија, богомољачки покрет и идеолошке расправе међуратног доба.</p>
+<p lang="en-GB">Nikolaj Velimirović, anti-communism, Russia, the God-worshipper movement and interwar ideological debates.</p>
+<p class="small-note">2022 · рад у зборнику / conference paper · repository DOI 10.5281/zenodo.20546789</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941.html">Ставови епископа Николаја Велимировића о потреби жртвовања за отаџбину (1936–1941)</a></h3>
+<p>Православље, патриотизам, рат, жртва и политичка мобилизација пред Други светски рат.</p>
+<p lang="en-GB">Orthodoxy, patriotism, war, sacrifice and political mobilization before the Second World War.</p>
+<p class="small-note">2026 · чланак / article · DOI 10.18485/ms_zmsi.2026.113.6</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/dunuli-su-vihorni-vetrovi-nikolaj-velimirovic.html">„Дунули су вихорни ветрови”</a></h3>
+<p>Ставови епископа Николаја према Јеврејима, либерализму, комунизму и нацизму у штампи Жичке епархије.</p>
+<p lang="en-GB">Bishop Nikolaj’s views on Jews, liberalism, communism and Nazism in the Žiča Eparchy press.</p>
+<p class="small-note">2007 · чланак / article · repository DOI 10.5281/zenodo.20560394</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/manastir-stjenik-pod-jelicom.html">Манастир Стјеник под Јелицом: стварна и измишљена традиција</a></h3>
+<p>Настанак локалног култа, конструисање предања и однос црквеног, националног и политичког памћења.</p>
+<p lang="en-GB">The making of a local cult, invented traditions and the interaction of ecclesiastical, national and political memory.</p>
+<p class="small-note">2008 · чланак / article · repository DOI 10.5281/zenodo.20560203</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/vek-sumnje-religioznost.html">Век сумње: религиозност у чачанском крају 1886–2008</a></h3>
+<p>Дуга историја побожности, секуларизације, црквених покрета и државне политике према религији у локалном и ширем контексту.</p>
+<p lang="en-GB">A long history of piety, secularization, church movements and state policy toward religion in local and wider contexts.</p>
+<p class="small-note">2009 · књига / book · repository DOI 10.5281/zenodo.20465231</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/crvena-ili-sveta-rusija-krleza-vasic.html">„Црвена” или „света” Русија: компарација путописа Мирослава Крлеже и Драгише Васића о првој земљи социјализма</a></h3>
+<p>Компаративна анализа путописа, идеологије и симболичке слике Совјетске Русије.</p>
+<p lang="en-GB">A comparative study of travel writing, ideology and representations of Soviet Russia.</p><p class="small-note">2023 · рад у зборнику / conference paper · repository DOI 10.5281/zenodo.20551100</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/sokoli-cacka.html">Соколи Чачка 1910–1941</a></h3>
+<p>Монографска анализа соколства, физичке културе, југословенства и локалне модерности.</p>
+<p lang="en-GB">A study of the Sokol movement, physical culture, Yugoslavism and local modernity.</p><p class="small-note">2006 · књига / book · repository DOI 10.5281/zenodo.20465407</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/dragisa-vasic-serbian-national-idea.html">Драгиша Васић и српска национална идеја</a></h3>
+<p>Интелектуална и политичка биографија Драгише Васића у оквиру српске националне идеје.</p>
+<p lang="en-GB">An intellectual and political biography in the context of the Serbian national idea.</p><p class="small-note">2019 · књига / book · repository DOI 10.5281/zenodo.20483785</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/mitovi-novije-srpske-istorije.html">Митови новије српске историје</a></h3>
+<p>Студије о историјским митовима, култури сећања, рату и симболичкој политици.</p>
+<p lang="en-GB">Studies of historical myths, memory, war and symbolic politics.</p><p class="small-note">2022 · књига / book · repository DOI 10.5281/zenodo.20476296</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/prostitucija-u-cacku-tokom-xx-veka.html">Проституција у Чачку током XX века</a></h3>
+<p>Социјална и урбана историја проституције, кафанског живота, јавног морала и здравственог надзора у Чачку.</p>
+<p lang="en-GB">Social and urban history of prostitution, tavern life, public morality and health supervision in Čačak.</p><p class="small-note">2007 · чланак / article · repository DOI 10.5281/zenodo.20623542</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/nazivi-ulica-cacka-1893-1992.html">Називи улица Чачка 1893–1992: један век изграђивања колективног идентитета</a></h3>
+<p>Називи улица као инструмент династичког, националног, ратног и идеолошког обликовања колективног идентитета.</p>
+<p lang="en-GB">Street names and the formation of dynastic, national, wartime and ideological identities.</p><p class="small-note">2000 · чланак / article · repository DOI 10.5281/zenodo.20562154</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/karneval-u-guci.html">Карневал у Гучи: Сабор трубача 1961–2004</a></h3>
+<p>Монографска анализа Сабора трубача као масовног спектакла, музичке традиције, политичке симболике и светског културног феномена.</p>
+<p lang="en-GB">The trumpet festival as mass spectacle, musical tradition and political symbolism.</p><p class="small-note">2005 · књига / book · repository DOI 10.5281/zenodo.20462195</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/nebeski-znaci-zemaljske-prilike-srbija-1941.html">Небески знаци и земаљске прилике: астрономске појаве, метеоролошке промене и геолошка активност у Србији 1941. године</a></h3>
+<p>Историја природних појава, свакодневице и апокалиптичких тумачења у Србији током ратне 1941. године.</p>
+<p lang="en-GB">Natural phenomena, everyday life and apocalyptic interpretations in wartime Serbia in 1941.</p><p class="small-note">2020 · чланак / article · repository DOI 10.5281/zenodo.20682186</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/sudbina-srebra-uzicke-republike.html">Судбина сребра Ужичке републике</a></h3>
+<p>Реконструкција преузимања, транспорта, скривања и употребе сребрног новца Ужичке републике.</p>
+<p lang="en-GB">A reconstruction of the transfer, transport, concealment and use of silver coins.</p><p class="small-note">2018 · чланак / article · repository DOI 10.5281/zenodo.20569174</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/finansije-jvuo-u-srbiji-1941-1944.html">Finansije JVuO u Srbiji 1941–1944.</a></h3>
+<p>Анализа домаћих и савезничких канала финансирања ЈВуО, као и преласка на неформално прибављање новца 1944.</p>
+<p lang="en-GB">An analysis of domestic and Allied funding channels and informal fundraising in 1944.</p><p class="small-note">2019 · чланак / article · DOI 10.29362/IST20VEKA.2019.2.TIM.137-156</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../books/zlato-cetnika-i-partizana.html">Злато четника и партизана: деконструкција једног мита — финансије и отпор окупатору у Србији и Југославији 1941–1945</a></h3>
+<p>Монографска анализа ратних финансија, окупационе пљачке и мита о четничком и партизанском злату.</p>
+<p lang="en-GB">Wartime finances, occupation plunder and myths about Chetnik and Partisan gold.</p><p class="small-note">2018 · књига / book · repository DOI 10.5281/zenodo.20476473</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/cacak-predvecerje-drugog-svetskog-rata-1938-1941.html">Чачак у предвечерје Другог светског рата 1938–1941: социјална, економска и политичка структура</a></h3>
+<p>Социјална, економска и политичка структура Чачка пред слом Краљевине Југославије.</p>
+<p lang="en-GB">The social, economic and political structure of Čačak before the collapse of the Kingdom of Yugoslavia.</p><p class="small-note">1999 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/u-lavirintu-unutrasnjih-granica.html">У лавиринту унутрашњих граница: положај Чачка у територијалној подели Србије 1804–2009. године</a></h3>
+<p>Два века територијалних подела, локалне самоуправе и регионалног положаја Чачка.</p>
+<p lang="en-GB">Territorial divisions, local government and the regional position of Čačak over two centuries.</p><p class="small-note">2008 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/opstinska-vlast-cacak-izmedju-dva-rata.html">Општинска власт у Чачку између два светска рата</a></h3>
+<p>Развој, политички састав и свакодневни рад општинске власти између два светска рата.</p>
+<p lang="en-GB">The development, political composition and everyday work of interwar municipal government.</p><p class="small-note">1997 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/zena-i-rat-druga-strana-okupacije-1941-1945-cacanski-kraj.html">Жена и рат: „друга страна” окупације 1941–1945. године на простору чачанског краја</a></h3>
+<p>Родни односи, насиље и свакодневно искуство жена у чачанском крају током окупације.</p>
+<p lang="en-GB">Gender relations, violence and women’s everyday experience of occupation in the Čačak region.</p><p class="small-note">2003 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/cacak-pod-okupacijom-1941-1944-privreda-drustvo.html">Чачак под окупацијом 1941–1944: привреда и друштво</a></h3>
+<p>Привреда, друштвена структура и механизми власти у окупираном Чачку 1941–1944.</p>
+<p lang="en-GB">Economic and social structures and mechanisms of authority in occupied Čačak.</p><p class="small-note">2000 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/tramvaj-fijaker-bicikl-okupirani-beograd-1941.html">Трамвај, фијакер и бицикл: саобраћајна свакодневица у окупираном Београду 1941. године</a></h3>
+<p>Саобраћајне рутине, ограничења кретања и дисциплиновање становништва окупираног Београда.</p>
+<p lang="en-GB">Transport routines, restrictions on movement and discipline in occupied Belgrade.</p><p class="small-note">2021 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../conference-papers/grad-i-okupacija-svakodnevni-zivot-cacka-1941.html">Град и окупација – свакодневни живот Чачка 1941. године</a></h3>
+<p>Јавни простор, забране, казне и свакодневне праксе у Чачку током 1941.</p>
+<p lang="en-GB">Public space, prohibitions, penalties and everyday practices in Čačak in 1941.</p><p class="small-note">2021 · рад у зборнику / conference paper</p>
+</article>
+<article class="publication-card">
+<h3><a href="https://www.wikidata.org/wiki/Q139550124">Документа о страдању Јевреја у Чачку 1941–1942. године</a></h3>
+<p>Издање докумената о пописивању, дискриминацији и прогону Јевреја у Чачку 1941–1942.</p>
+<p lang="en-GB">An edition of documents on registration, discrimination and persecution of Jews in Čačak.</p><p class="small-note">2019 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/stradanje-spasavanje-jevreja-cacak-1941-1944.html">Страдање и спасавање Јевреја у Чачку и околини 1941–1944. године</a></h3>
+<p>Страдање, отпор и мреже спасавања Јевреја у Чачку и западној Србији током окупације.</p>
+<p lang="en-GB">Persecution, resistance and rescue networks in Čačak and western Serbia.</p><p class="small-note">2014 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941.html">Варалице, џепароши и проститутке: дискурс колаборационистичке штампе о ’лакшим’ облицима криминала у градовима окупиране Србије 1941. године</a></h3>
+<p>Лакши облици градског криминала и њихово представљање у колаборационистичкој штампи.</p>
+<p lang="en-GB">Minor forms of urban crime and their representation in the collaborationist press.</p><p class="small-note">2024 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/krv-medju-bracom-kriminal-sela-okupirana-srbija-1941.html">’Крв међу браћом’: писање колаборационистичке штампе о криминалу у селима окупиране Србије 1941. године</a></h3>
+<p>Криминал у селима окупиране Србије и границе пропагандног дискурса 1941. године.</p>
+<p lang="en-GB">Rural crime and the limits of propaganda discourse in 1941.</p><p class="small-note">2021 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941.html">Град и злочин: писање колаборационистичке штампе о најтежим криминалним делима у градовима окупиране Србије 1941. године</a></h3>
+<p>Најтежа криминална дела, градска свакодневица и медијска контрола у окупираној Србији.</p>
+<p lang="en-GB">Serious crimes, urban everyday life and media control in occupied Serbia.</p><p class="small-note">2021 · чланак / article</p>
+</article>
+<article class="publication-card">
+<h3><a href="../../articles/borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941.html">Борба против ’разбојника’, ’силоватеља’ и ’звер-жена’: анализа дискурса колаборационистичке штампе о комунистима у окупираној Србији 1941. године</a></h3>
+<p>Дехуманизујући пропагандни дискурс о комунистима, партизанима и женама у покрету отпора.</p>
+<p lang="en-GB">Dehumanising propaganda about communists, Partisans and women in the resistance.</p><p class="small-note">2021 · чланак / article</p>
+</article>
+<article class="publication-card"><h3><a href="../../books/brave-partisans-evil-chetniks.html">„Храбри“ партизани и „зли“ четници: студије о Србији у Другом светском рату (1941–1945)</a></h3><p>Студије о рату, антифашизму, Холокаусту и култури сећања у Србији.</p><p lang="en-GB">Studies of war, anti-fascism, the Holocaust and memory in Serbia.</p><p class="small-note">2019 · књига / book</p></article>
+<article class="publication-card"><h3><a href="../../books/ravna-gora.html">Равна гора</a></h3><p>Природна, насеобинска, историјска и меморијална географија Равне горе.</p><p lang="en-GB">Physical, settlement, historical and memorial geography of Ravna Gora.</p><p class="small-note">2014 · књига / book</p></article>
+<article class="publication-card"><h3><a href="../../books/zvonko-vuckovic-ratna-biografija.html">Звонко Вучковић: ратна биографија 1941–1944: расправа о проблемима прошлости и садашњости</a></h3><p>Ратна биографија Звонка Вучковића и историја Првог равногорског корпуса.</p><p lang="en-GB">A wartime biography and history of the First Ravna Gora Corps.</p><p class="small-note">2015 · књига / book</p></article>
+<article class="publication-card"><h3><a href="../../books/manastiri-ovcarsko-kablarske-klisure.html">Манастири Овчарско-кабларске клисуре</a></h3><p lang="en-GB">Monasteries of the Ovčar-Kablar Gorge</p><p class="small-note">2024 · book · DOI 10.65627/nmuc_ok_manastiri.2024</p></article>
+<article class="publication-card"><h3><a href="../../books/misija-halyard.html">Мисија „Халијард”: ратна пропаганда, бомбардовање српских градова и евакуација савезничких авијатичара 1943–1944. године</a></h3><p lang="en-GB">Operation “Halyard”: War Propaganda, the Bombing of Serbian Cities, and the Evacuation of Allied Airmen, 1943–1944</p><p class="small-note">2020 · book</p></article>
+<article class="publication-card"><h3><a href="../../books/kako-je-cacak-postao-grad-kosarke.html">Како је Чачак постао град кошарке (1945–1969): спорт и идентитет</a></h3><p lang="en-GB">How Čačak Became the City of Basketball, 1945–1969: Sport and Identity</p><p class="small-note">2023 · book</p></article>
+<article class="publication-card"><h3><a href="../../articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html">Сакрализација монархије: краљевско миропомазање и јавни политички ритуали у Србији 1889. године</a></h3><p lang="en-GB">Sacralizing the Monarchy: Royal Anointing and Public Political Rituals in Serbia, 1889</p><p class="small-note">2026 · article · DOI 10.21301/eap.v21i3.9</p></article>
+</div></details></section><section aria-labelledby="pilot-status-heading" id="pilot-status">
+<h2 id="pilot-status-heading">Статус пилота / <span lang="en-GB">Pilot Status</span></h2>
+<blockquote class="status-box">
+<p><strong>Пилот-верзија 1.4-rc1 обухвата 64 публикације и служи провери модела. Не представља потпун именски, институционални, географски или изворни регистар целокупног опуса.</strong></p>
+<p lang="en-GB"><strong>Pilot version 1.4-rc1 covers 64 publications and is intended to test the model. It is not a complete index of the people, institutions, places or historical sources represented in the entire corpus.</strong></p>
+</blockquote>
+<p>Пилот служи за проверу модела података, речника односа, provenance правила и начина повезивања са постојећим публикационим корпусом. Нови записи додаваће се постепено, после провере интерних ID ознака, спољних идентификатора и изворне заснованости сваке везе.</p>
+<p lang="en-GB">The pilot is intended to test the data model, relation vocabulary, provenance rules and connection with the existing publication corpus. New records will be added gradually after checking internal IDs, external identifiers and the evidential basis of every relation.</p>
+<p>Одсуство исказа не доказује одсуство историјске појаве. Број релација није мера историјског значаја. Техничка исправност не доказује историјску истинитост.</p><p lang="en-GB">An absent statement does not establish the absence of a historical phenomenon. Relation counts do not measure historical significance. Technical validity does not establish historical truth.</p><details><summary>Историјат допуна / <span lang="en-GB">Update history</span></summary><section aria-label="Статус података / Dataset status" id="halyard-candidate-update"><h2>Претходна допуна / Previous update: ваздухопловни подаци 1.2</h2><p>Допуњени ваздухопловни подаци (379 авијатичара, 62 летелице) засновани су на прилозима монографије „Мисија Халијард“. Идентификације и спорна места захтевају даљу независну архивску проверу. Напомена: ауторски збир од 63 летелице не подудара се са 62 издвојена табеларна реда.</p><p lang="en-GB">Candidate v1.2: aviation records are sourced to the book’s appendices and are not all independently matched to archival aircrew files. The book's stated total of 63 aircraft differs from the 62 transcribed table rows.</p><p><a href="/data/entities/aircraft.csv">Летелице / Aircraft CSV</a> · <a href="/data/entities/entity-manifest.json">Manifest</a></p></section><section id="sacralization-update-2026-11-26"><h2>Допуна 1.3 / Update 1.3</h2><p>Унет је чланак <a href="../../articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html">„Сакрализација монархије: краљевско миропомазање и јавни политички ритуали у Србији 1889. године”</a>. Додате су 83 изворно образложене релације; наведене су странице PDF-а и штампаног издања. Историјске личности, места и извори који су већ у регистру поново су повезани истим ID ознакама. Нови ентитети немају непроверене спољне идентификаторе. Догађаји су документовани у доказним напоменама, без увођења новог типа ентитета.</p><p lang="en-GB">Version 1.3 adds the 1889 article and 83 source-based relations with PDF and printed page references. Existing entity identifiers are reused; new entities do not assert unverified external authority IDs. Events are described in evidence notes rather than introduced as a new entity class.</p></section></details></section><section aria-labelledby="downloads-heading" id="downloads">
+<h2 id="downloads-heading">Преузимање података / <span lang="en-GB">Data Downloads</span></h2>
+<p>Подаци ентитетског слоја су објављени на посебној страници <a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a>. Ова страница пружа истраживачко објашњење графа, док Data слој служи као каталог за преузимање, проверу и машинску обраду.</p>
+<p lang="en-GB">Entity-layer data are published on the dedicated <a href="../../data/entities/">Entity Graph Data</a> page. This page provides the scholarly explanation of the graph, while the Data layer serves as a catalogue for download, verification and machine processing.</p>
+
+<details><summary>Непосредне везе ка датотекама / <span lang="en-GB">Direct file links</span></summary><ul><li><a href="../../data/entities/people.csv">people.csv</a></li><li><a href="../../data/entities/institutions.csv">institutions.csv</a></li><li><a href="../../data/entities/places.csv">places.csv</a></li><li><a href="../../data/entities/sources.csv">sources.csv</a></li><li><a href="../../data/entities/aircraft.csv">aircraft.csv</a></li><li><a href="../../data/entities/relations.csv">relations.csv</a></li><li><a href="../../data/entities/relation-types.csv">relation-types.csv</a></li><li><a href="../../data/entities/entity-graph.jsonld">entity-graph.jsonld</a></li><li><a href="../../data/entities/entity-manifest.json">entity-manifest.json</a></li></ul></details><p><a href="../../data/entities/">Документација, лиценца и цитирање / Dataset documentation, licence and citation</a></p></section><section aria-labelledby="harvard-dataverse-heading" id="harvard-dataverse-release">
 <h2 id="harvard-dataverse-heading">Академско издање графа знања / Published Dataset</h2>
 <p lang="sr-Cyrl">Објављено издање података 1.0 (27. новембар 2026) представља селективан, фиксиран корпус, а не целокупан живи граф на сајту. Објављени корпус садржи 189 записа личности, 121 установу, 90 места, 58 историјских извора и 22 типа релација. Документарни модули Халијард, 1901. и манастирски корпус нису укључени у ово издање.</p>
 <p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. The release contains 189 person records, 121 institutions, 90 places, 58 historical-source records and 22 relation types. The Halyard, 1901 and monastery documentary modules are not included in this release.</p>
 <p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
 <p lang="sr-Cyrl">CC BY 4.0 за оригиналне податке; MIT за оригинални програмски код; садржај трећих страна задржава изворне услове.</p>
 <p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
-</section>
-</main>
-
+</section><p class="small-note">Ажурирање странице / Page updated: 05.12.2026. Верзија података непромењена / Dataset version unchanged.</p><nav aria-label="Завршна навигација / Footer navigation" class="route-links"><a href="#top">На врх / Back to top</a><a href="../">Граф знања / Knowledge Graph</a><a href="../../data/entities/">Подаци ентитетског графа / Entity Graph Data</a><a href="../../data/">Подаци / Data</a></nav></main>
 </body>
 </html>
