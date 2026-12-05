@@ -1,12 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en-GB">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>About this Digital Humanities Project | Miloš Timotijević</title>
 <meta content="index, follow" name="robots"/>
-<meta content="An English overview of Miloš Timotijević's author-led digital humanities project: a provenance-aware research knowledge graph connecting publications, research clusters, comparative scholarship, entities, historical sources, structured datasets, persistent identifiers and open data." name="description"/>
-<meta content="Miloš Timotijević, digital humanities, knowledge graph, open metadata, structured data, public history, modern Serbian history, Yugoslav history, local modernity, Čačak, western Serbia, war and memory, cultural heritage, museum practice, Wikidata, ORCID, DOI, DataCite, OpenAlex, entity graph, historical sources, provenance, research datasets, comparative scholarship, controlled vocabularies" name="keywords"/>
+<meta content="An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data." name="description"/>
+<meta content="Miloš Timotijević, digital humanities, knowledge graph, open metadata, structured data, public history, modern Serbian history, Yugoslav history, local modernity, Čačak, western Serbia, war and memory, cultural heritage, museum practice, Wikidata, ORCID, DOI, DataCite, OpenAlex, entity graph, historical sources, provenance, research datasets, comparative scholarship, controlled vocabularies, historical epistemology, research infrastructure, knowledge modelling" name="keywords"/>
 <meta content="Miloš Timotijević" name="author"/>
 <link href="https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html" rel="canonical"/>
 <link href="https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html" hreflang="en-GB" rel="alternate"/>
@@ -26,7 +27,7 @@
 <meta content="war and memory" name="DC.subject"/>
 <meta content="cultural heritage" name="DC.subject"/>
 <meta content="museum practice" name="DC.subject"/><meta content="entity graph" name="DC.subject"/><meta content="historical sources" name="DC.subject"/><meta content="provenance" name="DC.subject"/><meta content="research datasets" name="DC.subject"/><meta content="comparative scholarship" name="DC.subject"/><meta content="controlled vocabularies" name="DC.subject"/>
-<meta content="An overview of an author-led digital humanities project connecting scholarly publications, research clusters, comparative scholarship, entities, historical sources, structured datasets, persistent identifiers and open data." name="DC.description"/>
+<meta content="An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data." name="DC.description"/>
 <meta content="Miloš Timotijević" name="DC.publisher"/>
 <meta content="en-GB" name="DC.language"/>
 <meta content="Text" name="DC.type"/>
@@ -39,7 +40,7 @@
 <meta content="https://orcid.org/0000-0002-0457-6125" name="DC.relation"/><meta content="https://milos-timotijevic.github.io/knowledge-graph/entities/" name="DC.relation"/><meta content="https://milos-timotijevic.github.io/knowledge-graph/entities/#downloads" name="DC.relation"/>
 <!-- Open Graph metadata -->
 <meta content="About this Digital Humanities Project" property="og:title"/>
-<meta content="A provenance-aware digital humanities project connecting publications, research clusters, entities, historical sources, comparative scholarship and reusable structured data." property="og:description"/>
+<meta content="An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html" property="og:url"/>
 <meta content="en_GB" property="og:locale"/>
@@ -47,196 +48,10 @@
 <!-- Twitter / generic card metadata -->
 <meta content="summary" name="twitter:card"/>
 <meta content="About this Digital Humanities Project" name="twitter:title"/>
-<meta content="A research knowledge graph connecting publications, entities, historical sources, comparative scholarship, provenance and open data." name="twitter:description"/>
-<style>
-    body {
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.6;
-      max-width: 980px;
-      margin: 40px auto;
-      padding: 0 24px;
-      color: #222;
-      background: #fff;
-    }
-
-    h1,
-    h2,
-    h3 {
-      line-height: 1.25;
-      color: #111;
-    }
-
-    h1 {
-      font-size: 2.05em;
-      margin-bottom: 0.2em;
-    }
-
-    h2 {
-      margin-top: 2em;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 0.25em;
-    }
-
-    h3 {
-      margin-top: 1.35em;
-      font-size: 1.13em;
-    }
-
-    a {
-      color: #0645ad;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    p {
-      margin: 0.75em 0;
-    }
-
-    ul li {
-      margin-bottom: 0.65em;
-    }
-
-    code {
-      font-family: Consolas, "Courier New", monospace;
-      font-size: 0.95em;
-      background: #f5f5f5;
-      padding: 0.1em 0.25em;
-      overflow-wrap: anywhere;
-    }
-
-    section[id] {
-      scroll-margin-top: 1em;
-    }
-
-    .subtitle {
-      font-size: 1.08em;
-      margin-bottom: 1.5em;
-      color: #444;
-    }
-
-    .language-switch {
-      margin: 1em 0 1.5em 0;
-    }
-
-    .executive-summary,
-    .note,
-    .framework-box,
-    .identifier-box,
-    .scope-box,
-    .page-contents,
-    .citation {
-      background: #f8f8f8;
-      border-left: 4px solid #bbb;
-      padding: 1em;
-      margin: 1.5em 0 2em 0;
-    }
-
-    .executive-summary p,
-    .note p,
-    .framework-box p,
-    .identifier-box p,
-    .scope-box p,
-    .page-contents p,
-    .citation p {
-      margin: 0.35em 0;
-    }
-
-    .page-contents ul {
-      margin-bottom: 0.2em;
-    }
-
-    .theme-list {
-      padding-left: 1.25em;
-    }
-
-    .method-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-      gap: 1em;
-      margin-top: 1em;
-    }
-
-    .method-card {
-      background: #fbfbfb;
-      border: 1px solid #e2e2e2;
-      padding: 1em;
-    }
-
-    .method-card h3 {
-      margin-top: 0;
-    }
-
-    .method-card p {
-      margin: 0.45em 0;
-    }
-
-    .link-list {
-      list-style: none;
-      padding-left: 0;
-      margin: 1.5em 0;
-    }
-
-    .link-card {
-      margin: 0 0 1.2em 0;
-      padding: 1em 1.1em;
-      background: #f8f8f8;
-      border-left: 4px solid #bbb;
-      border-bottom: 1px solid #d6d6d6;
-    }
-
-    .link-card p {
-      margin: 0.45em 0;
-    }
-
-    .small-note {
-      color: #555;
-      font-size: 0.96em;
-    }
-
-    .date-note {
-      color: #555;
-      font-size: 0.96em;
-      margin-top: 2em;
-    }
-
-    .back-link {
-      margin-top: 2.5em;
-      border-top: 1px solid #ddd;
-      padding-top: 1em;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      z-index: 1000;
-      padding: 0.65em 0.85em;
-      color: #fff;
-      background: #0645ad;
-    }
-
-    .skip-link:focus {
-      left: 1em;
-      top: 1em;
-    }
-
-    @media (max-width: 640px) {
-      body {
-        margin: 24px auto;
-        padding: 0 16px;
-      }
-
-      h1 {
-        font-size: 1.75em;
-      }
-    }
-  </style>
+<meta content="An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data." name="twitter:description"/>
+<style>*{box-sizing:border-box}body{font-family:Georgia,"Times New Roman",serif;line-height:1.65;color:#222;background:#fff;max-width:1100px;margin:32px auto;padding:0 24px}h1,h2,h3{line-height:1.25;color:#193b55}h1{font-size:2.1rem;margin:.5em 0}h2{font-size:1.45rem;border-bottom:1px solid #c9d4dc;padding-bottom:.35em;margin-top:1.8em}h3{font-size:1.1rem;margin:1em 0 .4em}p{margin:.65em 0}a{color:#174880;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #174880;outline-offset:4px}nav ul{padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}nav li{margin:0}header{border-bottom:1px solid #c9d4dc;padding-bottom:1rem}.subtitle{font-size:1.12rem;color:#425665}.hero,.release,.identity{background:#f5f8fa;border:1px solid #ccd8df;border-left:4px solid #658794;padding:1rem 1.25rem;margin:1.2rem 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile{border:1px solid #cbd7df;border-top:3px solid #658794;padding:1rem;min-width:0}.tile h3{margin:0 0 .4em}.tile p{font-size:.96rem}.contents{background:#f5f8fa;padding:.8rem 1rem;margin:1.2rem 0}.contents ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}details{border:1px solid #cbd7df;padding:.8rem 1rem;margin:.75rem 0}summary{cursor:pointer;color:#193b55;font-weight:bold}section[id],h2[id],h3[id]{scroll-margin-top:1rem}.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:1rem;top:1rem;background:white;padding:.5rem;z-index:10}.small-note, .date-note{color:#46545e;font-size:.93rem}footer{border-top:1px solid #c9d4dc;margin-top:2rem;padding-top:1rem}li{margin:.4em 0}code{overflow-wrap:anywhere} @media(max-width:700px){body{margin:18px auto;padding:0 16px}.grid{grid-template-columns:1fr}h1{font-size:1.7rem}.contents ul{grid-template-columns:1fr}}</style>
 <!-- Schema.org JSON-LD -->
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -244,9 +59,9 @@
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html#webpage",
       "url": "https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html",
       "name": "About this Digital Humanities Project",
-      "description": "An English overview of Miloš Timotijević's author-led digital humanities project: a provenance-aware research knowledge graph connecting publications, research clusters, comparative scholarship, entities, historical sources, structured datasets, persistent identifiers and open data.",
+      "description": "An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data.",
       "inLanguage": "en-GB",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-05",
       "author": {
         "@id": "https://www.wikidata.org/wiki/Q112514230"
       },
@@ -262,8 +77,34 @@
       "translationOfWork": {
         "@id": "https://milos-timotijevic.github.io/knowledge-graph/o-projektu-digitalne-humanistike.html#webpage"
       },
-      "mentions": {
-        "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      "mentions": [
+        {
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        }
+      ],
+      "workTranslation": {
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/o-projektu-digitalne-humanistike.html#webpage"
       }
     },
     {
@@ -308,14 +149,14 @@
     {
       "@type": "CreativeWork",
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html#project",
-      "name": "Knowledge Graph, Bibliography, Open Data and Public History",
+      "name": "Project description: Local Modernity and Symbolic Power",
       "alternateName": "Digital Humanities Project of Miloš Timotijević",
       "url": "https://milos-timotijevic.github.io/knowledge-graph/about-digital-humanities-project.html",
       "inLanguage": "en-GB",
       "creator": {
         "@id": "https://www.wikidata.org/wiki/Q112514230"
       },
-      "description": "An author-led, provenance-aware digital humanities project connecting scholarly publications, research clusters, comparative and contextual scholarship, entities, historical sources, structured datasets, persistent identifiers, open data and public history, with a focus on modern Serbian and Yugoslav history, local modernity, war, memory, cultural heritage, religious life and museum practice.",
+      "description": "An author-led digital humanities project grounded in historiography and museum-based research: knowledge graph, research resources, methodology and open data.",
       "isPartOf": {
         "@id": "https://milos-timotijevic.github.io/#website"
       },
@@ -433,35 +274,36 @@
       ],
       "hasPart": [
         {
-          "@type": "CollectionPage",
-          "name": "Knowledge Graph and Digital Visibility",
-          "url": "https://milos-timotijevic.github.io/knowledge-graph/"
+          "@id": "https://milos-timotijevic.github.io/knowledge-graph/#page"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
         },
         {
           "@type": "WebPage",
-          "name": "Method",
           "url": "https://milos-timotijevic.github.io/knowledge-graph/method.html"
         },
         {
-          "@type": "Dataset",
-          "name": "Open Data of the Digital Scholarly Corpus",
-          "url": "https://milos-timotijevic.github.io/data/"
-        },
-        {
           "@type": "WebPage",
-          "name": "Data Dictionary",
           "url": "https://milos-timotijevic.github.io/data/data-dictionary.html"
-        },
-        {
-          "@type": "CollectionPage",
-          "name": "Entity Graph of the Research Corpus",
-          "url": "https://milos-timotijevic.github.io/knowledge-graph/entities/"
-        },
-        {
-          "@type": "Dataset",
-          "name": "Entity and Relation Data of the Research Corpus — Pilot",
-          "url": "https://milos-timotijevic.github.io/data/entities/",
-          "version": "0.9"
         }
       ],
       "dateModified": "2026-09-28"
@@ -482,7 +324,7 @@
     {
       "@type": "CreativeWork",
       "@id": "https://milos-timotijevic.github.io/knowledge-graph/o-projektu-digitalne-humanistike.html#project",
-      "name": "Граф знања, библиографија, отворени подаци и јавна историја",
+      "name": "Опис пројекту: локална модерност и симболичка моћ",
       "inLanguage": "sr-Cyrl"
     },
     {
@@ -500,10 +342,7 @@
       "datePublished": "2026-11-27",
       "version": "1.0",
       "creator": {
-        "@type": "Person",
-        "@id": "https://milos-timotijevic.github.io/#person",
-        "name": "Miloš Timotijević",
-        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+        "@id": "https://milos-timotijevic.github.io/#person"
       },
       "publisher": {
         "@type": "Organization",
@@ -541,151 +380,9 @@
       ]
     }
   ]
-}
-</script>
-</head>
-<body id="top">
-<a class="skip-link" href="#main-content">
-    Skip to main content / Пређи на главни садржај
-  </a>
-<main id="main-content">
-<nav aria-label="Main navigation">
-<p>
-<a href="index.html">
-          ← Back to Knowledge Graph / Назад на граф знања
-        </a>
-</p>
-<p>
-<a href="method.html">
-          Method
-        </a>
-</p><p><a href="entities/">Entity Graph</a></p>
-<p>
-<a href="../data/">
-          Data
-        </a>
-</p>
-<p>
-<a href="../data/data-dictionary.html">
-          Data Dictionary
-        </a>
-</p>
-<p>
-<a href="../index.html">
-          ← Back to the main page / Назад на главну страну
-        </a>
-</p>
-</nav>
-<h1>About this Digital Humanities Project</h1>
-<p class="subtitle">Research Knowledge Graph, Scholarly Relations, Entity Data, Open Metadata and Public History</p>
-<p class="language-switch">
-<a href="o-projektu-digitalne-humanistike.html">
-        Serbian version / Српска верзија
-      </a>
-</p>
-<section aria-labelledby="project-brief-title" class="executive-summary" id="project-brief">
-<h2 id="project-brief-title">Project in Brief</h2>
-<p>This author-led digital humanities project presents the scholarly and museum work of Miloš Timotijević as a connected, provenance-aware research corpus. It links publications and editions with research clusters, comparative scholarship, named entities, historical sources, structured datasets, persistent identifiers and reusable open data.</p>
-<p>Its architecture combines several complementary layers: a publication layer, a thematic cluster layer, a scholarly-context layer, an entity-and-relation layer and reusable dataset distributions. These layers are connected but remain methodologically distinct.</p><p>
-        Its principal historical focus is modern Serbian and Yugoslav
-        history, with particular attention to Čačak and western Serbia,
-        local modernity, political culture, war, memory, religious
-        life, cultural heritage, museums and public history.
-      </p>
-<p>
-        The project does not replace library catalogues, repositories,
-        DOI registries or scholarly databases. It connects records from
-        these systems with the interpretative structure of an
-        individual scholarly corpus.
-      </p>
-</section>
-<nav aria-label="Page contents" class="page-contents">
-<h2>Page Contents</h2>
-<ul>
-<li>
-<a href="#research-scope">Research Scope</a>
-</li>
-<li>
-<a href="#knowledge-graph">
-            Knowledge Graph and Research Clusters
-          </a>
-</li><li><a href="#entity-graph">Entity Graph and Evidence-Based Relations</a></li>
-<li>
-<a href="#metadata-interpretation">
-            Bibliographic Metadata and Historiographical Interpretation
-          </a>
-</li><li><a href="#scholarly-context">Comparative and Contextual Scholarship</a></li>
-<li>
-<a href="#identifiers-data">
-            Identifiers, External Records and Open Data
-          </a>
-</li>
-<li>
-<a href="#dh-relevance">
-            Why this is a Digital Humanities Project
-          </a>
-</li>
-<li>
-<a href="#scope-limitations">
-            Scope, Maintenance and Limitations
-          </a>
-</li>
-<li>
-<a href="#use-project">How to Use the Project</a>
-</li>
-<li>
-<a href="#related-sections">Related Sections</a>
-</li>
-<li>
-<a href="#citation">Suggested Citation</a>
-</li>
-<li><a href="#harvard-dataverse-release">Published academic dataset</a></li>
-</ul>
-</nav>
-<section id="research-scope">
-<h2>Research Scope</h2>
-<p>
-        The corpus covers modern Serbian history within the wider
-        Yugoslav and Southeast European context. Čačak and western
-        Serbia form an important geographical focus, but local history
-        is not treated as a narrow regional field. It provides an
-        analytical framework for examining broader historical
-        processes in a clearly defined social and cultural setting.
-      </p>
-<p>
-        The main subjects include local modernity, urban
-        transformation, socialist modernisation, political culture,
-        symbolic practices, national ideology, war, occupation,
-        propaganda, memory culture, religious practices, public space,
-        cultural heritage, museum interpretation, sport and the public
-        use of the past.
-      </p>
-<p>
-        Čačak and western Serbia therefore serve as case-study settings
-        through which broader processes of modernisation, political
-        mobilisation, war, memory and cultural change can be examined
-        in local institutions, public spaces, rituals, monuments,
-        museums, sacred sites and everyday life.
-      </p>
-</section>
-<section aria-labelledby="knowledge-graph-title" class="framework-box" id="knowledge-graph">
-<h2 id="knowledge-graph-title">
-        Knowledge Graph and Research Clusters
-      </h2>
-<p>
-        The knowledge graph organises the corpus through research
-        relationships rather than presenting publications only in
-        chronological or bibliographic order. It connects individual
-        works with broader themes and longer-term lines of research.
-      </p>
-<p>
-        The main research framework,
-        <a href="research/local-modernity-symbolic-power.html">
-          Local Modernity and Symbolic Power in Southeast Europe
-        </a>,
-        connects seven research clusters:
-      </p>
-<ul class="theme-list">
+}</script>
+<meta content="https://milos-timotijevic.github.io/data/urban/" name="DC.relation"/><meta content="https://milos-timotijevic.github.io/data/1901/" name="DC.relation"/><meta content="https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/" name="DC.relation"/></head>
+<body id="top"><a class="skip-link" href="#main-content">Skip to main content</a><header><nav aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="index.html">Knowledge graph</a></li><li><a href="../data/">Research data</a></li><li><a href="method.html">Methodology</a></li><li><a href="../data/data-dictionary.html">Data dictionary</a></li><li><a href="o-projektu-digitalne-humanistike.html" hreflang="sr-Cyrl" lang="sr-Cyrl">Српска верзија</a></li></ul></nav><h1>About this Digital Humanities Project</h1><p class="subtitle">Local Modernity and Symbolic Power in Southeast Europe</p><p>A historiography-based research knowledge graph</p></header><main id="main-content"><nav aria-label="Contents" class="contents"><ul><li><a href="#project-brief">Research problem and objectives</a></li><li><a href="#research-scope">Research scope and development</a></li><li><a href="#knowledge-graph">Research resources</a></li><li><a href="#metadata-interpretation">Methodology</a></li><li><a href="#dh-relevance">Research use</a></li><li><a href="#harvard-dataverse-release">Open science</a></li><li><a href="#scope-limitations">Limitations</a></li><li><a href="#related-sections">Documentation and citation</a></li></ul></nav><section id="project-brief"><h2 id="project-brief-title">Research problem and objectives</h2><p>Historical research is commonly published in separate works whose themes, data and interconnections are rarely available in a systematically machine-readable form. This fragmentation is particularly challenging for local and regional history, museum publications and scholarship in languages less widely represented in international discovery systems.</p><p>The project develops a historiography-based knowledge graph to organise and connect the results of long-term historical and museum-based research and make them available for new scholarly enquiries. Its aim is to formalise knowledge while retaining historical context, data provenance and the distinction between documented statements and scholarly interpretation.</p><p>Its objectives include comparative and interdisciplinary analysis, improved access to local historiography and the formulation of new research questions. Digital visibility is one function of the project rather than its ultimate scholarly purpose.</p></section><section id="research-scope"><h2>Research scope and development</h2><p>The focus is on modern Serbian and Yugoslav history in its Southeast European context. Čačak and western Serbia provide case studies for examining modernisation, political culture, national ideology, war and memory, religious life, cultural heritage, sport and public uses of the past. Local history is an analytical perspective rather than simply a geographical boundary.</p><p>The project has evolved from organising bibliographic records and scholarly identifiers through thematic and entity modelling to specialist research datasets and a fixed academic data release. These stages partly overlapped. New corpora include scholarship by other authors and source-derived registers, extending the infrastructure beyond an individual bibliography.</p></section><section id="knowledge-graph"><h2 id="knowledge-graph-title">Research resources</h2><div class="grid"><article class="tile"><h3><a href="index.html">Research Knowledge Graph</a></h3><p>Overarching framework and seven thematic clusters.</p></article><article class="tile"><h3><a href="entities/">Entity Graph</a></h3><p>Documented entities and relationships.</p></article><article class="tile"><h3><a href="../data/urban/">Historiography of Socialist Cities</a></h3><p>Bibliographic and thematic corpus.</p></article><article class="tile"><h3><a href="../data/1901/">Historical Lists, 1901</a></h3><p>Structured source-derived records.</p></article><article class="tile"><h3><a href="../data/heritage/ovcar-kablar-2024/">Iconographic and Name Indexes</a></h3><p>Cultural heritage data.</p></article><article class="tile"><h3><a href="https://doi.org/10.7910/DVN/LYPAQH">Published Academic Dataset</a></h3><p>Fixed release in Harvard Dataverse.</p></article></div><details><summary>Research framework and thematic clusters</summary><p><a href="research/local-modernity-symbolic-power.html">Local Modernity and Symbolic Power in Southeast Europe</a></p><ul class="theme-list">
 <li>
 <a href="research/cacak-local-modernity-case-study.html">
             Čačak as a Case Study of Local Modernity
@@ -721,244 +418,17 @@
             Religious Life and Social Practices
           </a>
 </li>
-</ul>
-<p>
-        The clusters are interpretative and not mutually exclusive.
-        A publication may have a principal place in one cluster while
-        also relating to several others. Cluster membership represents
-        a historiographical judgement rather than an automatically
-        generated classification.
-      </p>
-<p>The cluster layer is one view of the corpus rather than the whole graph. Other layers describe named entities, historical sources, datasets and relations to external scholarship.</p></section><section aria-labelledby="entity-graph-title" id="entity-graph">
-<h2 id="entity-graph-title">Entity Graph and Evidence-Based Relations</h2>
-<p>
-    Alongside the thematic clusters, the project maintains an
-    <a href="entities/">Entity Graph of the Research Corpus</a>.
-    This layer identifies people, institutions, places and historical sources found in selected publications and assigns stable internal identifiers to them. It makes recurring actors, institutions, locations and source materials traceable across otherwise different studies.
-  </p>
-<p>
-    Relations are represented as structured statements in the form <strong>subject → relation → object</strong>. Controlled predicates distinguish different kinds of claims, such as authorship, visits, places of birth or death, institutional preservation of sources, use of historical sources and the subject matter of publications.
-  </p>
-<p>
-    The entity layer is provenance-aware. A relation may record the publication that provides its evidential or analytical context (<code>source_id</code>), the relevant page or section (<code>evidence_page</code>), a short explanation (<code>evidence_note</code>) and a confidence value. Historical sources are also modelled as entities in their own right and are therefore distinguished from the publication used to document a relation.
-  </p>
-<div class="note">
-<p>
-<strong>Current pilot status:</strong> version 0.9 covers 51 publications and connects 118 people, 91 institutions, 72 places and 43 historical sources through 22 controlled relation types and 1,012 source-based relations. These figures describe the current pilot and will change as the corpus expands.
-    </p>
-</div>
-<p>
-    The underlying entity and relation files can be inspected and downloaded from the
-    <a href="entities/#downloads">Entity Graph data downloads</a>.
-  </p>
-</section>
-<section id="metadata-interpretation">
-<h2>
-        Bibliographic Metadata and Historiographical Interpretation
-      </h2>
-<p>
-        The project distinguishes between an intellectual work, a
-        particular published edition and the records that describe
-        them in catalogues, repositories, identifier systems and
-        scholarly databases. These records may refer to the same work
-        or edition, but they are not interchangeable.
-      </p>
-<p>
-        It also distinguishes verifiable bibliographic metadata from
-        interpretative relationships. Author names, titles,
-        publication dates, publishers, ISBNs, DOI values and library
-        records can be checked against external sources. Connections
-        between a publication, a research theme and a cluster are
-        based on historiographical interpretation.
-      </p>
-<p>
-        This distinction helps readers understand which parts of the
-        graph describe recorded facts and which parts express an
-        analytical reading of the corpus. A fuller explanation is
-        available on the
-        <a href="method.html">Method</a>
-        page.
-      </p>
-<p>The same principle applies to datasets and entity relations: a recorded field or identifier can be verified against a source, while the decision to model a thematic, comparative or conceptual relationship remains an explicit scholarly judgement.</p></section><section aria-labelledby="scholarly-context-title" id="scholarly-context">
-<h2 id="scholarly-context-title">Comparative and Contextual Scholarship</h2>
-<p>
-    Selected publications are linked to relevant external scholarship through a curated research-discovery layer. These links are intended to situate individual works within broader historiographical, theoretical and comparative contexts without rewriting the bibliography of the original publication.
-  </p>
-<div class="method-grid">
-<article class="method-card"><h3><code>theoreticalContext</code></h3><p>A work that provides a theoretical or methodological framework.</p></article>
-<article class="method-card"><h3><code>comparativeCaseWith</code></h3><p>A study or case that supports direct historical or regional comparison.</p></article>
-<article class="method-card"><h3><code>broaderContext</code></h3><p>Scholarship that places a publication in a wider historical, regional or thematic setting.</p></article>
-<article class="method-card"><h3><code>conceptuallyRelatedTo</code></h3><p>A work addressing a closely related concept or problem without constituting a direct comparison.</p></article>
-</div>
-<div class="note">
-<p><strong>Important:</strong> these retrospective scholarly relations do not, by themselves, mean that the linked work was cited in the original publication. Citation in the publication and contextual linkage in the knowledge graph are separate claims.</p>
-</div>
-<p>
-    Some contextual relations are displayed directly to readers, while others remain only in structured machine-readable layers. Labels such as <code>visible</code>, <code>visibleCore</code>, <code>machine-only</code> and <code>extended</code> describe modes of presentation and curation, not levels of scholarly value.
-  </p>
-</section>
-<section aria-labelledby="identifiers-data-title" class="identifier-box" id="identifiers-data">
-<h2 id="identifiers-data-title">
-        Identifiers, External Records and Open Data
-      </h2>
-<p>
-        The project connects several types of external records and
-        services. They have different functions and are not treated as
-        equivalent sources.
-      </p>
-<div class="method-grid">
-<article class="method-card">
-<h3>Author identifiers</h3>
-<p>
-            ORCID iD, VIAF ID, ISNI, GND ID, LCCN and CONOR records
-            help connect different forms of an author’s name across
-            languages, scripts and cataloguing systems.
-          </p>
-</article>
-<article class="method-card">
-<h3>Publication identifiers</h3>
-<p>
-            DOI and other persistent identifiers may refer to a work,
-            a particular edition, a publication landing page or a
-            repository version. Their function is recorded separately
-            whenever the distinction is significant.
-          </p>
-</article>
-<article class="method-card">
-<h3>Library and authority systems</h3>
-<p>
-            COBISS, WorldCat and related authority systems provide
-            bibliographic and identity records for authors and
-            publications.
-          </p>
-</article>
-<article class="method-card">
-<h3>Repositories</h3>
-<p>
-            Zenodo and related repositories preserve and provide
-            access to deposited publications, datasets and supporting
-            materials.
-          </p>
-</article>
-<article class="method-card">
-<h3>Registries and aggregators</h3>
-<p>
-            Crossref and DataCite register and exchange DOI metadata,
-            while OpenAlex, Google Scholar, Web of Science and eNauka
-            aggregate or index scholarly records.
-          </p>
-</article>
-<article class="method-card">
-<h3>Public knowledge graphs</h3>
-<p>
-            Wikidata connects people, works, institutions, places and
-            research concepts within a public and reusable knowledge
-            graph.
-          </p>
-</article>
-</div>
-<p>
-        Publication landing pages provide dedicated access points
-        within this website. They connect bibliographic descriptions
-        with DOI links, repositories, Wikidata items, library records,
-        external profiles and research clusters.
-      </p>
-<p>The <a href="../data/">Data section</a> provides downloadable CSV, JSON and JSON-LD resources for publications and identifiers. The entity layer adds dedicated tables for people, institutions, places, historical sources, controlled relation types and source-based relations, together with an entity graph and integrity manifest.</p>
-<p>
-        The structure of the files, controlled values, DOI
-        distinctions, licensing terms and citation guidance are
-        documented in the
-        <a href="../data/data-dictionary.html">
-          Data Dictionary
-        </a>.
-      </p>
-<p>Where a publication contains a structured register, index or reusable tabular corpus, that component may also be represented as a Schema.org <code>Dataset</code> linked to the publication. A dataset may be embedded in the landing page or distributed separately when a separate file is methodologically useful; a separate file is not required merely because a Dataset node exists.</p></section>
-<section id="dh-relevance">
-<h2>Why this is a Digital Humanities Project</h2>
-<p>
-        The project brings together historical interpretation,
-        bibliographic description, knowledge organisation, structured
-        metadata, open data and public history within an author-led
-        scholarly website.
-      </p>
-<p>Digital methods are used not merely to disseminate publications but to model relationships among works, editions, research concepts, named entities, historical sources, datasets and external scholarship. Controlled vocabularies, provenance fields and machine-readable relations make those connections explicit and reusable while keeping them grounded in historical source criticism.</p><p>The project therefore treats the website as research infrastructure: a human-readable scholarly interface is paired with structured data that can be inspected, downloaded, compared and reused by other researchers and digital systems.</p>
-<p>
-        This approach is particularly relevant to humanities
-        publications, museum catalogues, local-history studies and
-        non-English scholarship that may be incompletely represented
-        in international discovery systems. Connecting such work with
-        persistent identifiers, authority records and reusable data
-        makes it easier to find, verify and cite.
-      </p>
-</section>
-<section aria-labelledby="scope-limitations-title" class="scope-box" id="scope-limitations">
-<h2 id="scope-limitations-title">
-        Scope, Maintenance and Limitations
-      </h2>
-<p>
-        This is an author-led scholarly corpus, not an institutional
-        repository, a national bibliography or a replacement for
-        library catalogues, DOI registries and scholarly databases.
-      </p>
-<p>
-        The corpus is maintained and expanded as new publications,
-        landing pages and verified external records are added. The
-        absence of a particular identifier does not imply that a
-        publication is less significant; it may simply mean that the
-        corresponding record has not yet been added or verified.
-      </p>
-<p>
-        External services may update their records slowly, display
-        incomplete metadata or introduce errors. Links and identifiers
-        are therefore checked periodically, but their appearance in
-        third-party systems remains outside the direct control of this
-        website.
-      </p>
-<p>
-        Research clusters and thematic relationships are reasoned
-        interpretations of the corpus. They are not the only possible
-        classification and should not be treated as automatically
-        generated or definitive categories.
-      </p>
-<p>
-        Bibliographic metadata may be reused under the terms stated in
-        the
-        <a href="../data/">Data section</a>.
-        The metadata licence does not cover full texts, photographs,
-        illustrations or other material protected by copyright and
-        related rights.
-      </p>
-<p>The entity graph remains a pilot and does not yet provide complete coverage of all people, institutions, places or historical sources represented across the full publication corpus.</p><p>Comparative and contextual scholarly relations are curated interpretations. They are not automatically generated recommendations and should be read as documented research judgements.</p><p>Machine-readable layers may contain more contextual detail than the visible landing page. This is intentional: structured data can support discovery and interoperability without turning every publication page into an extended visible bibliography.</p></section>
-<section id="use-project">
-<h2>How to Use the Project</h2>
-<ul class="theme-list">
-<li>
-<strong>Researchers and students</strong> may use the site
-          to identify publications, follow recurring research themes
-          and locate DOI, repository, Wikidata and library records.
-        </li>
-<li>
-<strong>Editors, librarians and museum professionals</strong>
-          may use it to check bibliographic metadata, author
-          identifiers and links between publications, catalogues and
-          repositories.
-        </li>
-<li>
-<strong>Digital humanities and public history
-          researchers</strong> may examine it as an author-led
-          knowledge graph connecting historiography, local history,
-          museum scholarship, cultural heritage and structured data.
-        </li>
-<li><strong>Researchers working across the corpus</strong> may use the entity and relation data to trace recurring people, institutions, places and historical sources across multiple publications.</li><li><strong>Comparative historians</strong> may use the scholarly-context layer as a discovery aid for placing individual publications within wider Southeast European and European historiography.</li></ul>
-</section>
-<section id="related-sections">
-<h2>Related Sections</h2>
-<ul class="link-list">
+</ul><p>Cluster membership is a historiographical judgement; clusters are not mutually exclusive.</p></details><div id="entity-graph"><h3 id="entity-graph-title">Entity graph and evidential context</h3><p>The entity layer connects people, institutions, places, sources and other documented entities. Current coverage and limitations, including the status of independent archival verification of aircraft records, should be checked in the dataset documentation. <a href="entities/#downloads">Data downloads</a>.</p></div></section><section id="metadata-interpretation"><h2>Methodology and scholarly principles</h2><p>Source criticism precedes data formalisation. The project distinguishes works, editions and records, bibliographic metadata, source-derived statements, historical claims and analytical classifications. Provenance and evidential context are documented according to the model of each dataset. Technical validation does not establish historical truth.</p><p>Computational processing and artificial intelligence can assist with structuring, proposing links and analysis. A machine-generated suggestion is not an accepted scholarly statement; verification and scholarly responsibility remain essential. Implemented procedures and planned developments are described on the <a href="method.html">Methodology</a> page.</p><div id="scholarly-context"><h3 id="scholarly-context-title">Comparative and contextual scholarship</h3><p>Retrospectively established scholarly relevance does not establish citation in the original publication. Predicate definitions and presentation statuses are documented in the methodology.</p></div></section><section id="dh-relevance"><h2>Research use and scholarly relevance</h2><p>The project connects historiography, museum studies, public history and digital humanities. It illustrates how historical and museum-based research can underpin structured research infrastructure, including publications and registers produced outside major university and technology centres.</p><h3 id="use-project">Examples of research questions</h3><ul><li>Which publications connect different themes of local modernity?</li><li>Which people and institutions recur across different studies?</li><li>Which studies link industrialisation and urbanisation?</li><li>How can historical lists support prosopography, and registers support cultural heritage research?</li></ul><p>These are examples of possible analyses using downloadable data, not claims of completed tests or an available interactive analytical service. Researchers, students, museum professionals, librarians and editors can use the resources to discover scholarship, verify records and develop their own analyses.</p></section><section aria-labelledby="harvard-dataverse-heading" class="release" id="harvard-dataverse-release">
+<h2 id="harvard-dataverse-heading">Published academic dataset</h2>
+<p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. It contains 108 bibliographic records, 1,454 relational statements and 143 publication-to-cluster links across seven clusters. CSV–SPARQL equivalence and SHACL constraints were checked for the published relation statements. This does not establish the historical accuracy of individual claims.</p>
+<p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
+<p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
+</section><p>For evolving datasets, consult their respective versions and licences in the catalogue. The academic release does not include subsequently published modules.</p><section id="scope-limitations"><h2 id="scope-limitations-title">Limitations and future directions</h2><p>This is an author-led research project, not an official institutional repository, national bibliography or comprehensive historical database. The corpus is selective, reflecting research questions, available material and the extent of processing. Absence of a record does not establish the absence of a historical phenomenon.</p><p>External records can be incomplete or erroneous. Thematic and comparative links are scholarly judgements rather than definitive classifications. Specialist datasets share infrastructure but are not necessarily semantically merged into a single RDF graph. Future work includes evaluating research usefulness, expanding the corpora and gradually improving interoperability.</p></section><section id="related-sections"><h2>Documentation, authorship and citation</h2><div class="identity"><p><strong>Author and scholarly responsibility: Miloš Timotijević</strong></p><p>An evolving author-led research project.</p><p><a href="https://orcid.org/0000-0002-0457-6125">ORCID</a> · <a href="https://www.wikidata.org/wiki/Q112514230">Wikidata</a> · <a href="https://openalex.org/authors/A5137924014">OpenAlex</a></p></div><div id="identifiers-data"><h3 id="identifiers-data-title">Identifiers and open data</h3><p>Persistent identifiers and authority records connect publications and entities with external systems, but do not replace source criticism. CSV, JSON-LD and other distributions are available in the catalogue.</p></div><details><summary>Scholarly and technical documentation</summary><ul class="link-list">
 <li class="link-card">
 <p>
 <strong>
 <a href="index.html">
-                Knowledge Graph and Digital Visibility
+                Research Knowledge Graph
               </a>
 </strong>
 </p>
@@ -1041,9 +511,7 @@
             Српска верзија прегледа дигиталнохуманистичког пројекта.
           </p>
 </li>
-</ul>
-</section>
-<section id="citation">
+</ul></details><section id="citation">
 <h2>Suggested Citation</h2>
 <div class="citation">
 <p>
@@ -1056,47 +524,5 @@
         </p>
 </div>
 <p>Individual publications should normally be cited through the publication itself, its main DOI, a specific edition or a repository record. When structured publication, entity or relation data are reused, the relevant data file and its documentation should also be cited.</p>
-</section>
-<p class="date-note">Last updated: 28 September 2026.</p>
-<nav aria-label="Footer navigation" class="back-link">
-<p>
-<a href="#top">
-          ↑ Back to top / На врх
-        </a>
-</p>
-<p>
-<a href="index.html">
-          ← Back to Knowledge Graph / Назад на граф знања
-        </a>
-</p>
-<p>
-<a href="method.html">
-          Method
-        </a>
-</p><p><a href="entities/">Entity Graph</a></p>
-<p>
-<a href="../data/">
-          Data
-        </a>
-</p>
-<p>
-<a href="../data/data-dictionary.html">
-          Data Dictionary
-        </a>
-</p>
-<p>
-<a href="../index.html">
-          ← Back to the main page / Назад на главну страну
-        </a>
-</p>
-</nav>
-
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading">
-<h2 id="harvard-dataverse-heading">Published academic dataset</h2>
-<p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. It contains 108 bibliographic records, 1,454 relational statements and 143 publication-to-cluster links across seven clusters. CSV–SPARQL equivalence and SHACL constraints were checked for the published relation statements. This does not establish the historical accuracy of individual claims.</p>
-<p><a href="https://doi.org/10.7910/DVN/LYPAQH">Harvard Dataverse — DOI: 10.7910/DVN/LYPAQH</a> · <a href="https://www.wikidata.org/wiki/Q142312195">Wikidata: Q142312195</a></p>
-<p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
-</section>
-</main>
-</body>
+</section><details><summary>Additional navigation links</summary><ul><li><a href="#citation">Suggested Citation</a></li><li><a href="#entity-graph">Entity Graph and Evidence-Based Relations</a></li><li><a href="#identifiers-data">Identifiers, External Records and Open Data</a></li><li><a href="#scholarly-context">Comparative and Contextual Scholarship</a></li><li><a href="#use-project">How to Use the Project</a></li></ul></details></section><p class="date-note">Last updated: 5 December 2026.</p></main><footer><p><a href="#top">Back to top</a></p><nav aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="index.html">Knowledge graph</a></li><li><a href="../data/">Research data</a></li><li><a href="method.html">Methodology</a></li><li><a href="../data/data-dictionary.html">Data dictionary</a></li><li><a href="o-projektu-digitalne-humanistike.html" hreflang="sr-Cyrl" lang="sr-Cyrl">Српска верзија</a></li></ul></nav></footer></body>
 </html>
