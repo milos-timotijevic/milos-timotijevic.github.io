@@ -24,3 +24,6 @@ jobs:
 
       - name: Validate HTML, links, fragments, JSON-LD and sitemap coverage
         run: python scripts/validate_site.py .
+
+      - name: Validate research data modules (read-only)
+        run: python scripts/validate_research_data.py .
