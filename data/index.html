@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="sr">
+<html lang="sr-Cyrl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Подаци / Data — Дигитални научни корпус Милоша Тимотијевића</title>
-<meta name="description" content="Отворени библиографски подаци и ентитетски граф верзије 1.4-rc1: 64 публикације, 570 личности, 121 установа, 90 места, 58 извора, 62 летелице, 2.287 односа и 3.277 JSON-LD чворова.">
+<meta name="description" content="Истраживачки подаци: библиографски регистри, ентитетски граф, тематски и изворни скупови, академско издање и документација о пореклу и проверљивости података.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://milos-timotijevic.github.io/data/">
 <link rel="describedby" href="https://milos-timotijevic.github.io/data/manifest.json" type="application/json" title="Bibliographic integrity manifest">
@@ -12,22 +12,23 @@
 <link rel="alternate" href="https://milos-timotijevic.github.io/data/publications.jsonld" type="application/ld+json" title="Publications JSON-LD">
 <link rel="alternate" href="https://milos-timotijevic.github.io/data/knowledge-graph.jsonld" type="application/ld+json" title="Knowledge graph JSON-LD">
 <link rel="alternate" href="https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld" type="application/ld+json" title="Entity graph JSON-LD">
+<link rel="describedby" href="https://milos-timotijevic.github.io/data/urban/manifest.json" type="application/json" title="Urban module integrity manifest">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "CollectionPage",
       "name": "Подаци / Data",
       "url": "https://milos-timotijevic.github.io/data/",
       "inLanguage": [
         "sr",
         "en"
       ],
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-05",
       "about": {
         "@type": "Dataset",
-        "name": "Entity Graph Data — Research Corpus",
+        "name": "Entity and Relation Data of the Research Corpus — Pilot",
         "version": "1.4-rc1",
         "dateModified": "2026-11-26",
         "url": "https://milos-timotijevic.github.io/data/entities/",
@@ -135,7 +136,15 @@
             "encodingFormat": "application/json"
           }
         ],
-        "description": "The entity dataset includes source-derived airman and aircraft records for Operation Halyard. Evidence confidence distinguishes source extraction from independent archival verification."
+        "description": "Source-based entity and relation data linking publications, people, institutions, places, historical sources and aircraft; includes Operation Halyard records. Evidence confidence distinguishes source extraction from independent archival verification.",
+        "@id": "https://milos-timotijevic.github.io/data/entities/#dataset",
+        "creator": {
+          "@type": "Person",
+          "@id": "https://milos-timotijevic.github.io/#person",
+          "name": "Miloš Timotijević",
+          "sameAs": "https://orcid.org/0000-0002-0457-6125"
+        },
+        "alternateName": "Ентитети и односи истраживачког корпуса — пилот"
       },
       "isPartOf": {
         "@type": "WebSite",
@@ -144,6 +153,10 @@
       },
       "mentions": {
         "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+      },
+      "description": "Research data catalogue: bibliographic data, entity and relation data, thematic and source-based datasets, and the fixed Harvard Dataverse release.",
+      "mainEntity": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
       }
     },
     {
@@ -200,20 +213,304 @@
           "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster"
         }
       ]
+    },
+    {
+      "@type": "DataCatalog",
+      "@id": "https://milos-timotijevic.github.io/data/#catalog",
+      "name": "Research Data Catalogue",
+      "alternateName": "Каталог истраживачких података",
+      "url": "https://milos-timotijevic.github.io/data/",
+      "dataset": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data",
+      "name": "Bibliographic Data of the Digital Scholarly Corpus",
+      "alternateName": "Библиографски подаци дигиталног научног корпуса",
+      "url": "https://milos-timotijevic.github.io/data/#bibliographic-data",
+      "description": "Bibliographic records, scholarly identifiers and research-cluster links.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "publications.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "publications.json",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "publications.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "wikidata-items.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/wikidata-items.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "doi-list.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/doi-list.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "knowledge-graph.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld",
+          "encodingFormat": "application/ld+json"
+        }
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/urban/#dataset",
+      "name": "Historiography of Socialist Cities",
+      "alternateName": "Историографија социјалистичких градова",
+      "url": "https://milos-timotijevic.github.io/data/urban/",
+      "description": "An evolving bibliography and thematic classification for the historiography of socialist cities, with provenance and verification metadata. Formal SHACL validation is deferred. CC BY 4.0 applies only to original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain applicable.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "bibliography.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/bibliography.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "theme_vocabulary.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/theme_vocabulary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "predicate_dictionary.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/predicate_dictionary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban_entities.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban_entities.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban_relations.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban_relations.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-knowledge-graph.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-knowledge-graph.ttl",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.ttl",
+          "encodingFormat": "text/turtle"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-search-index.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-search-index.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "urban-search-index.ttl",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/urban-search-index.ttl",
+          "encodingFormat": "text/turtle"
+        }
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+      },
+      "identifier": "KG-URBAN-001",
+      "version": "1.0-rc1"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/1901/#dataset",
+      "name": "Historical Lists, 1901",
+      "alternateName": "Историјски спискови из 1901.",
+      "url": "https://milos-timotijevic.github.io/data/1901/",
+      "description": "Source-attested records of awards, senators and deputies, derived from the 2025 monograph. Entries are not counts of distinct identified persons.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "awards-source-attested.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/1901/awards-source-attested.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "senators-source-attested.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/1901/senators-source-attested.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "deputies-source-attested.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/1901/deputies-source-attested.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "source-assertions.jsonld",
+          "contentUrl": "https://milos-timotijevic.github.io/data/1901/source-assertions.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "heading-boundary-audit.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/1901/heading-boundary-audit.csv",
+          "encodingFormat": "text/csv"
+        }
+      ],
+      "version": "1.1-rc1",
+      "isBasedOn": "https://doi.org/10.65627/nmuc_uio.2025"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset",
+      "name": "Iconographic and Name Indexes — Ovčar-Kablar Monasteries",
+      "alternateName": "Иконографски и именски регистри — Манастири Овчарско-кабларске клисуре",
+      "url": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/",
+      "description": "Structured indexes derived from the third edition (2024), with print-page and chapter locators; chapter matches are not artwork attributions.",
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "iconographic-index.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconographic-index.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "personal-name-index.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/personal-name-index.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "iconography-by-chapter.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconography-by-chapter.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "map-places.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/map-places.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "monastery-chapters.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/monastery-chapters.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "suggested-graph-relations.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/suggested-graph-relations.csv",
+          "encodingFormat": "text/csv"
+        }
+      ],
+      "identifier": "ovcar-kablar-monasteries-indices-2024"
     }
   ]
 }
 </script>
-<style>:root{--ink:#182029;--muted:#52606c;--border:#d6dade;--accent:#174880;--soft:#f6f7f8}*{box-sizing:border-box}body{font:17px/1.6 Georgia,'Times New Roman',serif;max-width:980px;margin:0 auto;padding:28px 24px 70px;color:var(--ink);background:#fff}a{color:var(--accent)}a:hover{text-decoration-thickness:2px}h1,h2,h3{line-height:1.25}h1{font-size:2.15rem;margin:.35rem 0}h2{font-size:1.46rem;margin:2rem 0 .65rem;padding-bottom:.35rem;border-bottom:1px solid var(--border)}h3{font-size:1.03rem;margin:0 0 .45rem}p{margin:.6rem 0}.sub{color:var(--muted);margin:0 0 1.5rem}.nav{display:flex;gap:.5rem 1.2rem;flex-wrap:wrap;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:.7rem 0}.nav a{text-decoration:none}.panel{border-left:3px solid #999;background:var(--soft);padding:14px 18px;margin:1.2rem 0}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:1.4-rc1rem 0}.stat{border:1px solid var(--border);padding:14px;background:#fafafa}.stat strong{display:block;font:700 1.55rem/1.2 system-ui,sans-serif}.stat span{display:block;font-size:.94rem}small{display:block;color:var(--muted);font-size:.83rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.card{border:1px solid var(--border);background:#fafafa;padding:16px;overflow-wrap:anywhere}.card p{font-size:.95rem}code{font-size:.88em}.foot{margin-top:2rem;font-size:.9rem;color:var(--muted)}.skip{position:absolute;left:-10000px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px}@media(max-width:650px){body{font-size:16px;padding:20px 17px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}</style>
+<style>
+:root{--ink:#182c39;--muted:#52636e;--border:#d6dfe4;--accent:#174880;--soft:#f5f7f8;--rule:#658794}*{box-sizing:border-box}body{max-width:1100px;margin:0 auto;padding:30px 24px 60px;font:17px/1.58 Georgia,'Times New Roman',serif;color:var(--ink);background:#fff}a{color:var(--accent);text-underline-offset:.16em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}h1,h2,h3{line-height:1.24}h1{font-size:2.35rem;margin:.55rem 0 .1rem}h2{font-size:1.5rem;margin:2.1rem 0 .75rem;padding-bottom:.4rem;border-bottom:1px solid var(--border)}h3{font-size:1.16rem;margin:0 0 .3rem}p{margin:.65rem 0}.sub,small,.en{color:var(--muted)}.sub{margin:0 0 1.1rem;font-size:1.15rem}.en{font-size:.94rem}.nav,.topnav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:.7rem 0}.nav{border-block:1px solid var(--border)}.topnav{font-size:.91rem}.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:1.2rem 0}.resource{border:1px solid var(--border);border-top:3px solid var(--rule);padding:16px;background:#fafbfc;min-width:0;overflow-wrap:anywhere}.resource h3 a{text-decoration:none}.resource h3 a:hover{text-decoration:underline}.resource small{display:block;line-height:1.3}.resource p{font-size:.94rem}.panel{border-left:3px solid var(--rule);background:var(--soft);padding:12px 17px;margin:1rem 0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:1.4rem 0}.stat{border:1px solid var(--border);padding:12px;background:#fafafa}.stat strong{display:block;font:700 1.4rem/1.2 system-ui,sans-serif}.stat small{display:block}.downloads{margin:.8rem 0;border-top:1px solid var(--border)}.download-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--border);align-items:start}.download-row small{display:block}.formats{display:flex;flex-wrap:wrap;gap:6px 13px;justify-content:flex-end;overflow-wrap:anywhere}.formats a{font-size:.94rem}details{border:1px solid var(--border);padding:12px 16px;margin:1rem 0;background:#fafbfc}summary{cursor:pointer;font-weight:bold}code{font-size:.88em;overflow-wrap:anywhere}.foot{margin-top:2rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--border);padding-top:.7rem}.skip{position:absolute;left:-10000px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px;z-index:10}@media(max-width:800px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){body{font-size:16px;padding:18px 16px 40px}h1{font-size:1.9rem}.resource-grid,.download-row{grid-template-columns:1fr}.formats{justify-content:flex-start}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Пређи на садржај / Skip to content</a>
-<header><p><a href="../">← Главна страна / Home</a> · <a href="../knowledge-graph/">Граф знања / Knowledge Graph</a> · <a href="data-dictionary.html">Речник података / Data Dictionary</a></p><h1>Подаци / Data</h1><p class="sub">Отворени подаци дигиталног научног корпуса / Open data of the digital scholarly corpus</p></header>
-<nav class="nav" aria-label="Навигација странице"><a href="#overview">Преглед / Overview</a><a href="#downloads">Преузимање / Downloads</a><a href="#verification">Проверљивост / Verification</a><a href="#license">Лиценца / License</a></nav>
-<main id="main"><section id="overview"><h2>Ентитетско-релациони слој — верзија 1.4-rc1 <small lang="en">Entity-relation layer — version 1.4-rc1</small></h2>
+<a class="skip" href="#main">Пређи на садржај / <span lang="en-GB">Skip to content</span></a>
+<header><nav class="topnav" aria-label="Навигација сајта"><a href="../">← Главна страна / <span lang="en-GB">Home</span></a><a href="../knowledge-graph/">Граф знања / <span lang="en-GB">Knowledge Graph</span></a><a href="../knowledge-graph/method.html">Методологија / <span lang="en-GB">Methodology</span></a><a href="data-dictionary.html">Речник података / <span lang="en-GB">Data Dictionary</span></a></nav><h1>Истраживачки подаци</h1><p class="sub" lang="en-GB">Research Data</p></header>
+<nav class="nav" aria-label="Навигација странице"><a href="#overview">Преглед / <span lang="en-GB">Overview</span></a><a href="#downloads">Преузимање / <span lang="en-GB">Downloads</span></a><a href="#research-modules">Истраживачки скупови / <span lang="en-GB">Research datasets</span></a><a href="#verification">Проверљивост / <span lang="en-GB">Verification</span></a><a href="#license">Лиценце / <span lang="en-GB">Licences</span></a></nav>
+<main id="main"><section id="overview"><h2>О истраживачким подацима / <span lang="en-GB">About the research data</span></h2>
+<p>На овој страници доступни су структурирани истраживачки подаци настали у оквиру историографских и интердисциплинарних истраживања историје Србије, Југославије и југоисточне Европе.</p>
+<p lang="en-GB" class="en">This page provides structured research data developed through historiographical and interdisciplinary research on the history of Serbia, Yugoslavia and Southeast Europe.</p>
+<p>Библиографски регистри, подаци о историјским личностима, установама, местима и изворима, као и посебни тематски и изворни скупови, омогућавају систематизацију научних сазнања, повезивање података из различитих истраживања, упоредне анализе и постављање нових истраживачких питања.</p>
+<p lang="en-GB" class="en">Bibliographic registers, data on historical persons, institutions, places and sources, and specialised thematic and source-based datasets support the organisation of scholarly knowledge, the linking of data from different studies, comparative analysis and new research questions.</p>
+<p>Подаци су доступни у машински читљивим форматима, са пратећом документацијом о њиховом пореклу, начину обраде, степену проверености и условима коришћења. Истраживачки корпус се постепено проширује и допуњава.</p>
+<p lang="en-GB" class="en">The data are available in machine-readable formats, with documentation of their provenance, processing, verification status and conditions of use. The research corpus is gradually extended and supplemented.</p>
+<div class="resource-grid" aria-label="Истраживачки ресурси">
+<article class="resource"><h3><a href="#bibliographic-data">Библиографски подаци</a></h3><small lang="en-GB">Bibliographic Data</small><p>Публикације, научни идентификатори и истраживачке теме.</p>
+<p lang="en-GB" class="en">Publications, scholarly identifiers and research themes.</p>
+<p><a href="#bibliographic-data">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+<article class="resource"><h3><a href="#entity-data">Ентитетски граф</a></h3><small lang="en-GB">Entity Graph</small><p>Личности, установе, места, извори и документовани односи.</p>
+<p lang="en-GB" class="en">People, institutions, places, sources and documented relations.</p>
+<p><a href="#entity-data">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+<article class="resource"><h3><a href="urban/">Историографија социјалистичких градова</a></h3><small lang="en-GB">Historiography of Socialist Cities</small><p>Компаративна литература и тематска класификација.</p>
+<p lang="en-GB" class="en">Comparative literature and thematic classification.</p>
+<p><a href="urban/">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+<article class="resource"><h3><a href="1901/">Историјски спискови из 1901.</a></h3><small lang="en-GB">Historical Lists, 1901</small><p>Одликовања, сенатори и народни посланици.</p>
+<p lang="en-GB" class="en">Awards, senators and members of parliament.</p>
+<p><a href="1901/">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+<article class="resource"><h3><a href="heritage/ovcar-kablar-2024/">Иконографски и именски регистри</a></h3><small lang="en-GB">Iconographic and Name Indexes</small><p>Манастири Овчарско-кабларске клисуре.</p>
+<p lang="en-GB" class="en">Monasteries of the Ovčar-Kablar Gorge.</p>
+<p><a href="heritage/ovcar-kablar-2024/">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+<article class="resource"><h3><a href="#harvard-dataverse-release">Академско издање података</a></h3><small lang="en-GB">Published Research Dataset</small><p>Harvard Dataverse · DOI: 10.7910/DVN/LYPAQH</p>
+<p lang="en-GB" class="en">Fixed scholarly data release.</p>
+<p><a href="#harvard-dataverse-release">Преглед ресурса / <span lang="en-GB">Explore resource</span> →</a></p></article>
+</div></section>
+<section id="downloads"><h2>Подаци за преузимање / <span lang="en-GB">Data downloads</span></h2><section id="bibliographic-data"><h3>Библиографски подаци / <span lang="en-GB">Bibliographic data</span></h3>
+<p>Главни библиографски регистар повезује библиографске записе са приступним странама, DOI идентификаторима, репозиторијумима, Wikidata и COBISS записима и истраживачким кластерима. Подаци не замењују изворне публикације нити нормативне каталоге.</p>
+<p lang="en">The bibliographic registry connects records with landing pages, DOI identifiers, repositories, Wikidata and COBISS records, and research clusters. These datasets do not replace original publications or authority catalogues.</p>
+<div class="downloads"><div class="download-row"><div>Библиографски регистар<small lang="en-GB">Bibliographic registry</small></div><div class="formats"><a href="publications.csv" type="text/csv" title="publications.csv">CSV</a> · <a href="publications.json" type="application/json" title="publications.json">JSON</a> · <a href="publications.jsonld" type="application/ld+json" title="publications.jsonld">JSON-LD</a></div></div>
+<div class="download-row"><div>Wikidata идентификатори<small lang="en-GB">Wikidata identifiers</small></div><div class="formats"><a href="wikidata-items.csv" type="text/csv" title="wikidata-items.csv">CSV</a></div></div>
+<div class="download-row"><div>DOI регистар<small lang="en-GB">DOI registry</small></div><div class="formats"><a href="doi-list.csv" type="text/csv" title="doi-list.csv">CSV</a></div></div>
+<div class="download-row"><div>Кровни граф знања<small lang="en-GB">Knowledge graph</small></div><div class="formats"><a href="knowledge-graph.jsonld" type="application/ld+json" title="knowledge-graph.jsonld">JSON-LD</a></div></div>
+<div class="download-row"><div>Контролни манифест<small lang="en-GB">Integrity manifest</small></div><div class="formats"><a href="manifest.json" type="application/json" title="manifest.json">JSON</a></div></div>
+</div></section>
+<section id="entity-data"><h3>Ентитетски и релациони подаци / <span lang="en-GB">Entity and relation data</span></h3>
 <p>Структурисани скуп повезује публикације са личностима, установама, местима, историјским изворима и летелицама. Односи се бележе са подацима о публикационом контексту, страници доказа, напомени и степену поузданости.</p>
 <p lang="en">The structured dataset links publications with people, institutions, places, historical sources and aircraft. Relations include publication context, evidence page, evidence note and confidence.</p>
-<div class="stats" aria-label="Статистика верзије 1.4-rc1"><div class="stat"><strong>64</strong><span>Публикација<small lang="en">Publications</small></span></div>
+<p><a href="entities/">Документација ентитета / <span lang="en-GB">Entity documentation</span></a> · <a href="../knowledge-graph/entities/">Ентитети у графу знања / <span lang="en-GB">Entities in the knowledge graph</span></a></p>
+<details><summary>Обим верзије 1.4-rc1 и изворне напомене / <span lang="en-GB">Version 1.4-rc1: scope and source notes</span></summary>
+<div aria-label="Статистика верзије 1.4-rc1" class="stats"><div class="stat"><strong>64</strong><span>Публикација<small lang="en">Publications</small></span></div>
 <div class="stat"><strong>570</strong><span>Личности<small lang="en">People</small></span></div>
 <div class="stat"><strong>121</strong><span>Установа<small lang="en">Institutions</small></span></div>
 <div class="stat"><strong>90</strong><span>Места<small lang="en">Places</small></span></div>
@@ -222,30 +519,21 @@
 <div class="stat"><strong>24</strong><span>Типа односа<small lang="en">Relation types</small></span></div>
 <div class="stat"><strong>2.287</strong><span>Односа<small lang="en">Relations</small></span></div>
 <div class="stat"><strong>3.277</strong><span>JSON-LD чворова<small lang="en">JSON-LD nodes</small></span></div></div>
-<div class="panel"><p>Подаци се односе на <strong>ентитетски слој 1.4-rc1</strong> (26. новембар 2026), а не на укупан број публикација на целом сајту. У монографији „Мисија Халијард” пописане су 62 летелице, док аутор наводи збир од 63; једна од пописаних летелица нема утврђен серијски број. Ова неслагања су документована и не треба их тумачити као накнадно идентификоване авионе.</p><p lang="en">These counts describe <strong>entity-layer version 1.4-rc1</strong> (26 November 2026), not all publications on the website. The Operation Halyard appendix contains 62 listed aircraft records, while its author states a total of 63; one listed aircraft lacks a confirmed serial number. These source limitations are documented rather than resolved by conjecture.</p><p><a href="entities/">Документација ентитета / Entity documentation</a> · <a href="../knowledge-graph/entities/">Ентитети у графу знања / Entities in the knowledge graph</a></p></div>
-<h2>О подацима / About the data</h2><p>Главни библиографски регистар повезује библиографске записе са приступним странама, DOI идентификаторима, репозиторијумима, Wikidata и COBISS записима и истраживачким кластерима. Подаци не замењују изворне публикације нити нормативне каталоге.</p><p lang="en">The bibliographic registry connects records with landing pages, DOI identifiers, repositories, Wikidata and COBISS records, and research clusters. These datasets do not replace original publications or authority catalogues.</p></section>
-<section id="downloads"><h2>Доступни фајлови / Available data files</h2><p>Датотеке за преузимање и проверу. / <span lang="en">Machine-readable datasets for download and verification.</span></p><div class="grid"><article class="card"><h3><code>publications.csv</code></h3><p>Библиографски регистар / Bibliographic registry</p><a href="publications.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>publications.json</code></h3><p>Библиографски записи / Bibliographic records</p><a href="publications.json" type="application/json">Преузми / Download</a></article>
-<article class="card"><h3><code>publications.jsonld</code></h3><p>Публикације као JSON-LD / Publications as JSON-LD</p><a href="publications.jsonld" type="application/ld+json">Преузми / Download</a></article>
-<article class="card"><h3><code>wikidata-items.csv</code></h3><p>Контролне Wikidata ставке / Wikidata items</p><a href="wikidata-items.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>doi-list.csv</code></h3><p>Главни и репозиторијумски DOI / DOI registry</p><a href="doi-list.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>knowledge-graph.jsonld</code></h3><p>Кровни граф знања / Knowledge graph</p><a href="knowledge-graph.jsonld" type="application/ld+json">Преузми / Download</a></article>
-<article class="card"><h3><code>manifest.json</code></h3><p>Библиографски контролни манифест / Bibliographic manifest</p><a href="manifest.json" type="application/json">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/people.csv</code></h3><p>Личности / People</p><a href="entities/people.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/institutions.csv</code></h3><p>Установе / Institutions</p><a href="entities/institutions.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/places.csv</code></h3><p>Места / Places</p><a href="entities/places.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/sources.csv</code></h3><p>Историјски извори / Historical sources</p><a href="entities/sources.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/aircraft.csv</code></h3><p>Летелице / Aircraft</p><a href="entities/aircraft.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/relations.csv</code></h3><p>Односи и доказни ослонац / Relations and evidence</p><a href="entities/relations.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/relation-types.csv</code></h3><p>Контролисани типови односа / Relation types</p><a href="entities/relation-types.csv" type="text/csv">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/entity-graph.jsonld</code></h3><p>Ентитетски JSON-LD граф / Entity JSON-LD graph</p><a href="entities/entity-graph.jsonld" type="application/ld+json">Преузми / Download</a></article>
-<article class="card"><h3><code>entities/entity-manifest.json</code></h3><p>Ентитетски контролни манифест / Entity manifest</p><a href="entities/entity-manifest.json" type="application/json">Преузми / Download</a></article></div><p><a href="data-dictionary.html">Речник података / Data Dictionary</a></p></section>
-<section id="heritage-monasteries"><h2>Иконографски и именски регистри / Iconographic and name indexes</h2><p>Структурирани регистри трећег издања монографије <em>Манастири Овчарско-кабларске клисуре</em> (2024), са изворним страницама и локаторима поглавља. Подударност странице и поглавља не представља потврду атрибуције уметничког дела.</p><p lang="en">Searchable iconographic and personal-name indexes from the 2024 third edition, with print-page references and chapter locators; chapter matches are not artwork attributions.</p><p><a href="heritage/ovcar-kablar-2024/">Отвори регистре / Open monastery indexes</a></p></section>
-<section id="historical-lists"><h2>Историјски спискови 1901. / Historical lists, 1901</h2><p>Одвојен документовани изворни слој из монографије <em>Усклици искреног одушевљења</em> (2025): 713 ставки о одликовањима, 47 сенаторских и 129 посланичких записа. Укупно 889 изворних ставки, <strong>не јединствених личности</strong>. Није укључен у збир канонских личности и односа ентитетског графа.</p><p lang="en">A separate source-attested dataset of 889 entries from the 2025 monograph, not unique verified persons and not part of the core entity counts.</p><p><a href="1901/">Отвори спискове и преузимања / Open 1901 historical lists</a></p></section>
-<section id="urban-historiography"><h2>Историографија социјалистичких градова / <span lang="en">Historiography of Socialist Cities</span></h2><p>Библиографски и тематски подаци о истраживањима градова у епохи социјализма. Скуп је одвојен од персоналне библиографије и матичног ентитетског графа.</p><p lang="en">Bibliographic and thematic data on the historiography of cities in the socialist era, separate from the personal bibliography and the parent entity graph.</p><p><a href="urban/">Преглед и преузимање података / <span lang="en">Explore and download the data</span></a></p></section>
-<section id="verification"><h2>Порекло и провера / Provenance and verification</h2><p>Ентитетски подаци су организовани у CSV и JSON-LD датотекама. Табела односа садржи поља <code>source_id</code>, <code>evidence_page</code>, <code>evidence_note</code> и <code>confidence</code>. Провера интегритета је документована у одговарајућим манифестима са SHA-256 отисцима. Подударање између два прилога исте монографије није независна архивска потврда.</p><p lang="en">The entity layer is available in CSV and JSON-LD. Relations include source ID, evidence page, evidence note and confidence. Integrity manifests provide SHA-256 checksums. Agreement between two appendices of the same publication does not constitute independent archival verification.</p><p><a href="entities/entity-manifest.json">Манифест ентитета 1.4-rc1 / Entity manifest</a> · <a href="manifest.json">Библиографски манифест / Bibliographic manifest</a></p></section>
-<section id="license"><h2>Лиценца и цитирање / License and citation</h2><p>Метаподаци су доступни под лиценцом <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> уз навођење извора. Права на пуне текстове, фотографије и илустрације нису обухваћена том лиценцом.</p><p lang="en">Metadata are licensed under CC BY 4.0 with attribution. Full texts, photographs and illustrations are excluded and retain their applicable rights.</p><p>Препоручени извор: Милош Тимотијевић, „Подаци / Data”, ентитетски граф, верзија 1.4-rc1, <a href="https://milos-timotijevic.github.io/data/">https://milos-timotijevic.github.io/data/</a>.</p></section>
-<section id="harvard-dataverse-release" aria-labelledby="harvard-dataverse-heading">
+<p>Подаци се односе на <strong>ентитетски слој 1.4-rc1</strong> (26. новембар 2026), а не на укупан број публикација на целом сајту. У монографији „Мисија Халијард” пописане су 62 летелице, док аутор наводи збир од 63; једна од пописаних летелица нема утврђен серијски број. Ова неслагања су документована и не треба их тумачити као накнадно идентификоване авионе.</p>
+<p lang="en">These counts describe <strong>entity-layer version 1.4-rc1</strong> (26 November 2026), not all publications on the website. The Operation Halyard appendix contains 62 listed aircraft records, while its author states a total of 63; one listed aircraft lacks a confirmed serial number. These source limitations are documented rather than resolved by conjecture.</p></details>
+<div class="downloads"><div class="download-row"><div>Личности, установе и места<small lang="en-GB">People, institutions and places</small></div><div class="formats"><a href="entities/people.csv" type="text/csv" title="entities/people.csv">Личности / People</a> · <a href="entities/institutions.csv" type="text/csv" title="entities/institutions.csv">Установе / Institutions</a> · <a href="entities/places.csv" type="text/csv" title="entities/places.csv">Места / Places</a></div></div>
+<div class="download-row"><div>Историјски извори и летелице<small lang="en-GB">Historical sources and aircraft</small></div><div class="formats"><a href="entities/sources.csv" type="text/csv" title="entities/sources.csv">Извори / Sources</a> · <a href="entities/aircraft.csv" type="text/csv" title="entities/aircraft.csv">Летелице / Aircraft</a></div></div>
+<div class="download-row"><div>Односи и доказни ослонац<small lang="en-GB">Relations and evidence</small></div><div class="formats"><a href="entities/relations.csv" type="text/csv" title="entities/relations.csv">CSV</a></div></div>
+<div class="download-row"><div>Контролисани типови односа<small lang="en-GB">Relation types</small></div><div class="formats"><a href="entities/relation-types.csv" type="text/csv" title="entities/relation-types.csv">CSV</a></div></div>
+<div class="download-row"><div>Ентитетски граф<small lang="en-GB">Entity graph</small></div><div class="formats"><a href="entities/entity-graph.jsonld" type="application/ld+json" title="entities/entity-graph.jsonld">JSON-LD</a></div></div>
+<div class="download-row"><div>Контролни манифест<small lang="en-GB">Integrity manifest</small></div><div class="formats"><a href="entities/entity-manifest.json" type="application/json" title="entities/entity-manifest.json">JSON</a></div></div>
+</div></section><p><a href="data-dictionary.html">Речник података / <span lang="en-GB">Data Dictionary</span></a></p></section>
+<section id="research-modules"><h2>Посебни истраживачки скупови / <span lang="en-GB">Specialised research datasets</span></h2>
+<section id="urban-historiography"><h3>Историографија социјалистичких градова / <span lang="en">Historiography of Socialist Cities</span></h3><p>Библиографски и тематски подаци о истраживањима градова у епохи социјализма. Скуп је одвојен од персоналне библиографије и матичног ентитетског графа.</p><p lang="en">Bibliographic and thematic data on the historiography of cities in the socialist era, separate from the personal bibliography and the parent entity graph.</p><p><a href="urban/">Преглед и преузимање података / <span lang="en">Explore and download the data</span></a></p></section>
+<section id="historical-lists"><h3>Историјски спискови 1901. / Historical lists, 1901</h3><p>Одвојен документовани изворни слој из монографије <em>Усклици искреног одушевљења</em> (2025): 713 ставки о одликовањима, 47 сенаторских и 129 посланичких записа. Укупно 889 изворних ставки, <strong>не јединствених личности</strong>. Није укључен у збир канонских личности и односа ентитетског графа.</p><p lang="en">A separate source-attested dataset of 889 entries from the 2025 monograph, not unique verified persons and not part of the core entity counts.</p><p><a href="1901/">Отвори спискове и преузимања / Open 1901 historical lists</a></p></section>
+<section id="heritage-monasteries"><h3>Иконографски и именски регистри / Iconographic and name indexes</h3><p>Структурирани регистри трећег издања монографије <em>Манастири Овчарско-кабларске клисуре</em> (2024), са изворним страницама и локаторима поглавља. Подударност странице и поглавља не представља потврду атрибуције уметничког дела.</p><p lang="en">Searchable iconographic and personal-name indexes from the 2024 third edition, with print-page references and chapter locators; chapter matches are not artwork attributions.</p><p><a href="heritage/ovcar-kablar-2024/">Отвори регистре / Open monastery indexes</a></p></section>
+</section>
+<section aria-labelledby="harvard-dataverse-heading" id="harvard-dataverse-release">
 <h2 id="harvard-dataverse-heading">Академско издање графа знања / Published Dataset</h2>
 <p lang="sr-Cyrl">Објављено издање података 1.0 (27. новембар 2026) представља селективан, фиксиран корпус, а не целокупан живи граф на сајту. Обухвата 108 библиографских записа, 1.454 релациона исказа и 143 везе публикација са седам кластера. Комплетна ZIP архива доступна је у репозиторијуму.</p>
 <p lang="en-GB">The published data release 1.0 (27 November 2026) is a fixed, selective corpus, distinct from the evolving website graph. It contains 108 bibliographic records, 1,454 relational statements and 143 publication-to-cluster links across seven clusters. The complete ZIP archive is available in the repository.</p>
@@ -253,6 +541,10 @@
 <p lang="sr-Cyrl">CC BY 4.0 за оригиналне податке; MIT за оригинални програмски код; садржај трећих страна задржава изворне услове.</p>
 <p lang="en-GB">CC BY 4.0 for original data; MIT for original code; third-party content retains its source terms.</p>
 </section>
+<section id="verification"><h2>Порекло и провера / Provenance and verification</h2><p>Ентитетски подаци су организовани у CSV и JSON-LD датотекама. Табела односа садржи поља <code>source_id</code>, <code>evidence_page</code>, <code>evidence_note</code> и <code>confidence</code>. Провера интегритета је документована у одговарајућим манифестима са SHA-256 отисцима. Подударање између два прилога исте монографије није независна архивска потврда.</p><p lang="en">The entity layer is available in CSV and JSON-LD. Relations include source ID, evidence page, evidence note and confidence. Integrity manifests provide SHA-256 checksums. Agreement between two appendices of the same publication does not constitute independent archival verification.</p><p><a href="entities/entity-manifest.json">Манифест ентитета 1.4-rc1 / Entity manifest</a> · <a href="manifest.json">Библиографски манифест / Bibliographic manifest</a> · <a href="urban/manifest.json">Урбани модул / Urban module</a> · <a href="1901/manifest.json">Спискови 1901 / Lists 1901</a> · <a href="heritage/ovcar-kablar-2024/manifest.json">Регистри / Indexes</a></p></section>
+<section id="license"><h2>Лиценца и цитирање / License and citation</h2><p>Оригинални метаподаци доступни су, у обиму права аутора, под лиценцом <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> уз навођење извора. Права на пуне текстове, фотографије и илустрације нису обухваћена том лиценцом.</p><p lang="en">Original metadata are licensed, to the extent of the author’s rights, under CC BY 4.0 with attribution. Full texts, photographs and illustrations are excluded and retain their applicable rights.</p><p>Препоручени извор: Милош Тимотијевић, „Подаци / Data”, ентитетски граф, верзија 1.4-rc1, <a href="https://milos-timotijevic.github.io/data/">https://milos-timotijevic.github.io/data/</a>.</p><p>За посебне истраживачке скупове важе услови наведени у њиховој документацији; права трећих лица остају непромењена. При цитирању треба навести назив скупа, верзију ако је утврђена, јавну адресу и датум приступа. За академско издање користи се његов DOI.</p>
+<p lang="en-GB" class="en">Specialised datasets are subject to the conditions stated in their documentation; third-party rights remain unchanged. Cite the dataset title, version where established, public URL and access date. Use the DOI for the published release.</p>
+</section>
 </main>
-<footer class="foot"><p>Последње ажурирање странице: 4. децембар 2026. · Entity dataset: v1.4-rc1 (26 November 2026).</p></footer>
+<footer class="foot"><p>Последње ажурирање странице: 5. децембар 2026. / <span lang="en-GB">Last updated: 5 December 2026.</span></p></footer>
 </body></html>
