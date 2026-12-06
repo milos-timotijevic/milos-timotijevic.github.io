@@ -18,7 +18,8 @@ A bilingual Serbian–English static academic website and historiography-based r
 | `knowledge-graph/entities/` | Scholarly presentation of entities and documented relations |
 | `data/` | Catalogue, bibliographic exports, structural JSON-LD graph and dictionary |
 | `data/entities/` | Entity registers, relation statements, predicate vocabulary and integrity manifest |
-| `data/urban/` | Historiography of socialist cities: bibliographic records, thematic vocabulary, qualified statements and RDF exports |
+| `data/urban/` | Main urban research module: scientific documentation, edition history and first-edition distributions |
+| `data/urban/v2/` | Expanded corpus and browser search within the same research module (2.0-rc1), approved for website publication. Formal SHACL validation deferred with author approval. |
 | `data/1901/` | Source-attested historical lists; entries are not necessarily distinct identified persons |
 | `data/heritage/ovcar-kablar-2024/` | Iconographic and personal-name indexes, occurrences and related heritage documentation |
 | `citation/` | Citation guidance for individual resources |
