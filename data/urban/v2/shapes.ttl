@@ -1,0 +1,37 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix k1: <urn:kg-urban-002:k1:> .
+@prefix urban: <https://milos-timotijevic.github.io/data/urban/vocab#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+k1:RecordShape a sh:NodeShape ; sh:targetClass k1:ReconciledRecord ;
+ sh:xone ( [ sh:class urban:BibliographicRecord ] [ sh:class k1:SourceRecord ] ) ;
+ sh:property [ sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path urban:citation ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path k1:originalCitation ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path k1:normalizedVerification ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( k1:V1 k1:V2 k1:V3 k1:V4 k1:V5 ) ] ;
+ sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class prov:Entity ] ;
+ sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ; sh:class prov:Activity ] ;
+ sh:property [ sh:path owl:sameAs ; sh:maxCount 0 ] ;
+ sh:property [ sh:path urban:primaryTopic ; sh:maxCount 0 ] .
+k1:SourceShape a sh:NodeShape ; sh:targetClass k1:SourceRecord ;
+ sh:property [ sh:path k1:sourceTypeCandidate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+k1:TopicShape a sh:NodeShape ; sh:targetClass k1:TopicCandidate ;
+ sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class urban:BibliographicRecord ] ;
+ sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue k1:proposedTopic ] ;
+ sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:class skos:Concept ] ;
+ sh:property [ sh:path k1:topicRole ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "direct_subject_candidate" "contextual_candidate" ) ] .
+k1:FieldShape a sh:NodeShape ; sh:targetClass k1:LexicalField ;
+ sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:ReconciledRecord ] ;
+ sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ] ;
+ sh:property [ sh:path k1:originalValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ] ;
+ sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class prov:Entity ] .
+
+@prefix k3: <urn:kg-urban-002:k3:> .
+k3:TopicDecisionShape a sh:NodeShape ; sh:targetClass k1:TopicCandidate ; sh:property [ sh:path k3:retrievalDecision ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "title_supported_retrieval" "candidate_only" ) ] .
+k3:PeriodSignalShape a sh:NodeShape ; sh:targetClass k3:TitlePeriodSignal ; sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:ReconciledRecord ] ; sh:property [ sh:path k3:matchedText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ; sh:property [ sh:path k3:signalKind ; sh:minCount 1 ; sh:maxCount 1 ] .
+k3:PlaceSignalShape a sh:NodeShape ; sh:targetClass k3:TitlePlaceSignal ; sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:ReconciledRecord ] ; sh:property [ sh:path k3:scopeCue ; sh:minCount 1 ; sh:maxCount 1 ] .

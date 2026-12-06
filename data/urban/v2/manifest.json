@@ -1,0 +1,77 @@
+{
+  "id": "KG-URBAN-002",
+  "version": "2.0-rc1",
+  "status": "approved_for_website_publication",
+  "date": "2026-12-06",
+  "counts": {
+    "bibliography": 733,
+    "sources": 98,
+    "topics": 26,
+    "rdf_triples": 82647,
+    "legacy_triples_preserved": 43947,
+    "title_supported_topics": 46,
+    "other_candidate_topics": 334
+  },
+  "base_version": "KG-URBAN-001 v1.0-rc1",
+  "formal_shacl": "deferred_with_author_approval",
+  "license_policy": "CC_BY_4_0_original_processing_only_existing_policy_unchanged",
+  "dataverse_release": false,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4321,
+      "sha256": "fad9dd8e996cb24b572e7926ffa1e98d6ea13cede437cff6bc7d2dd8ab760a1d"
+    },
+    {
+      "path": "bibliography.csv",
+      "bytes": 302344,
+      "sha256": "f30249093913b2990114180facc43b17eb852debf617d546353495775d24cb00"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10613,
+      "sha256": "ef0b580561f251799b9af4a885c9899271e1f0cce43c638a3e1e57539f4fb424"
+    },
+    {
+      "path": "search.js",
+      "bytes": 6099,
+      "sha256": "20b8b2c0d27d4f9487a5552f9a118671d9c455f32eaa32811ca3d174c9c1bff0"
+    },
+    {
+      "path": "search_index.json",
+      "bytes": 1122250,
+      "sha256": "f080780a7712115015cfe86e637550430d7e89afce3b591cc26830cc3f4a91d2"
+    },
+    {
+      "path": "shapes.ttl",
+      "bytes": 3422,
+      "sha256": "cfd573aadafc4b688c7c655db4a5fcaf245eeacb38d70af9ba125e689316cab3"
+    },
+    {
+      "path": "sources.csv",
+      "bytes": 38050,
+      "sha256": "8d528a7b632cb59f65927942be92eaf20ccf42a98e5e158ca763c580d931d284"
+    },
+    {
+      "path": "style.css",
+      "bytes": 3662,
+      "sha256": "86a1ec9a881baf1088db39b2ae3e4b09c0605da1ce68cbf9f2c6a7465f926d2e"
+    },
+    {
+      "path": "topics.json",
+      "bytes": 2535,
+      "sha256": "83adef077dfe43d24d890bcf569f8fe216c6a7872da7e4f293e60e76de8191aa"
+    },
+    {
+      "path": "urban-knowledge-graph.jsonld",
+      "bytes": 11972944,
+      "sha256": "7c6fdea26faaf49b9dafb6e3d108337ade4dba6b9c8de4ea29696bd0060396f4"
+    },
+    {
+      "path": "urban-knowledge-graph.ttl",
+      "bytes": 4986599,
+      "sha256": "271b5c2a7e3947337cacc3a747176f2e635f8a1bc284852e5ddbcd35df5d1ad9"
+    }
+  ],
+  "public_scope_approved": true
+}
