@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Integrity manifest for the machine-readable data exports",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "algorithm": "SHA-256",
   "files": [
     {
@@ -48,9 +48,9 @@
       "path": "data/knowledge-graph.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 458644,
-      "sha256": "d2bba36e0f0f4f01af657b27f5d7b78c2ba351dcba78946d910f2301931f00ac",
-      "recordCount": 336
+      "byteSize": 459873,
+      "sha256": "3345b16ee0bc38b6520cfb2727c7c07b6b245033833386ce7c4d08bf4857a7cc",
+      "recordCount": 337
     }
   ]
 }
