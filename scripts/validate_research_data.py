@@ -91,6 +91,52 @@ def validate_documentation():
     check(len(bib)>=6 and len(bib)==len(set(bib)),'citation: missing or duplicate BibTeX keys')
     print('Documentation: catalogue, dataset identity, distribution coverage, anchors and BibTeX keys checked')
 
+def validate_urban_v2():
+    u = DATA/'urban/v2'
+    if not u.exists():
+        return
+    m = read_json(u/'manifest.json')
+    expected = {'README.md','bibliography.csv','index.html','search.js','search_index.json','shapes.ttl','sources.csv','style.css','topics.json','urban-knowledge-graph.jsonld','urban-knowledge-graph.ttl'}
+    n = manifest_files(u, m, expected)
+    check({p.name for p in u.iterdir() if p.is_file()} == expected | {'manifest.json'}, 'urban v2: unexpected physical inventory')
+    b = rows(u/'bibliography.csv',';'); src = rows(u/'sources.csv',';')
+    bi = keys(b,'id','urban v2 bibliography'); si = keys(src,'id','urban v2 sources')
+    check(not (bi & si), 'urban v2: overlapping record IDs')
+    check(len(b)==m['counts']['bibliography'] and len(src)==m['counts']['sources'], 'urban v2: record counts mismatch')
+    idx = read_json(u/'search_index.json'); records = idx['records']; ids = keys(records,'id','urban v2 search index')
+    check(ids==bi|si, 'urban v2: index coverage mismatch')
+    check(idx['version']==m['version'], 'urban v2: index version mismatch')
+    topics = read_json(u/'topics.json'); check(len(topics)==m['counts']['topics'], 'urban v2: topic count mismatch')
+    by_id = {r['id']:r for r in b+src}
+    for r in records:
+        if r['id'] not in by_id: continue
+        rr = by_id[r['id']]
+        for f in ('iri','citation','verification','layer'):
+            check(r[f]==rr[f], f"urban v2: index {f} mismatch {r['id']}")
+        check(r['layer']==('bibliography' if r['id'] in bi else 'source'), f"urban v2: incorrect layer {r['id']}")
+        check(r['verification'] in {'V1','V2','V3','V4','V5'}, f"urban v2: invalid verification {r['id']}")
+        check(set(r['legacy_primary_topics']) <= topics.keys(), f"urban v2: unknown legacy topic {r['id']}")
+        for field in ('title_supported_topics','other_candidate_topics'):
+            for t in r[field]:
+                check(isinstance(t,str) and t in topics, f"urban v2: unknown candidate topic {r['id']}")
+    url = 'https://milos-timotijevic.github.io/data/urban/v2/'
+    page = DocumentParser(); html = (u/'index.html').read_text(encoding='utf-8'); page.feed(html)
+    ds = json.loads(page.blocks[0]); check('dataset' in page.ids and ds.get('@id')==url+'#dataset' and ds.get('version')==m['version'], 'urban v2: dataset identity/version/anchor mismatch')
+    check(ds.get('subjectOf',{}).get('url')==url+'manifest.json', 'urban v2: manifest link missing')
+    check({d['contentUrl'] for d in ds['distribution']}=={url+p for p in ('bibliography.csv','sources.csv','urban-knowledge-graph.jsonld','urban-knowledge-graph.ttl','search_index.json','topics.json')}, 'urban v2: distribution inventory mismatch')
+    if m['status']=='release_candidate_blocked':
+        check('noindex' in html, 'urban v2: blocked candidate must not be indexed')
+        check(url not in (ROOT/'sitemap.xml').read_text(encoding='utf-8') and url not in (ROOT/'llms.txt').read_text(encoding='utf-8'), 'urban v2: blocked candidate advertised in public discovery files')
+    elif m['status']=='approved_for_website_publication':
+        check(m.get('public_scope_approved') is True, 'urban v2: missing public scope approval')
+        check(m.get('formal_shacl')=='deferred_with_author_approval', 'urban v2: incorrect SHACL status')
+        check(idx.get('status')==m['status'], 'urban v2: index release status mismatch')
+        check(not re.search(r'<meta[^>]+(?:noindex|nofollow)', html, re.I), 'urban v2: approved release blocked by robots meta')
+        check(url in (ROOT/'sitemap.xml').read_text(encoding='utf-8') and url in (ROOT/'llms.txt').read_text(encoding='utf-8'), 'urban v2: approved release missing discovery entry')
+    else:
+        check(False, 'urban v2: unknown release status')
+    print(f'Urban v2: {n} manifest files; {len(b)} bibliography + {len(src)} sources; {len(records)} index records checked')
+
 def main():
     pubs = keys(rows(DATA/'publications.csv'), 'id', 'publications')
     e = DATA/'entities'; em = read_json(e/'entity-manifest.json')
@@ -167,6 +213,7 @@ def main():
         check(r['chapter'] in chapters, f"heritage unresolved chapter: {r['chapter']}")
     print(f'Heritage module: {gn} manifest files; six CSV registers checked')
     validate_documentation()
+    validate_urban_v2()
     for error in errors: print('ERROR:',error)
     print(f'Research-data validation: {len(errors)} error(s)')
     return bool(errors)
