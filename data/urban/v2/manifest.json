@@ -29,13 +29,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 10613,
-      "sha256": "ef0b580561f251799b9af4a885c9899271e1f0cce43c638a3e1e57539f4fb424"
+      "bytes": 21769,
+      "sha256": "78c9cc3f8166cfaadf5ddb1f826b609c988875cc4fef4f3774f7a51dd8435bbd"
     },
     {
       "path": "search.js",
-      "bytes": 6099,
-      "sha256": "20b8b2c0d27d4f9487a5552f9a118671d9c455f32eaa32811ca3d174c9c1bff0"
+      "bytes": 6358,
+      "sha256": "730a7ed08eaa07fe3125145b010f1483a8e35530501d5da89307bfa5139cf046"
     },
     {
       "path": "search_index.json",
