@@ -97,6 +97,9 @@ def validate_urban_v2():
         return
     m = read_json(u/'manifest.json')
     expected = {'README.md','bibliography.csv','index.html','search.js','search_index.json','shapes.ttl','sources.csv','style.css','topics.json','urban-knowledge-graph.jsonld','urban-knowledge-graph.ttl'}
+    has_series = m.get('version') == '2.0-rc4' or 'separate_series_records' in m['counts']
+    if has_series:
+        expected.add('series_audit.csv')
     n = manifest_files(u, m, expected)
     check({p.name for p in u.iterdir() if p.is_file()} == expected | {'manifest.json'}, 'urban v2: unexpected physical inventory')
     b = rows(u/'bibliography.csv',';'); src = rows(u/'sources.csv',';')
@@ -105,6 +108,15 @@ def validate_urban_v2():
     check(len(b)==m['counts']['bibliography'] and len(src)==m['counts']['sources'], 'urban v2: record counts mismatch')
     idx = read_json(u/'search_index.json'); records = idx['records']; ids = keys(records,'id','urban v2 search index')
     check(ids==bi|si, 'urban v2: index coverage mismatch')
+    if has_series:
+        series = rows(u/'series_audit.csv',';')
+        series_ids = keys(series,'id','urban v2 series')
+        series_iris = keys(series,'iri','urban v2 series')
+        check(len(series)==m['counts'].get('separate_series_records'), 'urban v2: series count mismatch')
+        check(not (series_ids & ids), 'urban v2: series IDs overlap active records')
+        check(not (series_iris & {r['iri'] for r in records}), 'urban v2: series IRIs overlap active records')
+        check(all(r['status']=='separate_series_description_not_counted_as_issue' for r in series), 'urban v2: incorrect series status')
+        check(len(records)==m['counts'].get('records'), 'urban v2: active record count mismatch')
     check(idx['version']==m['version'], 'urban v2: index version mismatch')
     topics = read_json(u/'topics.json'); check(len(topics)==m['counts']['topics'], 'urban v2: topic count mismatch')
     by_id = {r['id']:r for r in b+src}
@@ -123,7 +135,11 @@ def validate_urban_v2():
     page = DocumentParser(); html = (u/'index.html').read_text(encoding='utf-8'); page.feed(html)
     ds = json.loads(page.blocks[0]); check('dataset' in page.ids and ds.get('@id')==url+'#dataset' and ds.get('version')==m['version'], 'urban v2: dataset identity/version/anchor mismatch')
     check(ds.get('subjectOf',{}).get('url')==url+'manifest.json', 'urban v2: manifest link missing')
-    check({d['contentUrl'] for d in ds['distribution']}=={url+p for p in ('bibliography.csv','sources.csv','urban-knowledge-graph.jsonld','urban-knowledge-graph.ttl','search_index.json','topics.json')}, 'urban v2: distribution inventory mismatch')
+    distributions = {'bibliography.csv','sources.csv','urban-knowledge-graph.jsonld','urban-knowledge-graph.ttl','search_index.json','topics.json'}
+    if has_series:
+        distributions.add('series_audit.csv')
+    actual = [d['contentUrl'] for d in ds['distribution']]
+    check(set(actual)=={url+p for p in distributions} and len(actual)==len(distributions), 'urban v2: distribution inventory mismatch')
     if m['status']=='release_candidate_blocked':
         check('noindex' in html, 'urban v2: blocked candidate must not be indexed')
         check(url not in (ROOT/'sitemap.xml').read_text(encoding='utf-8') and url not in (ROOT/'llms.txt').read_text(encoding='utf-8'), 'urban v2: blocked candidate advertised in public discovery files')
