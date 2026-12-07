@@ -118,13 +118,13 @@
     },
     {
       "path": "urban-knowledge-graph.jsonld",
-      "bytes": 49059308,
-      "sha256": "38ad89025fa6cf489e5b90f462e9c0904ac19ac74d20e8ccfc5b99a7caf9a20a"
+      "bytes": 23496834,
+      "sha256": "8735daa14d302f35c05052b567607d3ca63bde5d54b9d61a5b698489b7a0b371"
     },
     {
       "path": "urban-knowledge-graph.ttl",
-      "bytes": 25267916,
-      "sha256": "50e61df0a451be44e2a73b597fad25a2411cb400c9b456ee3f20b59657340c58"
+      "bytes": 23943058,
+      "sha256": "4d5abc2a95cf0e9961db0a45eb33db7fe995f6ee9f9039f01f2c2ba573006700"
     }
   ],
   "validation_shapes_revision": "G_corrected_publication_place_constraint",
