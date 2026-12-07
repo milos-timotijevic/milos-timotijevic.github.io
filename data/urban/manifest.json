@@ -23,8 +23,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 18880,
-      "sha256": "f0280a4a334641a9d8078f74e5892203b96b48853be30c370263183a6620ffc3"
+      "bytes": 42561,
+      "sha256": "2cfeb4568c384ea03e44ad495b8884b484dd27dda6cba6a0f6251b30f6d365d5"
     },
     {
       "path": "predicate_dictionary.csv",

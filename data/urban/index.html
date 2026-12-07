@@ -5,10 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Историографија социјалистичких градова — истраживачки модул</title>
-<meta content="Библиографско-тематски граф знања о историографији социјалистичких градова: библиографија, тематске одреднице, подаци о пореклу исказа и датотеке за претраживање и преузимање." name="description"/>
+<meta content="Граф знања о историографији социјалистичких градова: литература, објављени историјски извори, тематске одреднице, претрага и подаци за научна истраживања." name="description"/>
 <link href="https://milos-timotijevic.github.io/data/urban/" rel="canonical"/>
 <style>
 *{box-sizing:border-box}html{background:#fff}body{max-width:980px;margin:0 auto;padding:2.5rem 1.5rem;color:#172c3a;font:17px/1.6 Georgia,"Times New Roman",serif}a{color:#164b71;text-decoration:underline;text-underline-offset:.15em}a:focus-visible{outline:2px solid #164b71;outline-offset:3px}.skip-link{position:absolute;left:1rem;top:-8rem;background:#fff;padding:.6rem;border:2px solid #164b71}.skip-link:focus{top:1rem}h1,h2{line-height:1.25}h1{font-size:2rem;margin-bottom:.3rem}h2{font-size:1.35rem;border-bottom:1px solid #d8e0e5;padding-bottom:.3rem}nav{border-bottom:1px solid #d8e0e5;padding-bottom:.8rem}.note{background:#f1f5f7;border-left:4px solid #668796;padding:.8rem 1rem}.muted{color:#425866;font-size:.95rem}.files{overflow-wrap:anywhere}footer{border-top:1px solid #d8e0e5;margin-top:2rem;padding-top:.6rem}@media(max-width:600px){body{padding:1.4rem 1rem;font-size:16px}h1{font-size:1.65rem}}
+
+details{margin:1rem 0;padding:.55rem .8rem;border:1px solid #d8e0e5;border-radius:3px}summary{cursor:pointer;color:#164b71;font-weight:bold}summary:focus-visible{outline:2px solid #164b71;outline-offset:3px}details[open] summary{margin-bottom:.6rem}dl dt{font-weight:bold;margin-top:.65rem}dl dd{margin:0 0 .65rem 1rem}blockquote{margin:.8rem 0;padding:.2rem 1rem;border-left:3px solid #d8e0e5}.files li{margin:.25rem 0}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;list-style:none;padding:0;margin:1rem 0}.metrics li{border:1px solid #d8e0e5;border-radius:3px;padding:.65rem .8rem;overflow-wrap:anywhere}.metrics strong{display:block;font-size:1.8rem;line-height:1.2;color:#172c3a}.metrics span{display:block}.metrics span[lang]{font-size:.9rem;color:#425866}@media(max-width:520px){.metrics{grid-template-columns:1fr;gap:.5rem}.metrics li{padding:.5rem .8rem}.metrics strong{font-size:1.5rem}}
 </style>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -19,13 +22,22 @@
       "url": "https://milos-timotijevic.github.io/data/urban/",
       "name": "Историографија социјалистичких градова",
       "alternateName": "Historiography of Socialist Cities",
-      "dateModified": "2026-12-06",
-      "mainEntity": {
-        "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
-      },
+      "dateModified": "2026-12-07",
+      "mainEntity": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        }
+      ],
       "about": {
         "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset"
-      }
+      },
+      "inLanguage": [
+        "sr-Cyrl",
+        "en-GB"
+      ]
     },
     {
       "@type": "Dataset",
@@ -107,6 +119,66 @@
         "url": "https://milos-timotijevic.github.io/data/urban/manifest.json",
         "name": "Integrity manifest"
       }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset",
+      "name": "Historiography of Socialist Cities — expanded edition (KG-URBAN-002)",
+      "alternateName": "Историографија социјалистичких градова — проширено издање (KG-URBAN-002)",
+      "version": "2.0-rc1",
+      "description": "Expanded bibliography and published sources, with separate legacy and candidate thematic classifications. Approved for website publication; formal SHACL validation deferred with author approval. CC BY 4.0 applies only to original processing within the author’s rights; third-party terms remain applicable.",
+      "url": "https://milos-timotijevic.github.io/data/urban/v2/",
+      "isBasedOn": {
+        "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/bibliography.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/sources.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.jsonld",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.ttl",
+          "encodingFormat": "text/turtle"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/search_index.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://milos-timotijevic.github.io/data/urban/v2/topics.json",
+          "encodingFormat": "application/json"
+        }
+      ],
+      "includedInDataCatalog": {
+        "@id": "https://milos-timotijevic.github.io/data/#catalog"
+      },
+      "subjectOf": {
+        "@type": "DigitalDocument",
+        "url": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json",
+        "name": "Integrity manifest"
+      },
+      "identifier": "KG-URBAN-002",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://milos-timotijevic.github.io/#person",
+        "name": "Miloš Timotijević",
+        "sameAs": "https://orcid.org/0000-0002-0457-6125"
+      },
+      "isAccessibleForFree": true
     }
   ]
 }</script></head>
@@ -115,46 +187,144 @@
 <nav aria-label="Навигација"><a href="/">Главна страна / <span lang="en-GB">Home</span></a> · <a href="/data/">Подаци / <span lang="en-GB">Data</span></a> · <a href="/knowledge-graph/">Граф знања / <span lang="en-GB">Knowledge Graph</span></a></nav>
 <main id="main-content">
 <header>
-<p class="muted">KG-URBAN-001 / KG-URBAN-002 · <strong>Истраживачки модул / <span lang="en-GB">Research module</span></strong></p>
+<p class="muted">KG-URBAN-001 / KG-URBAN-002 · <strong>Истраживачка целина / <span lang="en-GB">Research module</span></strong></p>
 <h1 id="dataset">Историографија социјалистичких градова</h1>
 <p class="muted" lang="en-GB">Historiography of Socialist Cities</p>
 </header>
-<p>Скуп података настао је у оквиру истраживања историографије социјалистичких градова, са тежиштем на процесима индустријализације, урбанизације, модернизације и друштвених промена у Србији и Југославији, уз уважавање ширег источноевропског и међународног контекста.</p>
-<p>Циљ истраживања је систематизација научне литературе из различитих дисциплина, повезивање публикација са истраживачким темама, сагледавање досадашњих праваца истраживања и уочавање недовољно проучених проблема. Укључивање структурираних података у граф знања омогућава сложеније претраживање, упоредне анализе и откривање веза између различитих области научног истраживања.</p>
-<p>Прво издање обухвата 343 библиографска записа, 26 тематских одредница и 1.870 библиографско-тематских исказа. Корпус је замишљен као отворен истраживачки ресурс који ће се допуњавати новом литературом, проширивањем тематског оквира и повезивањем са другим целинама графа знања.</p>
-<p lang="en-GB">This dataset was developed as part of a study of the historiography of socialist cities, focusing on industrialisation, urbanisation, modernisation and social change in Serbia and Yugoslavia within a broader Eastern European and international context.</p>
-<p lang="en-GB">The research aims to organise scholarly literature across different disciplines, connect publications with research themes, examine existing historiographical trends and identify understudied problems. Incorporating structured data into a knowledge graph enables more complex searches, comparative analyses and the identification of connections between different fields of scholarly research.</p>
-<p lang="en-GB">The first edition comprises 343 bibliographic records, 26 thematic categories and 1,870 bibliographic and thematic statements. The corpus is conceived as an open research resource to be developed through the inclusion of additional literature, the expansion of its thematic framework and connections with other components of the knowledge graph.</p>
-<section aria-labelledby="edition-navigation"><h2 id="edition-navigation">Развој истраживачког корпуса / <span lang="en-GB">Development of the research corpus</span></h2>
-<p>Проширено издање (KG-URBAN-002, 2.0-rc1) обухвата 733 библиографска записа (390 више него у првом издању), 98 засебних записа о објављеним изворима и 26 тематских области. Граф садржи 82.647 RDF тројки, укључујући 43.947 тројки првог издања. Број тројки није број историјских исказа.</p>
-<p lang="en-GB">The expanded edition (KG-URBAN-002, 2.0-rc1) contains 733 bibliographic records (390 more than the first edition), 98 separate published-source records and 26 themes. Its 82,647 RDF triples include the 43,947 triples of the first edition. Triple counts are not counts of historical assertions.</p>
-<div class="note"><p><strong>Претраживање литературе и извора / <span lang="en-GB">Search literature and sources</span></strong></p><p>Претраживач проширеног корпуса омогућава претрагу по библиографском тексту, идентификатору и филтерима. Тематски кандидати могу се укључити посебно; географски и временски сигнали из наслова нису доказ историјског обухвата.</p><p lang="en-GB">The expanded corpus can be searched by bibliographic text, record ID and filters. Candidate topics are optional; title-derived geographic and temporal signals are not evidence of historical scope.</p><p><strong><a href="v2/">Отвори претраживач корпуса / <span lang="en-GB">Open corpus search</span></a></strong></p><p class="muted">Проширено издање доступно за претраживање и преузимање. / <span lang="en-GB">Expanded edition available for search and download.</span></p></div></section>
-<h2>Обим и начин употребе / <span lang="en-GB">Scope and use</span></h2><p>Основни JSON-LD и TTL извоз документују квалификоване исказе, док је изведени индекс намењен проналажењу библиографских веза. Индекс није независан корпус историјских тврдњи. За сложене RDF упите потребно је преузети датотеке и користити одговарајуће спољне алате; модул не пружа SPARQL сервис.</p><p lang="en-GB">The primary JSON-LD and TTL exports document qualified statements; the derived index facilitates discovery of bibliographic links. The index is not an independent corpus of historical claims. Complex RDF queries require downloaded files and appropriate external tools; the module does not provide a SPARQL service.</p>
-<p>Основни граф чува податке о пореклу и статусу провере исказа. Засебни индекс служи претраживању. Библиографске одреднице не представљају саме по себи историјске чињенице нити потврђене идентитете личности, установа и места. Овај скуп није део персоналне библиографије аутора и није укључен у збир ентитета и релација матичног графа.</p>
-<p lang="en-GB">The main graph preserves the provenance and verification status of statements; a separate derived index supports search. Bibliographic labels do not establish historical facts or confirmed identities. The corpus is distinct from the author’s personal bibliography and the entity and relation counts of the parent graph.</p>
-<div class="note"><p><strong>Статус првог издања (KG-URBAN-001):</strong> Програмске контроле интегритета су извршене; формална SHACL валидација одложена је уз одобрење аутора. За проширено издање (KG-URBAN-002) јавно објављивање је одобрено, а формална SHACL валидација одложена уз одобрење аутора. Ниједно издање овог модула није ново издање скупа података у Harvard Dataverse.</p><p lang="en-GB"><strong>First edition status (KG-URBAN-001):</strong> Programmatic integrity checks have been performed; formal SHACL validation was deferred with the author's approval. The expanded edition (KG-URBAN-002) is approved for website publication; formal SHACL validation is deferred with author approval. Neither edition of this module is a new Harvard Dataverse dataset release.</p></div>
+<p>Граф знања настао је у оквиру истраживања историографије социјалистичких градова, са тежиштем на индустријализацији, урбанизацији, модернизацији и друштвеним променама у Србији и Југославији, у ширем источноевропском и међународном контексту.</p>
+<p>Циљ истраживања је прикупљање и систематизација научне литературе из различитих дисциплина, сагледавање досадашњих истраживања и уочавање недовољно проучених проблема. Повезивање библиографских података и записа о објављеним изворима са тематским одредницама олакшава проналажење грађе и пружа основу за упоредна истраживања.</p>
+<p>Истраживачка целина доступна је свим заинтересованим корисницима и допуњаваће се новом литературом, изворима и везама са другим истраживачким целинама.</p>
+<p lang="en-GB">The knowledge graph grew out of research into the historiography of socialist cities. It focuses on industrialisation, urbanisation, modernisation and social change in Serbia and Yugoslavia within a broader Eastern European and international context.</p>
+<p lang="en-GB">The research brings together scholarly literature from different disciplines to review existing scholarship and identify understudied questions. Linking bibliographic and published-source records to research topics helps users find relevant material and provides a basis for comparative research.</p>
+<p lang="en-GB">The research module is open to all interested users and will be developed further by adding literature, sources and links to other research modules.</p>
+<section aria-labelledby="edition-navigation">
+<h2 id="edition-navigation">Обим и развој истраживачке целине / <span lang="en-GB">Scope and development of the research module</span></h2>
+<p><strong>Проширено издање / <span lang="en-GB">Expanded edition</span></strong> — KG-URBAN-002, верзија / <span lang="en-GB">version</span> 2.0-rc1.</p>
+<ul class="metrics" aria-label="Обим проширеног издања">
+<li><strong>733</strong><span>Библиографске јединице</span><span lang="en-GB">Bibliographic records</span></li>
+<li><strong>98</strong><span>Записа о објављеним изворима</span><span lang="en-GB">Published-source records</span></li>
+<li><strong>26</strong><span>Тематских области</span><span lang="en-GB">Research topics</span></li>
+</ul>
+<p>У односу на прво издање додато је 390 библиографских јединица. Део нових тематских веза још није проверен. Оба издања доступна су за преузимање и даљу научну обраду.</p>
+<p lang="en-GB">The expanded edition adds 390 bibliographic records. Some proposed thematic links have yet to be verified. Both editions are available for download and further research.</p>
+<div class="note">
+<h2>Претрага литературе и извора / <span lang="en-GB">Search literature and sources</span></h2>
+<p>Литературу и изворе можете претраживати непосредно на сајту, без инсталирања посебних програма. Довољан је интернет прегледач на рачунару, таблету или телефону, са омогућеним извршавањем скрипти (JavaScript).</p>
+<p>Упишите име аутора, наслов публикације, назив града или другу реч из библиографског навода. За претрагу тачног израза користите наводнике. Литературу можете издвојити и према тематским областима. Напредна претрага омогућава избор географских и временских одредница, начина тематског разврставања литературе и степена проверености библиографских података. Предложене тематске везе које нису поткрепљене насловом могу се посебно укључити у претрагу.</p>
+<p lang="en-GB">Search directly on the website using a browser with JavaScript enabled on a computer, tablet or phone. No additional software is needed. Enter an author's name, a publication title, a city name or another word from a bibliographic citation. Use quotation marks to search for an exact phrase. Filter by topic, or use the advanced search to select geographic and chronological labels, the basis for thematic classification or the level of bibliographic verification. Candidate thematic links not supported by titles can be included separately.</p>
+<p><strong><a href="v2/">Претражите литературу и изворе / <span lang="en-GB">Search literature and sources</span></a></strong></p>
+</div>
+</section>
+<section aria-labelledby="use-heading">
+<h2 id="use-heading">Како користити податке / <span lang="en-GB">How to use the data</span></h2>
+<p>За проналажење литературе довољан је претраживач на сајту. За сопствене прегледе, сортирање и поређење података преузмите <a href="v2/bibliography.csv">библиографију</a> или <a href="v2/sources.csv">списак објављених извора</a>. Датотеке са табеларним подацима (CSV) можете отворити у програмима као што су Excel и LibreOffice Calc.</p>
+<p lang="en-GB">Use the website search to find literature. For your own searches, sorting and comparisons, download the <a href="v2/bibliography.csv">bibliography</a> or the <a href="v2/sources.csv">list of published sources</a>. These tabular data files (CSV) can be opened in spreadsheet applications such as Excel and LibreOffice Calc.</p>
+<h3>Истраживање уз помоћ вештачке интелигенције / <span lang="en-GB">Research with artificial intelligence</span></h3>
+<p>Библиографија и други подаци могу се користити у програмима вештачке интелигенције, као што су <a href="https://chatgpt.com/">ChatGPT</a>, <a href="https://claude.ai/">Claude</a> и <a href="https://gemini.google.com/">Gemini</a>, ако кориснички налог омогућава рад са датотекама. Није потребно познавати програмирање. Можете користити веб-верзију програма.</p>
+<p>Преузмите библиографију или списак извора, приложите датотеку приликом започињања разговора са програмом и поставите питање. За анализу тематских, географских и временских одредница можете приложити и <a href="v2/search_index.json">индекс претраге</a> и <a href="v2/topics.json">речник тематских области</a>.</p>
+<p>Примери истраживачких питања:</p>
+<blockquote><p>Која литература из приложене библиографије може бити корисна за проучавање историје Чачка после 1945. године?</p><p>Издвој литературу о индустријализацији градова централне Србије у доба социјализма.</p><p>Које публикације из приложених података могу послужити за поређење урбанизације Југославије и других источноевропских земаља?</p><p>На основу приложене библиографије и индекса претраге упореди тематску заступљеност литературе о Србији и другим источноевропским земљама. Раздвоји наслеђене тематске одреднице, везе поткрепљене насловом и остале предложене везе. Наведи критеријуме разврставања, број записа и библиографске наводе. Не изводи закључке о целокупној историографији само на основу приложеног корпуса.</p></blockquote>
+<p>Затражите да програм наведе потпуне библиографске податке и ознаке записа, да наведе степен библиографске проверености и разликује основе тематског разврставања и да не додаје публикације којих нема у приложеним датотекама.</p>
+<p>Програму можете проследити и адресу ове странице, али приступ сајту не значи да је програм прочитао све датотеке графа знања. Поузданије је приложити потребне датотеке. Проверите добијене одговоре: граф садржи библиографске податке, а не пуне текстове наведених публикација.</p>
+<p lang="en-GB">You can use the bibliography and other data with AI applications such as ChatGPT, Claude and Gemini if your account supports file uploads. No programming is required; you can use the web version. Download the bibliography or source list, attach it to a new conversation and ask a question. For thematic, geographic and chronological analysis, you can also attach the search index and the topic dictionary.</p>
+<p lang="en-GB">Examples: Which works in the attached bibliography are relevant to the history of Čačak after 1945? Find literature on industrialisation in the cities of central Serbia during socialism. Which publications could help compare urbanisation in Yugoslavia with that of other Eastern European countries?</p>
+<p lang="en-GB">For a more detailed analysis: Using the attached bibliography and search index, compare the distribution of research topics in literature on Serbia and other Eastern European countries. Distinguish legacy classifications, title-supported links and other proposed links. State the classification criteria, record counts and bibliographic citations. Do not draw conclusions about the entire historiography from this corpus alone.</p>
+<p lang="en-GB">Ask for full bibliographic citations and record identifiers, the level of bibliographic verification and the basis for thematic classification, and no publications outside the attached files. You may also provide the address of this page, but web access does not guarantee that the application has read the graph files. Attaching the relevant files is more reliable. Check the answers against the data: the graph contains bibliographic records, not the full texts of the publications.</p>
+</section>
+<section aria-labelledby="method-heading">
+<h2 id="method-heading">Методологија и ограничења / <span lang="en-GB">Methodology and limitations</span></h2>
+<p>Граф знања садржи библиографске податке, тематске одреднице и њихове међусобне везе, као и податке о пореклу и степену проверености исказа. За лакше проналажење литературе и извора израђен је посебан индекс претраге.</p>
+<p>Треба разликовати тематске одреднице преузете из првог издања, нове везе поткрепљене насловом и остале предложене тематске везе. Ни поткрепљеност насловом не замењује увид у саму публикацију. Географске и временске одреднице издвојене из наслова публикација не морају у потпуности одговарати предмету истраживања. Назив места у библиографском наводу може означавати и место издања. Ако претрага не да резултат, то не значи да о датој теми нема научне литературе.</p>
+<p>Библиографске одреднице и њихове везе саме по себи не доказују историјске чињенице. Помињање личности, установе или места у библиографском наводу не подразумева њихову поуздану идентификацију.</p>
+<p>Библиографски записи имају различит степен проверености, од непосредног увида до преузимања библиографског навода. Ознаке проверености (V1–V5) наслеђене су из претходне библиографске обраде и не представљају нову независну проверу. Записи о објављеним изворима имају ознаку V5. Значење ознака објашњено је у документацији претраживача.</p>
+<p>Ова литература и извори чине засебну истраживачку целину. Нису део личне библиографије аутора нити су урачунати у укупан број ентитета и веза основног графа знања.</p>
+<p lang="en-GB">The graph contains bibliographic records, thematic classifications and links, together with information on provenance and verification. A separate derived search index helps users discover literature and sources. Distinguish thematic classifications inherited from the first edition, new title-supported links and other proposed thematic links. Support from a title does not replace consultation of the publication itself. Geographic and chronological labels derived from titles need not reflect a work's actual subject; a place name in a citation may be a place of publication. No search results do not establish a gap in scholarship.</p>
+<p lang="en-GB">Bibliographic labels and links do not by themselves establish historical facts or confirmed identities of people, institutions and places.</p>
+<p lang="en-GB">Bibliographic records have different levels of verification, ranging from direct consultation to citations taken from other sources. Verification labels (V1–V5) are inherited from earlier bibliographic processing and do not represent a new independent verification. Published-source records are labelled V5. The search documentation explains these labels.</p>
+<p lang="en-GB">This corpus is separate from the author's personal bibliography and is not included in the entity and relation counts of the parent graph.</p>
+<details>
+<summary>Рад са целокупним графом знања / <span lang="en-GB">Working with the full knowledge graph</span></summary>
+<p>За сложеније анализе подаци се могу преузети у форматима JSON-LD и Turtle. Оба формата представљају граф заснован на моделу повезаних података RDF (<i lang="en-GB">Resource Description Framework</i>). Граф је састављен од тројки: свака тројка садржи предмет описа (субјекат), својство или везу (предикат) и објекат, који може бити други ресурс или вредност. На пример: публикација — има аутора — одређена личност.</p>
+<p>Проширени граф садржи 82.647 RDF тројки, укључујући свих 43.947 тројки првог издања. То је број основних записа о подацима и везама у графу, а не број утврђених историјских чињеница.</p>
+<p>За постављање сложених упита над графом користи се језик SPARQL (<i lang="en-GB">SPARQL Protocol and RDF Query Language</i>). Потребан је одговарајући програм за обраду RDF података на сопственом рачунару или другом систему. На овом сајту нема мрежног сервиса за непосредно постављање SPARQL упита.</p>
+<p lang="en-GB">For advanced analysis, download the graph in JSON-LD or Turtle. Both formats represent an RDF graph (Resource Description Framework). An RDF triple consists of a subject, a predicate and an object, which can be another resource or a value. The expanded graph contains 82,647 triples, including all 43,947 triples of the first edition. These are not counts of historical facts. Complex queries can be made using SPARQL (SPARQL Protocol and RDF Query Language) with appropriate RDF software on the user's own computer or another system. The website does not provide a SPARQL endpoint.</p>
+</details>
+<details>
+<summary>Провера података и статус издања / <span lang="en-GB">Data validation and release status</span></summary>
+<p>За оба издања графа знања извршене су програмске провере исправности, целовитости и међусобне усаглашености података.</p>
+<p>За формалну проверу структуре графова знања заснованих на RDF моделу користи се стандард организације W3C, SHACL (<i lang="en-GB">Shapes Constraint Language</i>). Њиме се утврђује да ли подаци одговарају унапред утврђеним правилима, на пример да ли запис садржи обавезне податке и да ли су везе између ентитета правилно обликоване. Ова провера односи се на структуру података, а не на историјску тачност исказа.</p>
+<p>Правила за формалну проверу проширеног графа припремљена су и <a href="v2/shapes.ttl">доступна за преузимање</a>. Формална SHACL провера оба издања за сада није извршена.</p>
+<p>Оба издања објављена су на овом академском сајту као засебна истраживачка целина. Не представљају нова издања скупа података објављеног у репозиторијуму Harvard Dataverse.</p>
+<p lang="en-GB">Both editions have undergone programmatic checks for data integrity and consistency. SHACL (Shapes Constraint Language), a W3C standard, checks whether RDF data conform to defined structural constraints, such as required properties and permitted relationships. It does not establish the historical accuracy of statements. The validation rules for the expanded graph are available for download. Formal SHACL validation of either edition has not yet been performed. Neither edition is a new release of the dataset deposited in Harvard Dataverse.</p>
+<p class="muted"><a href="https://www.w3.org/TR/shacl/" lang="en-GB">SHACL — W3C</a></p>
+</details>
+<details>
+<summary>Објашњење стручних појмова и скраћеница / <span lang="en-GB">Glossary of terms and abbreviations</span></summary>
+<dl>
+<dt>Граф знања / <span lang="en-GB">Knowledge graph</span></dt><dd>Начин организовања података који повезује публикације, личности, установе, места, теме и друге предмете истраживања. <span lang="en-GB">A structured representation of resources and their relationships.</span></dd>
+<dt>Ентитет / <span lang="en-GB">Entity</span></dt><dd>Предмет представљен у графу, на пример публикација, личност, установа или место. <span lang="en-GB">An item represented in the graph.</span></dd>
+<dt>Метаподаци / <span lang="en-GB">Metadata</span></dt><dd>Подаци који описују друге податке, на пример име аутора, наслов и година издања публикације. <span lang="en-GB">Data describing other data.</span></dd>
+<dt>Порекло података / <span lang="en-GB">Provenance</span></dt><dd>Информације о извору податка и начину на који је утврђен или обрађен. <span lang="en-GB">Information about the origin and processing of data.</span></dd>
+<dt>RDF (<i lang="en-GB">Resource Description Framework</i>)</dt><dd>Стандардни модел за представљање података и њихових веза. <span lang="en-GB">A standard model for representing linked data.</span></dd>
+<dt>RDF тројка / <span lang="en-GB">RDF triple</span></dt><dd>Основна јединица RDF графа: предмет описа (субјекат), својство или веза (предикат) и објекат (ресурс или вредност). <span lang="en-GB">A subject, predicate and object.</span></dd>
+<dt>CSV (<i lang="en-GB">Comma-Separated Values</i>)</dt><dd>Текстуални формат за табеларне податке, са раздвојеним пољима. <span lang="en-GB">A delimited text format for tabular data.</span></dd>
+<dt>JSON (<i lang="en-GB">JavaScript Object Notation</i>)</dt><dd>Текстуални формат за чување и размену структурираних података. <span lang="en-GB">A text format for structured data exchange.</span></dd>
+<dt>JSON-LD (<i lang="en-GB">JavaScript Object Notation for Linked Data</i>)</dt><dd>Формат за представљање повезаних података у JSON запису. <span lang="en-GB">A JSON-based format for linked data.</span></dd>
+<dt>Turtle (<i lang="en-GB">Terse RDF Triple Language</i>; TTL)</dt><dd>Текстуални формат за записивање RDF графова; .ttl је уобичајена ознака датотеке. <span lang="en-GB">A textual RDF syntax, commonly using the .ttl extension.</span></dd>
+<dt>SPARQL (<i lang="en-GB">SPARQL Protocol and RDF Query Language</i>)</dt><dd>Језик за постављање упита над RDF графовима. <span lang="en-GB">A query language for RDF graphs.</span></dd>
+<dt>SHACL (<i lang="en-GB">Shapes Constraint Language</i>)</dt><dd>Стандард за проверу усаглашености структуре RDF података са утврђеним правилима. <span lang="en-GB">A standard for validating RDF data against constraints.</span></dd>
+<dt>IRI (<i lang="en-GB">Internationalized Resource Identifier</i>)</dt><dd>Ознака ресурса у графу; не мора водити до засебне веб-странице. <span lang="en-GB">A resource identifier, not necessarily a web page address.</span></dd>
+</dl>
+</details>
+</section>
 <h2>Лиценца и права / <span lang="en-GB">Licence and rights</span></h2>
-<p>Оригинална библиографска обрада, тематска класификација и структура података доступне су под лиценцом Creative Commons Attribution 4.0 International (CC BY 4.0), у обиму у којем аутор има право њиховог лиценцирања. Подаци преузети из других извора задржавају применљиве услове коришћења и права трећих лица. Лиценца не обухвата пуне текстове публикација, фотографије и илустрације трећих лица.</p>
+<p>Оригинална библиографска обрада, тематска класификација и структура података доступне су под лиценцом Creative Commons Attribution 4.0 International (CC BY 4.0), у границама права којима аутор располаже.</p>
+<p>За податке преузете из других извора важе одговарајући услови коришћења и права трећих лица. Ова лиценца не обухвата пуне текстове публикација, фотографије и илустрације трећих лица.</p>
 <p lang="en-GB">The original bibliographic processing, thematic classification and data structure are available under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence, to the extent that the author has the right to license them. Data obtained from other sources remain subject to applicable terms of use and third-party rights. The licence does not cover full texts of publications, photographs or illustrations belonging to third parties.</p>
 <p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 — Creative Commons</a></p>
-<h2>Датотеке проширеног издања / <span lang="en-GB">Expanded edition downloads</span></h2>
-<p>Верзија 2.0-rc1; формална SHACL провера одложена уз одобрење аутора. / <span lang="en-GB">Version 2.0-rc1; formal SHACL validation deferred with author approval.</span></p>
-<ul class="files"><li><a href="v2/bibliography.csv">bibliography.csv</a></li><li><a href="v2/sources.csv">sources.csv</a></li><li><a href="v2/urban-knowledge-graph.jsonld">urban-knowledge-graph.jsonld</a></li><li><a href="v2/urban-knowledge-graph.ttl">urban-knowledge-graph.ttl</a></li><li><a href="v2/search_index.json">search_index.json</a></li><li><a href="v2/topics.json">topics.json</a></li><li><a href="v2/README.md">README.md</a></li><li><a href="v2/manifest.json">manifest.json</a></li><li><a href="v2/shapes.ttl">shapes.ttl</a></li></ul>
-<h2>Датотеке првог издања / <span lang="en-GB">First edition downloads</span></h2><p>KG-URBAN-001, 1.0-rc1: 343 записа, 26 тема, 1.870 исказа. Све изворне адресе су очуване. / <span lang="en-GB">All original distribution URLs remain unchanged.</span></p>
+<h2>Преузимање података проширеног издања / <span lang="en-GB">Expanded edition downloads</span></h2>
+<p>KG-URBAN-002, верзија 2.0-rc1.</p>
 <ul class="files">
-<li><a href="urban-knowledge-graph.jsonld">urban-knowledge-graph.jsonld</a></li>
-<li><a href="urban-knowledge-graph.ttl">urban-knowledge-graph.ttl</a></li>
-<li><a href="urban-search-index.jsonld">urban-search-index.jsonld</a></li>
-<li><a href="urban-search-index.ttl">urban-search-index.ttl</a></li>
-<li><a href="urban_entities.csv">urban_entities.csv</a></li>
-<li><a href="urban_relations.csv">urban_relations.csv</a></li>
-<li><a href="theme_vocabulary.csv">theme_vocabulary.csv</a></li>
-<li><a href="predicate_dictionary.csv">predicate_dictionary.csv</a></li>
-<li><a href="bibliography.csv">bibliography.csv</a></li>
-<li><a href="README.md">README.md</a></li>
-<li><a href="manifest.json">manifest.json</a></li>
+<li><a href="v2/bibliography.csv">Библиографија / <span lang="en-GB">Bibliography</span> (CSV)</a></li>
+<li><a href="v2/sources.csv">Записи о објављеним историјским изворима / <span lang="en-GB">Records of published historical sources</span> (CSV)</a></li>
+<li><a href="v2/search_index.json">Подаци за претрагу и анализу, укључујући рад уз помоћ вештачке интелигенције / <span lang="en-GB">Search and analysis data, including AI-assisted use</span> (JSON)</a></li>
+<li><a href="v2/topics.json">Речник тематских области / <span lang="en-GB">Topic dictionary</span> (JSON)</a></li>
+<li><a href="v2/urban-knowledge-graph.jsonld">Целокупни граф знања — повезани подаци / <span lang="en-GB">Full knowledge graph — linked data</span> (JSON-LD)</a></li>
+<li><a href="v2/urban-knowledge-graph.ttl">Целокупни граф знања — текстуални RDF формат / <span lang="en-GB">Full knowledge graph — textual RDF format</span> (Turtle)</a></li>
+<li><a href="v2/README.md">Документација о скупу података / <span lang="en-GB">Dataset documentation</span> (README)</a></li>
+<li><a href="v2/manifest.json">Списак датотека и контролни подаци / <span lang="en-GB">Integrity manifest</span> (JSON)</a></li>
+<li><a href="v2/shapes.ttl">Правила за формалну проверу структуре графа / <span lang="en-GB">Validation shapes</span> (SHACL)</a></li>
 </ul>
-<h2>Документација и цитирање / Documentation and citation</h2><p><a href="../data-dictionary.html">Речник података / Data dictionary</a> · <a href="../../knowledge-graph/method.html">Методологија / Methodology</a> · <a href="../../citation/">Цитирање / Citation</a></p><p>Тимотијевић, Милош. <em>Историографија социјалистичких градова</em>. Верзија 1.0-rc1, KG-URBAN-001. https://milos-timotijevic.github.io/data/urban/. Приступљено: [датум].</p><p lang="en-GB">Timotijević, Miloš. <em>Historiography of Socialist Cities</em>. Version 1.0-rc1, KG-URBAN-001. Cite the dataset URL and access date; specify the distribution used.</p><p>За проширено издање: <a href="../../citation/#urban-v2-citation">посебан образац цитирања / <span lang="en-GB">Expanded edition citation</span></a>.</p></main>
-<footer><p>Последње ажурирање странице: 6. децембар 2026. / <span lang="en-GB">Page last updated: 6 December 2026.</span></p></footer>
+<details>
+<summary>Преузимање података првог издања / <span lang="en-GB">First edition downloads</span></summary>
+<p>KG-URBAN-001, верзија 1.0-rc1: 343 библиографске јединице, 26 тематских области и 1.870 библиографско-тематских исказа. Све првобитне адресе датотека остају доступне.</p>
+<p lang="en-GB">343 bibliographic records, 26 research topics and 1,870 bibliographic and thematic statements. All original distribution URLs remain available.</p>
+<ul class="files">
+<li><a href="urban-knowledge-graph.jsonld">Граф знања / <span lang="en-GB">Knowledge graph</span> (JSON-LD)</a></li>
+<li><a href="urban-knowledge-graph.ttl">Граф знања / <span lang="en-GB">Knowledge graph</span> (Turtle)</a></li>
+<li><a href="urban-search-index.jsonld">Индекс претраге / <span lang="en-GB">Search index</span> (JSON-LD)</a></li>
+<li><a href="urban-search-index.ttl">Индекс претраге / <span lang="en-GB">Search index</span> (Turtle)</a></li>
+<li><a href="urban_entities.csv">Списак ентитета / <span lang="en-GB">Entities</span> (CSV)</a></li>
+<li><a href="urban_relations.csv">Списак веза и исказа / <span lang="en-GB">Relations and statements</span> (CSV)</a></li>
+<li><a href="theme_vocabulary.csv">Речник тематских одредница / <span lang="en-GB">Theme vocabulary</span> (CSV)</a></li>
+<li><a href="predicate_dictionary.csv">Речник типова веза / <span lang="en-GB">Predicate dictionary</span> (CSV)</a></li>
+<li><a href="bibliography.csv">Библиографија / <span lang="en-GB">Bibliography</span> (CSV)</a></li>
+<li><a href="README.md">Документација о скупу података / <span lang="en-GB">Dataset documentation</span> (README)</a></li>
+<li><a href="manifest.json">Списак датотека и контролни подаци / <span lang="en-GB">Integrity manifest</span> (JSON)</a></li>
+</ul>
+</details>
+<h2>Документација и цитирање / <span lang="en-GB">Documentation and citation</span></h2>
+<p><a href="../data-dictionary.html">Речник података / <span lang="en-GB">Data dictionary</span></a> · <a href="../../knowledge-graph/method.html">Методологија / <span lang="en-GB">Methodology</span></a> · <a href="../../citation/">Цитирање / <span lang="en-GB">Citation</span></a></p>
+<p>Приликом цитирања наведите издање и датум приступа, а ако сте користили одређену датотеку, наведите и њен назив.</p>
+<p lang="en-GB">When citing the data, specify the edition, access date and, where applicable, the file used.</p>
+<h3>Проширено издање / <span lang="en-GB">Expanded edition</span></h3>
+<p>Тимотијевић, Милош. <em>Историографија социјалистичких градова — проширено издање</em>. KG-URBAN-002, верзија 2.0-rc1. <a href="v2/">Приступна страница</a>. [датум приступа; ID записа; Git commit или SHA-256 коришћене датотеке]. Не користити DOI Harvard Dataverse издања као DOI овог скупа.</p>
+<p lang="en-GB">Timotijević, Miloš. <em>Historiography of Socialist Cities: Expanded Edition</em>. KG-URBAN-002, version 2.0-rc1. [access date; record ID; Git commit or file SHA-256]. Cite the individual publication separately.</p>
+<p><a href="../../citation/#urban-v2-citation">Образац цитирања и BibTeX / <span lang="en-GB">Citation format and BibTeX</span></a>.</p>
+<h3>Прво издање / <span lang="en-GB">First edition</span></h3>
+<p>Тимотијевић, Милош. <em>Историографија социјалистичких градова</em>. Верзија 1.0-rc1, KG-URBAN-001. https://milos-timotijevic.github.io/data/urban/. Приступљено: [датум].</p>
+<p lang="en-GB">Timotijević, Miloš. <em>Historiography of Socialist Cities</em>. Version 1.0-rc1, KG-URBAN-001. Cite the dataset URL and access date; specify the distribution used.</p>
+</main>
+<footer><p>Последње ажурирање странице: 7. децембар 2026. / <span lang="en-GB">Page last updated: 7 December 2026.</span></p></footer>
 </body>
 </html>
