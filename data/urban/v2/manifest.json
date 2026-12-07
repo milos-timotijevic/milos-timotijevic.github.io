@@ -6,15 +6,15 @@
   "counts": {
     "archive_records": 5852,
     "archive_cobiss_ids": 4878,
-    "bibliography": 818,
-    "sources": 4223,
-    "records": 5041,
+    "bibliography": 819,
+    "sources": 4224,
+    "records": 5043,
     "topics": 26,
     "new_source_records": 3779,
     "separate_series_records": 96,
     "base_triples": 107816,
     "delta_triples": 227784,
-    "rdf_triples": 335600,
+    "rdf_triples": 335707,
     "revision_records": 288,
     "changed_citations": 287,
     "provisional_revisions": 31,
@@ -33,16 +33,16 @@
     "new_publisher_unknown": 3055,
     "new_territory_title_signal_records": 795,
     "verification": {
-      "V5": 482,
+      "V5": 481,
       "V4": 225,
-      "V2": 4231,
-      "V3": 70,
+      "V2": 4233,
+      "V3": 71,
       "V1": 33
     },
     "source_verification": {
-      "V2": 4061,
-      "V3": 2,
       "V5": 116,
+      "V2": 4061,
+      "V3": 3,
       "V4": 44
     },
     "publisher_corrections_archive": 923,
@@ -68,28 +68,28 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 4057,
-      "sha256": "03d45c5696e3c3b27b560c19abdd7f804894bca95a4efb579bd0f2a50bfaa28e"
+      "bytes": 5344,
+      "sha256": "f1801d9f233b6c85492fac64b61bde653f7fb75e49f65fee35bbfc51ca6f8cb5"
     },
     {
       "path": "bibliography.csv",
-      "bytes": 343012,
-      "sha256": "18f9e7ff461b58d696dd9d7a80484e73c27de0ea53fbc6b9bd58f4f3febf7a13"
+      "bytes": 343188,
+      "sha256": "370f8e9841f0124ba4bbafe6df2bc35611596b5b2f16bdd5b46bc21628ffdc2a"
     },
     {
       "path": "index.html",
-      "bytes": 24492,
-      "sha256": "320fd093253a91ebe30db7dd0cbb353bc2a0020605df633ddcf80ffec36056ba"
+      "bytes": 24736,
+      "sha256": "e529221526f940bbf04f511f206e3fd130607f07f821ff139bd033efec32766e"
     },
     {
       "path": "search.js",
-      "bytes": 13708,
-      "sha256": "971f54026905727223aed2b466c547784eb3f72a7af99f4e559029e30cd998b2"
+      "bytes": 14074,
+      "sha256": "1f03eeb4c4927cff259f19d7a8cc3f78409ddd0756437702a53f2afc574fcb51"
     },
     {
       "path": "search_index.json",
-      "bytes": 12485284,
-      "sha256": "b8b3d8d3d4118ac987f9c2af8437e31e909b2e916038f0e613e58dcbccb16a1d"
+      "bytes": 12491081,
+      "sha256": "0630a9ff0724cd498e436a490142dbd117beb42f8288c501dd893cec26d06b14"
     },
     {
       "path": "series_audit.csv",
@@ -103,8 +103,8 @@
     },
     {
       "path": "sources.csv",
-      "bytes": 1603401,
-      "sha256": "3c64140e28bc69e24780e3b3e66a83e0ebeef1ad18dc5f243e1b5d42f1c8ea0f"
+      "bytes": 1603800,
+      "sha256": "cf4aa32401b4881635e7d8168523da1af0e3fee751d1dea756283010f3d45499"
     },
     {
       "path": "style.css",
@@ -118,17 +118,38 @@
     },
     {
       "path": "urban-knowledge-graph.jsonld",
-      "bytes": 23496834,
-      "sha256": "8735daa14d302f35c05052b567607d3ca63bde5d54b9d61a5b698489b7a0b371"
+      "bytes": 23504155,
+      "sha256": "45d4c0e481b2de38d9a538cf81e17e15d3d19dce458b06bd891514099b347605"
     },
     {
       "path": "urban-knowledge-graph.ttl",
-      "bytes": 23943058,
-      "sha256": "4d5abc2a95cf0e9961db0a45eb33db7fe995f6ee9f9039f01f2c2ba573006700"
+      "bytes": 23967029,
+      "sha256": "ef2680fe407a7ab3ac061ba67e0bbb77f65cec618706294162a6882e5fc0220a"
     }
   ],
   "validation_shapes_revision": "G_corrected_publication_place_constraint",
   "license_policy": "CC_BY_4_0_original_processing_only_existing_policy_unchanged",
   "release_source_revision": "KG-URBAN-STAT-002/G (rc4 E.2/G)",
-  "formal_shacl_performed": false
+  "formal_shacl_performed": false,
+  "correction": {
+    "id": "RC4-CORR-001",
+    "date": "2026-12-07",
+    "base_commit": "d59e4e93868dd2f9f5a8619f2a7c4573b19c360c",
+    "withdrawn_ids": [
+      "BIB15J3-MT-047"
+    ],
+    "updated_ids": [
+      "BIB15J3-MT-050"
+    ],
+    "added_ids": [
+      "SRC15J3-CORR-001",
+      "BIB15J3-CORR-001",
+      "BIB15J3-CORR-002"
+    ],
+    "phase_G_rdf_triples": 335600,
+    "removed_triples": 74,
+    "added_triples": 181,
+    "historical_phase_G_counters_unchanged": true,
+    "formal_shacl_performed": false
+  }
 }

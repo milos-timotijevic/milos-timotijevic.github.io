@@ -5,7 +5,7 @@ function periods(r){return [...r.numeric_title_periods,...r.other_title_period_s
 function terms(q){return [...String(q??'').matchAll(/"([^"\n]+)"|([^\s"]+)/g)].map(m=>norm(m[1]??m[2])).filter(Boolean);}
 const isStat=r=>r.layer==='source'&&(r.statistical_corpus===true||r.id.startsWith('STAT001-'));
 const hayCache=new WeakMap();
-function filterRows(rows,f={}){const q=terms(f.text);return rows.filter(r=>{const t={legacy:r.legacy_primary_topics,supported:r.title_supported_topics,candidate:r.other_candidate_topics},p={legacy:r.legacy_geographic_labels,title:r.title_place_signals.map(x=>x.place_label)};const tb=f.topicBasis||'conservative',pb=f.placeBasis||'any';const tv=tb==='any'?Object.values(t).flat():tb==='conservative'?[...t.legacy,...t.supported]:t[tb]||[];const pv=pb==='any'?Object.values(p).flat():p[pb]||[];let hay=hayCache.get(r);if(hay===undefined){hay=norm([r.citation,r.title,r.id,r.catalogue_id,r.publisher_label,r.publication_place,r.catalogue_responsibility_as_recorded,r.working_title_family,...r.author_labels].join(' '));hayCache.set(r,hay);}return (!f.layer||(f.layer==='statistical'?isStat(r):r.layer===f.layer))&&(!f.family||r.working_title_family===f.family)&&(!f.pubPlace||(r.publication_place||'').split('; ').includes(f.pubPlace))&&(!f.status||r.verification===f.status)&&q.every(w=>hay.includes(w))&&(f.topic?tv.includes(f.topic):['any','conservative'].includes(tb)||tv.length>0)&&(f.place?pv.includes(f.place):pb==='any'||pv.length>0)&&(!f.period||periods(r).includes(f.period));});}
+function filterRows(rows,f={}){const q=terms(f.text);return rows.filter(r=>{const t={legacy:r.legacy_primary_topics,supported:r.title_supported_topics,candidate:r.other_candidate_topics},p={legacy:r.legacy_geographic_labels,title:r.title_place_signals.map(x=>x.place_label),editorial:r.editorial_geographic_labels||[]};const tb=f.topicBasis||'conservative',pb=f.placeBasis||'any';const tv=tb==='any'?Object.values(t).flat():tb==='conservative'?[...t.legacy,...t.supported]:t[tb]||[];const pv=pb==='any'?Object.values(p).flat():p[pb]||[];let hay=hayCache.get(r);if(hay===undefined){hay=norm([r.citation,r.title,r.id,r.catalogue_id,r.publisher_label,r.publication_place,r.catalogue_responsibility_as_recorded,r.working_title_family,...(r.editorial_geographic_labels||[]),...(r.editorial_search_labels||[]),...r.author_labels].join(' '));hayCache.set(r,hay);}return (!f.layer||(f.layer==='statistical'?isStat(r):r.layer===f.layer))&&(!f.family||r.working_title_family===f.family)&&(!f.pubPlace||(r.publication_place||'').split('; ').includes(f.pubPlace))&&(!f.status||r.verification===f.status)&&q.every(w=>hay.includes(w))&&(f.topic?tv.includes(f.topic):['any','conservative'].includes(tb)||tv.length>0)&&(f.place?pv.includes(f.place):pb==='any'||pv.length>0)&&(!f.period||periods(r).includes(f.period));});}
 if(typeof module!=='undefined')module.exports={filterRows,norm,periods};
 if(typeof document!=='undefined'){
 const el=id=>document.getElementById(id);
@@ -17,7 +17,7 @@ const statuses={V1:'непосредни увид',V2:'ауторитативн�
 function appendText(parent,tag,content,cls){let n=document.createElement(tag);n.textContent=content;if(cls)n.className=cls;parent.append(n);return n;}
 function opts(id,values){for(const [value,label] of values){let n=document.createElement('option');n.value=value;n.textContent=label;el(id).append(n);}}
 function readFilters(){return Object.fromEntries(fields.map(k=>[k,el(k).value]));}
-function hasCriteria(f){return !!(terms(f.text).length||f.layer||f.topic||f.place||f.period||f.status||f.family||f.pubPlace||['legacy','supported','candidate'].includes(f.topicBasis)||['legacy','title'].includes(f.placeBasis));}
+function hasCriteria(f){return !!(terms(f.text).length||f.layer||f.topic||f.place||f.period||f.status||f.family||f.pubPlace||['legacy','supported','candidate'].includes(f.topicBasis)||['legacy','title','editorial'].includes(f.placeBasis));}
 function clearRecordURL(){const url=new URL(location.href);if(url.searchParams.has('record')){url.searchParams.delete('record');if(url.hash.startsWith('#record-'))url.hash='';history.replaceState(null,'',url);}}
 function idle(message='Унесите појам или изаберите критеријум претраге. / Enter a term or select a search criterion.'){
   filtered=[];page=0;el('results').replaceChildren();el('activeFilters').textContent='';el('actionStatus').textContent='';el('resultCount').textContent=message;el('page').textContent='';el('pagination').hidden=true;el('prev').disabled=true;el('next').disabled=true;
@@ -35,7 +35,7 @@ function renderRecord(r,expand=false){
   appendText(details,'summary','Детаљни подаци о запису / Record details');
   appendText(details,'p',`Ознака записа: ${r.id} · ${r.layer==='bibliography'?'Литература':'Извор'}`,'meta');
   appendText(details,'p',`Степен библиографске проверености: ${r.verification}${statuses[r.verification]?' — '+statuses[r.verification]:''}`,'meta');
-  for(const [label,values] of [['Тема из првобитне класификације',primary],['Тема поткрепљена насловом',supported],['Остале предложене теме',r.other_candidate_topics.map(x=>topics[x]||x)],['Географске одреднице из првобитне класификације',geography],['Географске одреднице издвојене из наслова',r.title_place_signals.map(x=>x.place_label)],['Временске одреднице издвојене из наслова',periods(r)],['Предложена врста извора',r.source_type_candidate?[r.source_type_candidate]:[]]])if(values.length)appendText(details,'p',`${label}: ${values.join('; ')}`,'meta');
+  for(const [label,values] of [['Тема из првобитне класификације',primary],['Тема поткрепљена насловом',supported],['Остале предложене теме',r.other_candidate_topics.map(x=>topics[x]||x)],['Географске одреднице из првобитне класификације',geography],['Географске одреднице издвојене из наслова',r.title_place_signals.map(x=>x.place_label)],['Предложене географске одреднице (редакцијске)',r.editorial_geographic_labels||[]],['Временске одреднице издвојене из наслова',periods(r)],['Предложена врста извора',r.source_type_candidate?[r.source_type_candidate]:[]]])if(values.length)appendText(details,'p',`${label}: ${values.join('; ')}`,'meta');
   if(isStat(r)||r.catalogue_id||r.publisher_label){
     if(r.publisher_label)appendText(details,'p',`Издавач / Publisher: ${r.publisher_label}`,'meta');
     else if(isStat(r))appendText(details,'p','Издавач није утврђен / Publisher not established','meta');
@@ -54,6 +54,7 @@ function renderRecord(r,expand=false){
     if(r.catalogue_id){appendText(details,'p',`COBISS ID: ${r.catalogue_id}`,'meta');if(/^https:\/\/plus(?:-legacy)?\.cobiss\.net\//.test(r.catalogue_url||'')){const l=appendText(details,'a','Каталошки запис / Catalogue record');l.href=r.catalogue_url;}}
     if(r.prior_citation)appendText(details,'p',`Претходни навод / Previous citation: ${r.prior_citation}`,'meta');
   }
+  if(r.correction_note)appendText(details,'p',r.correction_note,'meta');
   appendText(details,'p',`Порекло записа / Record origin: ${r.origin} · Верзија издања: 2.0-rc4`,'meta');
   appendText(details,'p',`Ознака ресурса (IRI): ${r.iri}`,'meta');
   const actions=document.createElement('div');actions.className='buttons';a.append(actions);
@@ -79,7 +80,7 @@ el('prev').addEventListener('click',()=>{if(page>0){page--;display();}});
 el('next').addEventListener('click',()=>{if((page+1)*size<filtered.length){page++;display();}});
 Promise.all([fetch('search_index.json').then(r=>{if(!r.ok)throw Error('index');return r.json()}),fetch('topics.json').then(r=>{if(!r.ok)throw Error('topics');return r.json()})]).then(([idx,t])=>{
   rows=idx.records;topics=t;opts('topic',Object.entries(t).sort((a,b)=>a[1].localeCompare(b[1],'sr')));
-  for(const [id,vals] of [['place',rows.flatMap(r=>[...r.legacy_geographic_labels,...r.title_place_signals.map(x=>x.place_label)])],['period',rows.flatMap(periods)]])opts(id,[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'sr')).map(v=>[v,v]));
+  for(const [id,vals] of [['place',rows.flatMap(r=>[...r.legacy_geographic_labels,...r.title_place_signals.map(x=>x.place_label),...(r.editorial_geographic_labels||[])])],['period',rows.flatMap(periods)]])opts(id,[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'sr')).map(v=>[v,v]));
   for(const [id,vals] of [['family',rows.map(r=>r.working_title_family)],['pubPlace',rows.flatMap(r=>(r.publication_place||'').split('; '))]])opts(id,[...new Set(vals.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sr')).map(v=>[v,v]));
   ready=true;form.querySelector('button[type=submit]').disabled=false;el('showAll').disabled=false;
   const rid=new URLSearchParams(location.search).get('record');

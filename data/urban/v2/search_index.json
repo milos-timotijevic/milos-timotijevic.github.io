@@ -1,7 +1,7 @@
 {
   "version": "2.0-rc4",
   "status": "approved_for_website_publication",
-  "notice": "Catalogue revision layer supersedes display citations only; prior RDF retained. No statistical measurements. 96 serial descriptions excluded from issue index. E.1: corporate author is also publisher, on research author confirmation. Prior citation retained. E.2 publication place based on author-confirmed institutional seat or explicit local office; prior citation retained. G restores previously recorded imprints; prior source citation retained; no new independent verification.",
+  "notice": "Catalogue revision layer supersedes display citations only; prior RDF retained. No statistical measurements. 96 serial descriptions excluded from issue index. E.1: corporate author is also publisher, on research author confirmation. Prior citation retained. E.2 publication place based on author-confirmed institutional seat or explicit local office; prior citation retained. G restores previously recorded imprints; prior source citation retained; no new independent verification. RC4-CORR-001: one bibliography record withdrawn, one revised, three added; editorial geographic candidates distinct from title and publication place.",
   "records": [
     {
       "id": "BIB-009",
@@ -19714,6 +19714,88 @@
       "search_text": "kimberly elman zarecor, „what was so socialist about the socialist city? second world urbanity in europe“, journal of urban history 44, no. 1 (2018): 95–117, https://doi.org/10.1177/0096144217710229.  kimberly elman zarecor"
     },
     {
+      "id": "BIB15J3-CORR-001",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001",
+      "layer": "bibliography",
+      "origin": "KG-URBAN-002/RC4-CORR-001",
+      "citation": "Борисав Челиковић, Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964) (Горњи Милановац: Музеј рудничко-таковског краја, 2026). ISBN 978-86-82700-18-0; COBISS.SR-ID 184647689.",
+      "title": "Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964)",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_and_publisher_metadata",
+      "author_labels": [
+        "Борисав Челиковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T14",
+        "T16"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1957–1964"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "editorial correction; candidate classification, not verified subject coverage",
+      "editorial_geographic_labels": [
+        "Горњи Милановац"
+      ],
+      "editorial_search_labels": [
+        "стрип",
+        "Дечје новине",
+        "популарна култура"
+      ],
+      "publisher_label": "Музеј рудничко-таковског краја",
+      "publication_place": "Горњи Милановац",
+      "publication_year": "2026",
+      "correction_note": "Аутор потврђен на сајту издавача; каталошки наслов и идентификатори из COBISS.",
+      "search_text": "борисав челиковић, од буина до марвела и дизнија: стрип у дечјим новинама, књ. 1, почеци (1957–1964) (горњи милановац: музеј рудничко-таковског краја, 2026). isbn 978-86-82700-18-0; cobiss.sr-id 184647689. од буина до марвела и дизнија: стрип у дечјим новинама, књ. 1, почеци (1957–1964) борисав челиковић стрип дечје новине популарна култура горњи милановац",
+      "catalogue_id": "184647689",
+      "catalogue_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/184647689"
+    },
+    {
+      "id": "BIB15J3-CORR-002",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002",
+      "layer": "bibliography",
+      "origin": "KG-URBAN-002/RC4-CORR-001",
+      "citation": "Зоран Маринковић, Бјесови, 2. изд. (Београд: Службени гласник, 2025), 316 стр. ISBN 978-86-519-3103-4.",
+      "title": "Бјесови",
+      "verification": "V2",
+      "verification_as_recorded": "publisher_and_catalogue_metadata",
+      "author_labels": [
+        "Зоран Маринковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T14",
+        "T16",
+        "T17"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "editorial correction; candidate classification, not verified subject coverage",
+      "editorial_geographic_labels": [
+        "Горњи Милановац"
+      ],
+      "editorial_search_labels": [
+        "рокенрол",
+        "рок музика",
+        "рок група",
+        "популарна култура"
+      ],
+      "publisher_label": "Службени гласник",
+      "publication_place": "Београд",
+      "publication_year": "2025",
+      "correction_note": "Друго издање потврђено код издавача; COBISS ID конкретног издања није утврђен. Хронолошки обухват не изводи се из године издања.",
+      "search_text": "зоран маринковић, бјесови, 2. изд. (београд: службени гласник, 2025), 316 стр. isbn 978-86-519-3103-4. бјесови зоран маринковић рокенрол рок музика рок група популарна култура горњи милановац"
+    },
+    {
       "id": "SRC15J3-MBG12-P-0003",
       "iri": "urn:kg-urban-002:k1:source:SRC15J3-MBG12-P-0003",
       "layer": "source",
@@ -24435,38 +24517,6 @@
       "search_text": "милош тимотијевић, „шест деценија рада народног музеја у чачку (1952–2012)”, у: споменица народног музеја у чачку 1952–2012, ур. делфина рајић (чачак: народни музеј чачак, 2013), 15–111. шест деценија рада народног музеја у чачку (1952–2012) милош тимотијевић"
     },
     {
-      "id": "BIB15J3-MT-047",
-      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-047",
-      "layer": "bibliography",
-      "origin": "BIB-15J.3-MT-FINAL",
-      "citation": "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76.",
-      "title": "Моје тајно благо у чачанском музеју",
-      "verification": "V5",
-      "verification_as_recorded": "author_bibliography_only",
-      "author_labels": [
-        "Милош Тимотијевић",
-        "Биљана Чкоњевић"
-      ],
-      "legacy_primary_topics": [],
-      "legacy_geographic_labels": [],
-      "title_supported_topics": [],
-      "other_candidate_topics": [
-        "T16"
-      ],
-      "title_place_signals": [
-        {
-          "place_label": "Чачак",
-          "matched_text": "чачанском",
-          "scope_cue": "unspecified_scope_title_cue"
-        }
-      ],
-      "numeric_title_periods": [],
-      "other_title_period_signals": [],
-      "source_type_candidate": "",
-      "classification_note": "supplement: candidate classification and title cues only",
-      "search_text": "милош тимотијевић, биљана чкоњевић, „моје тајно благо у чачанском музеју”, у: моје тајно благо: нови погледи ка наслеђу, ур. ана боловић, александар марушић, вишња кисић (горњи милановац: музеј рудничко-таковског краја, 2013), 66–76. моје тајно благо у чачанском музеју милош тимотијевић биљана чкоњевић"
-    },
-    {
       "id": "BIB15J3-MT-048",
       "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-048",
       "layer": "bibliography",
@@ -24498,7 +24548,7 @@
       "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050",
       "layer": "bibliography",
       "origin": "BIB-15J.3-MT-FINAL",
-      "citation": "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491.",
+      "citation": "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491. ISBN 978-86-519-1783-0; COBISS.SR-ID 206823692 (матична публикација).",
       "title": "У социјалистичкој Југославији 1944–1990",
       "verification": "V5",
       "verification_as_recorded": "author_bibliography_only",
@@ -24524,7 +24574,16 @@
       "other_title_period_signals": [],
       "source_type_candidate": "",
       "classification_note": "supplement: candidate classification and title cues only",
-      "search_text": "милош тимотијевић, „у социјалистичкој југославији 1944–1990”, у: рудник: шапат висина, ур. борисав челиковић, милојко кнежевић (београд: службени гласник, 2014), 459–491. у социјалистичкој југославији 1944–1990 милош тимотијевић"
+      "search_text": "милош тимотијевић, „у социјалистичкој југославији 1944–1990”, у: рудник: шапат висина, ур. борисав челиковић, милојко кнежевић (београд: службени гласник, 2014), 459–491. isbn 978-86-519-1783-0; cobiss.sr-id 206823692 (матична публикација). у социјалистичкој југославији 1944–1990 милош тимотијевић рудник горњи милановац",
+      "editorial_geographic_labels": [
+        "Рудник",
+        "Горњи Милановац"
+      ],
+      "editorial_search_labels": [
+        "рудничко-таковски крај"
+      ],
+      "correction_note": "Допуњени идентификатори матичне публикације; није нови запис.",
+      "prior_citation": "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491."
     },
     {
       "id": "BIB15J3-MT-055",
@@ -209109,6 +209168,45 @@
       "institutional_status": "Нема експлицитне идентификације статистичке установе",
       "catalogue_responsibility_institution_ids": [],
       "temporal_note": ""
+    },
+    {
+      "id": "SRC15J3-CORR-001",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-CORR-001",
+      "layer": "source",
+      "origin": "KG-URBAN-002/RC4-CORR-001",
+      "citation": "Десимир Жижовић Буин, Никад робом, књ. 1, пр. Борисав Челиковић (Горњи Милановац: Графопринт, 2025), 144 стр.",
+      "title": "Никад робом, књ. 1",
+      "verification": "V3",
+      "verification_as_recorded": "secondary_bibliographic_confirmation",
+      "author_labels": [
+        "Десимир Жижовић Буин"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T14",
+        "T16",
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Стрип — накнадно издање / објављени извор",
+      "classification_note": "editorial correction; candidate classification, not verified subject coverage",
+      "editorial_geographic_labels": [
+        "Горњи Милановац"
+      ],
+      "editorial_search_labels": [
+        "стрип",
+        "Дечје новине",
+        "популарна култура"
+      ],
+      "publisher_label": "Графопринт",
+      "publication_place": "Горњи Милановац",
+      "publication_year": "2025",
+      "correction_note": "Издање из 2025; не означава годину настанка стрипа. Потврда из библиографског приказа; ISBN и COBISS ID нису утврђени.",
+      "search_text": "десимир жижовић буин, никад робом, књ. 1, пр. борисав челиковић (горњи милановац: графопринт, 2025), 144 стр. никад робом, књ. 1 десимир жижовић буин стрип дечје новине популарна култура горњи милановац"
     }
   ]
 }
