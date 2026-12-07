@@ -1,46 +1,46 @@
 {
   "id": "KG-URBAN-002",
-  "version": "2.0-rc1",
+  "version": "2.0-rc2",
   "status": "approved_for_website_publication",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "counts": {
-    "bibliography": 733,
-    "sources": 98,
+    "bibliography": 818,
+    "sources": 117,
     "topics": 26,
-    "rdf_triples": 82647,
+    "rdf_triples": 89416,
     "legacy_triples_preserved": 43947,
     "title_supported_topics": 46,
-    "other_candidate_topics": 334
+    "other_candidate_topics": 419
   },
-  "base_version": "KG-URBAN-001 v1.0-rc1",
+  "base_version": "2.0-rc1",
   "formal_shacl": "deferred_with_author_approval",
   "license_policy": "CC_BY_4_0_original_processing_only_existing_policy_unchanged",
   "dataverse_release": false,
   "files": [
     {
       "path": "README.md",
-      "bytes": 4321,
-      "sha256": "fad9dd8e996cb24b572e7926ffa1e98d6ea13cede437cff6bc7d2dd8ab760a1d"
+      "bytes": 2878,
+      "sha256": "480ee40a423ecb4135c7006a1027bcb85247089902dfecefb9c3aa457a73fea1"
     },
     {
       "path": "bibliography.csv",
-      "bytes": 302344,
-      "sha256": "f30249093913b2990114180facc43b17eb852debf617d546353495775d24cb00"
+      "bytes": 343012,
+      "sha256": "18f9e7ff461b58d696dd9d7a80484e73c27de0ea53fbc6b9bd58f4f3febf7a13"
     },
     {
       "path": "index.html",
-      "bytes": 22399,
-      "sha256": "36bd1a4415edf3ef8d1374a78677ec60bc56de629a13791008e8f7bbc7965621"
+      "bytes": 22876,
+      "sha256": "b15d839864240f4b55a22dc7366eb57bdd62b98ca99bcd6eaa1bb0c0c78dcd12"
     },
     {
       "path": "search.js",
       "bytes": 10029,
-      "sha256": "7f96c06abc8b0685d07d9d61a705fe762e2699a5951bc25dad7a37f2c9151e04"
+      "sha256": "29e5c1a86f91920020acc70562fcf196d85feb3be2fcba987757454b5a8f5d97"
     },
     {
       "path": "search_index.json",
-      "bytes": 1122250,
-      "sha256": "f080780a7712115015cfe86e637550430d7e89afce3b591cc26830cc3f4a91d2"
+      "bytes": 1293013,
+      "sha256": "68174349327d7e7ae4fc7e827fe2f644bd7256fd6b678e6f34e69cfe1a273b70"
     },
     {
       "path": "shapes.ttl",
@@ -49,8 +49,8 @@
     },
     {
       "path": "sources.csv",
-      "bytes": 38050,
-      "sha256": "8d528a7b632cb59f65927942be92eaf20ccf42a98e5e158ca763c580d931d284"
+      "bytes": 47073,
+      "sha256": "ab2e42c5dd9f91083d3402741b59d7a4b09e0e51252edda990a7a08b9e6998d6"
     },
     {
       "path": "style.css",
@@ -64,13 +64,13 @@
     },
     {
       "path": "urban-knowledge-graph.jsonld",
-      "bytes": 11972944,
-      "sha256": "7c6fdea26faaf49b9dafb6e3d108337ade4dba6b9c8de4ea29696bd0060396f4"
+      "bytes": 12942392,
+      "sha256": "e1101b5a2cd20a2f6e391f9c1ae09300dcadac64a350522a86c39dc13fcc46c0"
     },
     {
       "path": "urban-knowledge-graph.ttl",
-      "bytes": 4986599,
-      "sha256": "271b5c2a7e3947337cacc3a747176f2e635f8a1bc284852e5ddbcd35df5d1ad9"
+      "bytes": 5471061,
+      "sha256": "dc3b7d056e78eb0d7f2ea8e24341f3e09b45abe11e76ebfc274f80a5b3037c6a"
     }
   ],
   "public_scope_approved": true

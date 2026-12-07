@@ -34,13 +34,13 @@ function renderRecord(r,expand=false){
   appendText(details,'p',`Ознака записа: ${r.id} · ${r.layer==='bibliography'?'Литература':'Извор'}`,'meta');
   appendText(details,'p',`Степен библиографске проверености: ${r.verification}${statuses[r.verification]?' — '+statuses[r.verification]:''}`,'meta');
   for(const [label,values] of [['Тема из првобитне класификације',primary],['Тема поткрепљена насловом',supported],['Остале предложене теме',r.other_candidate_topics.map(x=>topics[x]||x)],['Географске одреднице из првобитне класификације',geography],['Географске одреднице издвојене из наслова',r.title_place_signals.map(x=>x.place_label)],['Временске одреднице издвојене из наслова',periods(r)],['Предложена врста извора',r.source_type_candidate?[r.source_type_candidate]:[]]])if(values.length)appendText(details,'p',`${label}: ${values.join('; ')}`,'meta');
-  appendText(details,'p',`Порекло записа / Record origin: ${r.origin} · Верзија издања: 2.0-rc1`,'meta');
+  appendText(details,'p',`Порекло записа / Record origin: ${r.origin} · Верзија издања: 2.0-rc2`,'meta');
   appendText(details,'p',`Ознака ресурса (IRI): ${r.iri}`,'meta');
   const actions=document.createElement('div');actions.className='buttons';a.append(actions);
   const link=appendText(actions,'a','Веза до записа / Record view');link.href='https://milos-timotijevic.github.io/data/urban/v2/?record='+encodeURIComponent(r.id)+'#record-'+encodeURIComponent(r.id);
   const copy=appendText(actions,'button','Копирај навод / Copy citation');copy.type='button';
   const feedback=appendText(a,'p','','meta');feedback.setAttribute('role','status');feedback.hidden=true;
-  const citation=`${r.citation} [${r.id}; KG-URBAN-002, 2.0-rc1] ${link.href}`;
+  const citation=`${r.citation} [${r.id}; KG-URBAN-002, 2.0-rc2] ${link.href}`;
   copy.addEventListener('click',async()=>{feedback.hidden=false;try{await navigator.clipboard.writeText(citation);feedback.textContent='Навод копиран / Citation copied';}catch{feedback.textContent='Означите и копирајте навод / Select and copy the citation';let fallback=a.querySelector('textarea');if(!fallback){fallback=document.createElement('textarea');fallback.readOnly=true;fallback.rows=4;fallback.style.width='100%';fallback.setAttribute('aria-label','Библиографски навод за копирање / Citation to copy');fallback.value=citation;a.append(fallback);}fallback.focus();fallback.select();}});
   el('results').append(a);
 }

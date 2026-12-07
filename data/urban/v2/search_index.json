@@ -1,5 +1,5 @@
 {
-  "version": "2.0-rc1",
+  "version": "2.0-rc2",
   "status": "approved_for_website_publication",
   "notice": "Candidate title signals and legacy classifications are separate; no absence-based historiographic inference.",
   "records": [
@@ -10859,8 +10859,8 @@
       "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MBG12-M-0190",
       "layer": "bibliography",
       "origin": "BIB-15J.3",
-      "citation": "Пантелић, Никола, Традиција и савременост. Друштвени живот у селима чачанског и горњомилановачког краја, Београд, 1991.",
-      "title": "Традиција и савременост. Друштвени живот у селима чачанског и горњомилановачког краја",
+      "citation": "Пантелић, Никола, Наслеђе и савременост. Друштвени живот у селима чачанског и горњомилановачког краја, Београд, 1991.",
+      "title": "Наслеђе и савременост. Друштвени живот у селима чачанског и горњомилановачког краја",
       "verification": "V2",
       "author_labels": [
         "Пантелић, Никола"
@@ -10880,7 +10880,7 @@
       "other_title_period_signals": [],
       "source_type_candidate": "",
       "classification_note": "title/citation based, not verified subject coverage",
-      "search_text": "пантелић, никола, традиција и савременост. друштвени живот у селима чачанског и горњомилановачког краја, београд, 1991. традиција и савременост. друштвени живот у селима чачанског и горњомилановачког краја пантелић, никола"
+      "search_text": "пантелић, никола, наслеђе и савременост. друштвени живот у селима чачанског и горњомилановачког краја, београд, 1991. наслеђе и савременост. друштвени живот у селима чачанског и горњомилановачког краја пантелић, никола"
     },
     {
       "id": "BIB15J3-MBG12-M-0191",
@@ -22256,6 +22256,3074 @@
       "source_type_candidate": "statistical_or_analytical_publication_review",
       "classification_note": "title/citation based, not verified subject coverage",
       "search_text": "35 години социалистическа българия, софия, 1979. 35 години социалистическа българия"
+    },
+    {
+      "id": "BIB15J3-FN-003",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-003",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Entoni Gidens, Sociologija (Beograd: Ekonomski fakultet, 2006).",
+      "title": "Sociologija",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_confirmed",
+      "author_labels": [
+        "Entoni Gidens"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T13"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "entoni gidens, sociologija (beograd: ekonomski fakultet, 2006). sociologija entoni gidens"
+    },
+    {
+      "id": "BIB15J3-FN-006",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-006",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Клаус Тенфелде, „Индустријализација”, у: Историја: лексикон појмова, прир. Рихард ван Дилмен (Београд: Clio, 2010).",
+      "title": "Индустријализација",
+      "verification": "V4",
+      "verification_as_recorded": "parent_confirmed_component_partial",
+      "author_labels": [
+        "Клаус Тенфелде"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "клаус тенфелде, „индустријализација”, у: историја: лексикон појмова, прир. рихард ван дилмен (београд: clio, 2010). индустријализација клаус тенфелде"
+    },
+    {
+      "id": "BIB15J3-FN-008",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-008",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Radmila Stojanović, Optimalna strategija privrednog razvoja (Beograd, 1979).",
+      "title": "Optimalna strategija privrednog razvoja",
+      "verification": "V4",
+      "verification_as_recorded": "library_inventory_partial",
+      "author_labels": [
+        "Radmila Stojanović"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "radmila stojanović, optimalna strategija privrednog razvoja (beograd, 1979). optimalna strategija privrednog razvoja radmila stojanović"
+    },
+    {
+      "id": "BIB15J3-FN-009",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-009",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Dragana Gnjatović, Uloga inostranih sredstava u privrednom razvoju Jugoslavije (Beograd: Ekonomski institut, 1985).",
+      "title": "Uloga inostranih sredstava u privrednom razvoju Jugoslavije",
+      "verification": "V3",
+      "verification_as_recorded": "secondary_confirmed",
+      "author_labels": [
+        "Dragana Gnjatović"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "dragana gnjatović, uloga inostranih sredstava u privrednom razvoju jugoslavije (beograd: ekonomski institut, 1985). uloga inostranih sredstava u privrednom razvoju jugoslavije dragana gnjatović"
+    },
+    {
+      "id": "BIB15J3-FN-014",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-014",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Trajan Stojanović, Balkanski svetovi: prva i poslednja Evropa, prev. Ivana Đorđević (Beograd: Equilibrium, 1997), 520 str.",
+      "title": "Balkanski svetovi: prva i poslednja Evropa",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_confirmed",
+      "author_labels": [
+        "Trajan Stojanović"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T19"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "trajan stojanović, balkanski svetovi: prva i poslednja evropa, prev. ivana đorđević (beograd: equilibrium, 1997), 520 str. balkanski svetovi: prva i poslednja evropa trajan stojanović"
+    },
+    {
+      "id": "BIB15J3-FN-018",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-018",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Nikola Živković, Ratna šteta koju je Nemačka učinila Jugoslaviji u Drugom svetskom ratu (Beograd: Institut za savremenu istoriju; NIP Export-Press, 1975), 590 str.",
+      "title": "Ratna šteta koju je Nemačka učinila Jugoslaviji u Drugom svetskom ratu",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_confirmed",
+      "author_labels": [
+        "Nikola Živković"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T02"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslaviji",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "nikola živković, ratna šteta koju je nemačka učinila jugoslaviji u drugom svetskom ratu (beograd: institut za savremenu istoriju; nip export-press, 1975), 590 str. ratna šteta koju je nemačka učinila jugoslaviji u drugom svetskom ratu nikola živković"
+    },
+    {
+      "id": "BIB15J3-FN-034",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-034",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Слободан Вуковић, „Стварање националних економија и разбијање Југославије”, Социолошки преглед XXXVII, бр. 3–4 (2003), 163–207.",
+      "title": "Стварање националних економија и разбијање Југославије",
+      "verification": "V2",
+      "verification_as_recorded": "journal_metadata_confirmed",
+      "author_labels": [
+        "Слободан Вуковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Југославије",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "слободан вуковић, „стварање националних економија и разбијање југославије”, социолошки преглед xxxvii, бр. 3–4 (2003), 163–207. стварање националних економија и разбијање југославије слободан вуковић"
+    },
+    {
+      "id": "BIB15J3-FN-038",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-038",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Silvano Bolčić, „Sociologija i ‘problem nedovoljno razvijenih područja’”, u: Ruža Petrović, Milorad Krneta, Silvano Bolčić, Razvoj teritorijalnih zajednica: opštine i regioni SR Srbije (Beograd: Institut za sociološka istraživanja Filozofskog fakulteta, 1981).",
+      "title": "Sociologija i ‘problem nedovoljno razvijenih područja’",
+      "verification": "V4",
+      "verification_as_recorded": "parent_confirmed_component_partial",
+      "author_labels": [
+        "Silvano Bolčić"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T04"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "silvano bolčić, „sociologija i ‘problem nedovoljno razvijenih područja’”, u: ruža petrović, milorad krneta, silvano bolčić, razvoj teritorijalnih zajednica: opštine i regioni sr srbije (beograd: institut za sociološka istraživanja filozofskog fakulteta, 1981). sociologija i ‘problem nedovoljno razvijenih područja’ silvano bolčić"
+    },
+    {
+      "id": "BIB15J3-FN-047",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-047",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Čedomir Veselinović, „Efikasnost – ključno pitanje većeg ulaganja u tehnološki razvoj Jugoslavije“, Industrija XVI, 2 (1988), 33–46.",
+      "title": "Efikasnost – ključno pitanje većeg ulaganja u tehnološki razvoj Jugoslavije",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliographic_confirmation",
+      "author_labels": [
+        "Čedomir Veselinović"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "čedomir veselinović, „efikasnost – ključno pitanje većeg ulaganja u tehnološki razvoj jugoslavije“, industrija xvi, 2 (1988), 33–46. efikasnost – ključno pitanje većeg ulaganja u tehnološki razvoj jugoslavije čedomir veselinović"
+    },
+    {
+      "id": "BIB15J3-FN-048",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-048",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Milica Tošić, „Strukturne promene u industriji SR Srbije van pokrajina (1971–1985)”, Industrija 16, br. 2 (1988): 59–77.",
+      "title": "Strukturne promene u industriji SR Srbije van pokrajina (1971–1985)",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Milica Tošić"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Srbije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1971–1985"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "milica tošić, „strukturne promene u industriji sr srbije van pokrajina (1971–1985)”, industrija 16, br. 2 (1988): 59–77. strukturne promene u industriji sr srbije van pokrajina (1971–1985) milica tošić"
+    },
+    {
+      "id": "BIB15J3-FN-053",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-053",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Бранко Хорват, „Узроци кризе привредног развоја југословенског друштвено-економског система”, у: Економија и политика, ур. Иван Максимовић, 2. изд. (Београд: САНУ, 1986).",
+      "title": "Узроци кризе привредног развоја југословенског друштвено-економског система",
+      "verification": "V4",
+      "verification_as_recorded": "parent_confirmed_component_partial",
+      "author_labels": [
+        "Бранко Хорват"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "бранко хорват, „узроци кризе привредног развоја југословенског друштвено-економског система”, у: економија и политика, ур. иван максимовић, 2. изд. (београд: сану, 1986). узроци кризе привредног развоја југословенског друштвено-економског система бранко хорват"
+    },
+    {
+      "id": "BIB15J3-FN-055",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-055",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Fabrika vagona „Živan Maričić” Kraljevo: 1936–1986 (Kraljevo: Fabrika vagona, 1986).",
+      "title": "Fabrika vagona „Živan Maričić” Kraljevo: 1936–1986",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Kraljevo",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1936–1986"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "fabrika vagona „živan maričić” kraljevo: 1936–1986 (kraljevo: fabrika vagona, 1986). fabrika vagona „živan maričić” kraljevo: 1936–1986"
+    },
+    {
+      "id": "BIB15J3-FN-057",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-057",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Наташа Милићевић, „Развлашћивање грађанства: случај Миљка Петровића-Риже, индустријалца из Краљева”, Наша прошлост 9 (2008), 125–134.",
+      "title": "Развлашћивање грађанства: случај Миљка Петровића-Риже, индустријалца из Краљева",
+      "verification": "V3",
+      "verification_as_recorded": "institutional_bibliography_confirmed",
+      "author_labels": [
+        "Наташа Милићевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљева",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "наташа милићевић, „развлашћивање грађанства: случај миљка петровића-риже, индустријалца из краљева”, наша прошлост 9 (2008), 125–134. развлашћивање грађанства: случај миљка петровића-риже, индустријалца из краљева наташа милићевић"
+    },
+    {
+      "id": "BIB15J3-FN-062",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-062",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Никола Жутић, „Пресељење (уништење) српске авио-индустрије 1952–1961. – пример Икаруса”, Историја 20. века, бр. 1 (2002), 115–131.",
+      "title": "Пресељење (уништење) српске авио-индустрије 1952–1961. – пример Икаруса",
+      "verification": "V2",
+      "verification_as_recorded": "article_database_confirmed",
+      "author_labels": [
+        "Никола Жутић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T08"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "српске",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1952–1961"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "никола жутић, „пресељење (уништење) српске авио-индустрије 1952–1961. – пример икаруса”, историја 20. века, бр. 1 (2002), 115–131. пресељење (уништење) српске авио-индустрије 1952–1961. – пример икаруса никола жутић"
+    },
+    {
+      "id": "BIB15J3-FN-063",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-063",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драгиша Миљковић, Магнохром у Ранковићеву (Београд: Народна књига, 1952).",
+      "title": "Магнохром у Ранковићеву",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Драгиша Миљковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Ранковићево",
+          "matched_text": "Ранковићеву",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драгиша миљковић, магнохром у ранковићеву (београд: народна књига, 1952). магнохром у ранковићеву драгиша миљковић"
+    },
+    {
+      "id": "BIB15J3-FN-067",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-067",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Јасен, ур. Радиша Ж. Ковачевић (Краљево: [ШИК Јасен], [1985]), [102 стр.].",
+      "title": "Јасен",
+      "verification": "V4",
+      "verification_as_recorded": "copy_listing_partial",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "јасен, ур. радиша ж. ковачевић (краљево: [шик јасен], [1985]), [102 стр.]. јасен радиша ж. ковачевић"
+    },
+    {
+      "id": "BIB15J3-FN-069",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-069",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Жика Марковић, Слово по слово: „Слово” 1947–1987 (Краљево, 1987).",
+      "title": "Слово по слово: „Слово” 1947–1987",
+      "verification": "V4",
+      "verification_as_recorded": "contemporary_press_partial",
+      "author_labels": [
+        "Жика Марковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1947–1987"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "жика марковић, слово по слово: „слово” 1947–1987 (краљево, 1987). слово по слово: „слово” 1947–1987 жика марковић"
+    },
+    {
+      "id": "BIB15J3-FN-070",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-070",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Марко Славковић, Пола века „Каблара”: (1946–1996) (Краљево: Каблар, 1996).",
+      "title": "Пола века „Каблара”: (1946–1996)",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Марко Славковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1946–1996"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "марко славковић, пола века „каблара”: (1946–1996) (краљево: каблар, 1996). пола века „каблара”: (1946–1996) марко славковић"
+    },
+    {
+      "id": "BIB15J3-FN-081",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-081",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милан Матијевић, Мала привреда и могућности њеног развоја на подручју Краљева (Краљево: Друштво економиста, 1982).",
+      "title": "Мала привреда и могућности њеног развоја на подручју Краљева",
+      "verification": "V4",
+      "verification_as_recorded": "secondary_bibliography_title_variant",
+      "author_labels": [
+        "Милан Матијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљева",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милан матијевић, мала привреда и могућности њеног развоја на подручју краљева (краљево: друштво економиста, 1982). мала привреда и могућности њеног развоја на подручју краљева милан матијевић"
+    },
+    {
+      "id": "BIB15J3-FN-082",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-082",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милан Матијевић, Регионална привредна комора Краљево: 50 година са привредом (Краљево: Регионална привредна комора, 2012).",
+      "title": "Регионална привредна комора Краљево: 50 година са привредом",
+      "verification": "V3",
+      "verification_as_recorded": "secondary_bibliography_edition_confirmed",
+      "author_labels": [
+        "Милан Матијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милан матијевић, регионална привредна комора краљево: 50 година са привредом (краљево: регионална привредна комора, 2012). регионална привредна комора краљево: 50 година са привредом милан матијевић"
+    },
+    {
+      "id": "BIB15J3-FN-084",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN-084",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драгољуб Живковић, Структура слободног времена радника Фабрике вагона-Краљево (Краљево: Фабрика вагона, 1976).",
+      "title": "Структура слободног времена радника Фабрике вагона-Краљево",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Драгољуб Живковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драгољуб живковић, структура слободног времена радника фабрике вагона-краљево (краљево: фабрика вагона, 1976). структура слободног времена радника фабрике вагона-краљево драгољуб живковић"
+    },
+    {
+      "id": "BIB15J3-FN4-001",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-001",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Ана Боловић, Ана Цицовић и Александар Марушић, Када је град био бренд (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 21 стр.",
+      "title": "Када је град био бренд",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Ана Боловић",
+        "Ана Цицовић",
+        "Александар Марушић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "ана боловић, ана цицовић и александар марушић, када је град био бренд (горњи милановац: музеј рудничко-таковског краја, 2013), 21 стр. када је град био бренд ана боловић ана цицовић александар марушић"
+    },
+    {
+      "id": "BIB15J3-FN4-002",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-002",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Витомир Василић, „Административно-територијалне промене на територији општине Горњи Милановац 1815–1995“, Зборник радова Народног музеја XXXI (2001), 53–91.",
+      "title": "Административно-територијалне промене на територији општине Горњи Милановац 1815–1995",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Витомир Василић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T12"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњи Милановац",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1815–1995"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "витомир василић, „административно-територијалне промене на територији општине горњи милановац 1815–1995“, зборник радова народног музеја xxxi (2001), 53–91. административно-територијалне промене на територији општине горњи милановац 1815–1995 витомир василић"
+    },
+    {
+      "id": "BIB15J3-FN4-003",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-003",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Витомир Василић, „Хронологија административно-територијалних јединица на подручју општине Горњи Милановац од 1944/45. до 1995. године“, Зборник радова Народног музеја XXVIII (1998), 275–290.",
+      "title": "Хронологија административно-територијалних јединица на подручју општине Горњи Милановац од 1944/45. до 1995. године",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Витомир Василић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T12"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњи Милановац",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "витомир василић, „хронологија административно-територијалних јединица на подручју општине горњи милановац од 1944/45. до 1995. године“, зборник радова народног музеја xxviii (1998), 275–290. хронологија административно-територијалних јединица на подручју општине горњи милановац од 1944/45. до 1995. године витомир василић"
+    },
+    {
+      "id": "BIB15J3-FN4-004",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-004",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Мирчета Вемић, „Постанак и развој насеља Љиг и Белановица“, Зборник радова Географског института „Јован Цвијић“ САНУ 55 (2006), 87–104.",
+      "title": "Постанак и развој насеља Љиг и Белановица",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Мирчета Вемић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T04"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Љиг",
+          "matched_text": "Љиг",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Белановица",
+          "matched_text": "Белановица",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "мирчета вемић, „постанак и развој насеља љиг и белановица“, зборник радова географског института „јован цвијић“ сану 55 (2006), 87–104. постанак и развој насеља љиг и белановица мирчета вемић"
+    },
+    {
+      "id": "BIB15J3-FN4-005",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-005",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Године за незаборав: привредни развој општине Горњи Милановац 1948–1998, ур. Б. Ломовић и Р. Мандић (Горњи Милановац, 2000 [година према секундарном извору; 2001 у другом наводу]).",
+      "title": "Године за незаборав: привредни развој општине Горњи Милановац 1948–1998",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњи Милановац",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1948–1998"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "године за незаборав: привредни развој општине горњи милановац 1948–1998, ур. б. ломовић и р. мандић (горњи милановац, 2000 [година према секундарном извору; 2001 у другом наводу]). године за незаборав: привредни развој општине горњи милановац 1948–1998 б. ломовић р. мандић"
+    },
+    {
+      "id": "BIB15J3-FN4-006",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-006",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Горњи Милановац и таковски крај, ур. М. Глишић (Горњи Милановац, 1987).",
+      "title": "Горњи Милановац и таковски крај",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњи Милановац",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "горњи милановац и таковски крај, ур. м. глишић (горњи милановац, 1987). горњи милановац и таковски крај м. глишић"
+    },
+    {
+      "id": "BIB15J3-FN4-008",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-008",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милена Драгићевић-Шешић, „Очување културног идентитета и колективног сећања села као услов интегралног развоја“, Зборник Матице српске за друштвене науке 90 (1991), 45–57.",
+      "title": "Очување културног идентитета и колективног сећања села као услов интегралног развоја",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Милена Драгићевић-Шешић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милена драгићевић-шешић, „очување културног идентитета и колективног сећања села као услов интегралног развоја“, зборник матице српске за друштвене науке 90 (1991), 45–57. очување културног идентитета и колективног сећања села као услов интегралног развоја милена драгићевић-шешић"
+    },
+    {
+      "id": "BIB15J3-FN4-010",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-010",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Leksikon YU mitologije, ur. Iris Adrić, Vladimir Arsenijević i Đorđe Matić (Beograd: Rende; Zagreb: Postscriptum, 2004), 463 str.",
+      "title": "Leksikon YU mitologije",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T14"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "leksikon yu mitologije, ur. iris adrić, vladimir arsenijević i đorđe matić (beograd: rende; zagreb: postscriptum, 2004), 463 str. leksikon yu mitologije iris adrić vladimir arsenijević đorđe matić"
+    },
+    {
+      "id": "BIB15J3-FN4-011",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-011",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Петар Мирковић, „Утицај миграционих кретања на пољопривреду и село“, Зборник Матице српске за друштвене науке 90 (1991), 101–108.",
+      "title": "Утицај миграционих кретања на пољопривреду и село",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Петар Мирковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T10"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "петар мирковић, „утицај миграционих кретања на пољопривреду и село“, зборник матице српске за друштвене науке 90 (1991), 101–108. утицај миграционих кретања на пољопривреду и село петар мирковић"
+    },
+    {
+      "id": "BIB15J3-FN4-012",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-012",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драгољуб Б. Милановић, Страгари и његово уже гравитационо подручје (Београд: Српско географско друштво, 2011).",
+      "title": "Страгари и његово уже гравитационо подручје",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Драгољуб Б. Милановић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T04"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Страгари",
+          "matched_text": "Страгари",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драгољуб б. милановић, страгари и његово уже гравитационо подручје (београд: српско географско друштво, 2011). страгари и његово уже гравитационо подручје драгољуб б. милановић"
+    },
+    {
+      "id": "BIB15J3-FN4-013",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-013",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Радмила Милетић, „Просторно-развојна обележја индустрије у општини Љиг“, Зборник радова Географског института „Јован Цвијић“ САНУ 55 (2006), 143–164.",
+      "title": "Просторно-развојна обележја индустрије у општини Љиг",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Радмила Милетић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Љиг",
+          "matched_text": "Љиг",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "радмила милетић, „просторно-развојна обележја индустрије у општини љиг“, зборник радова географског института „јован цвијић“ сану 55 (2006), 143–164. просторно-развојна обележја индустрије у општини љиг радмила милетић"
+    },
+    {
+      "id": "BIB15J3-FN4-014",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-014",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драган Милошевић, Рудничка хроника, прир. Радован Караулић (Горњи Милановац: Удружење Рудничана; Доситеј, 2005), 244 стр.",
+      "title": "Рудничка хроника",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Драган Милошевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Рудник",
+          "matched_text": "Рудничка",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драган милошевић, рудничка хроника, прир. радован караулић (горњи милановац: удружење рудничана; доситеј, 2005), 244 стр. рудничка хроника драган милошевић радован караулић"
+    },
+    {
+      "id": "BIB15J3-FN4-017",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-017",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "D. M. Papić, Privredni razvoj Gornjeg Milanovca (Gornji Milanovac, 1980).",
+      "title": "Privredni razvoj Gornjeg Milanovca",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "D. M. Papić"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Gornjeg Milanovca",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "d. m. papić, privredni razvoj gornjeg milanovca (gornji milanovac, 1980). privredni razvoj gornjeg milanovca d. m. papić"
+    },
+    {
+      "id": "BIB15J3-FN4-018",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-018",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Миодраг Перкић, Босута: село у Качеру (Аранђеловац: Народна библиотека „Свети Сава“; Културно-просветна заједница Србије, 2001).",
+      "title": "Босута: село у Качеру",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Миодраг Перкић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T13"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Качер",
+          "matched_text": "Качеру",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "миодраг перкић, босута: село у качеру (аранђеловац: народна библиотека „свети сава“; културно-просветна заједница србије, 2001). босута: село у качеру миодраг перкић"
+    },
+    {
+      "id": "BIB15J3-FN4-019",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-019",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Миодраг Перкић, Драгољ: село у Качеру (Београд–Аранђеловац–Горњи Милановац, 2004).",
+      "title": "Драгољ: село у Качеру",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Миодраг Перкић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T13"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Качер",
+          "matched_text": "Качеру",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "миодраг перкић, драгољ: село у качеру (београд–аранђеловац–горњи милановац, 2004). драгољ: село у качеру миодраг перкић"
+    },
+    {
+      "id": "BIB15J3-FN4-020",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-020",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Момчило Радовановић и Миодраг Јаћимовић, Белановица (Белановица, 1974).",
+      "title": "Белановица",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Момчило Радовановић",
+        "Миодраг Јаћимовић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Белановица",
+          "matched_text": "Белановица",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "момчило радовановић и миодраг јаћимовић, белановица (белановица, 1974). белановица момчило радовановић миодраг јаћимовић"
+    },
+    {
+      "id": "BIB15J3-FN4-022",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-022",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Олга Савић, „Љиг: природни и друштвени услови развоја“, Зборник радова Географског института „Јован Цвијић“ САНУ 24 (1972), 225–272.",
+      "title": "Љиг: природни и друштвени услови развоја",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Олга Савић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T04"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Љиг",
+          "matched_text": "Љиг",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "олга савић, „љиг: природни и друштвени услови развоја“, зборник радова географског института „јован цвијић“ сану 24 (1972), 225–272. љиг: природни и друштвени услови развоја олга савић"
+    },
+    {
+      "id": "BIB15J3-FN4-026",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-026",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Живадин М. Стевановић, Постанак и развитак Горњег Милановца (1968), 71 стр.",
+      "title": "Постанак и развитак Горњег Милановца",
+      "verification": "V3",
+      "verification_as_recorded": "V3",
+      "author_labels": [
+        "Живадин М. Стевановић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњег Милановца",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "живадин м. стевановић, постанак и развитак горњег милановца (1968), 71 стр. постанак и развитак горњег милановца живадин м. стевановић"
+    },
+    {
+      "id": "BIB15J3-FN4-028",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-028",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Мирослав Тимотијевић, Таковски устанак – српске Цвети: о јавном заједничком сећању и заборављању у симболичној политици званичне репрезентативне културе (Београд: Историјски музеј Србије; Филозофски факултет, 2012), 596 стр.",
+      "title": "Таковски устанак – српске Цвети: о јавном заједничком сећању и заборављању у симболичној политици званичне репрезентативне културе",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Мирослав Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "српске",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "мирослав тимотијевић, таковски устанак – српске цвети: о јавном заједничком сећању и заборављању у симболичној политици званичне репрезентативне културе (београд: историјски музеј србије; филозофски факултет, 2012), 596 стр. таковски устанак – српске цвети: о јавном заједничком сећању и заборављању у симболичној политици званичне репрезентативне културе мирослав тимотијевић"
+    },
+    {
+      "id": "BIB15J3-FN4-029",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-029",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Ј. Томовић, Белешке са поуком и истином уместо штита (Горњи Милановац, 2010).",
+      "title": "Белешке са поуком и истином уместо штита",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Ј. Томовић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "ј. томовић, белешке са поуком и истином уместо штита (горњи милановац, 2010). белешке са поуком и истином уместо штита ј. томовић"
+    },
+    {
+      "id": "BIB15J3-FN4-031",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-031",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Марко Филиповић и Јасмина Ђурђевић, „Демографске промене у градовима централне Србије – компаративна анализа“, Архитектура и урбанизам 20–21 (2007), 101–111.",
+      "title": "Демографске промене у градовима централне Србије – компаративна анализа",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [
+        "Марко Филиповић",
+        "Јасмина Ђурђевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T10"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Србије",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "марко филиповић и јасмина ђурђевић, „демографске промене у градовима централне србије – компаративна анализа“, архитектура и урбанизам 20–21 (2007), 101–111. демографске промене у градовима централне србије – компаративна анализа марко филиповић јасмина ђурђевић"
+    },
+    {
+      "id": "BIB15J3-FN4-033",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-033",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Слободан Вучићевић, Горња Врбава (Београд: Културно-просветна заједница Србије, 2011).",
+      "title": "Горња Врбава",
+      "verification": "V3",
+      "verification_as_recorded": "V3",
+      "author_labels": [
+        "Слободан Вучићевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T13"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "слободан вучићевић, горња врбава (београд: културно-просветна заједница србије, 2011). горња врбава слободан вучићевић"
+    },
+    {
+      "id": "BIB15J3-FN4-037",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-037",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Између игре и подвига: ко је и како стварао Дечје новине (Горњи Милановац–Београд, 1996).",
+      "title": "Између игре и подвига: ко је и како стварао Дечје новине",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "између игре и подвига: ко је и како стварао дечје новине (горњи милановац–београд, 1996). између игре и подвига: ко је и како стварао дечје новине"
+    },
+    {
+      "id": "BIB15J3-FN4-039",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-039",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драгољуб Милановић, Општина Топола (Београд: Српско географско друштво, 2000).",
+      "title": "Општина Топола",
+      "verification": "V4",
+      "verification_as_recorded": "V4",
+      "author_labels": [
+        "Драгољуб Милановић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T04"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Топола",
+          "matched_text": "Топола",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драгољуб милановић, општина топола (београд: српско географско друштво, 2000). општина топола драгољуб милановић"
+    },
+    {
+      "id": "BIB15J3-FN4-053",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-FN4-053",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Александар Марушић, „Привреда“, у: Рудник: шапат висина, ур. Борисав Челиковић и Милојко Кнежевић (Београд: Службени гласник, 2014), 764–806.",
+      "title": "Привреда",
+      "verification": "V3",
+      "verification_as_recorded": "user_bibliographic_confirmation",
+      "author_labels": [
+        "Александар Марушић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "александар марушић, „привреда“, у: рудник: шапат висина, ур. борисав челиковић и милојко кнежевић (београд: службени гласник, 2014), 764–806. привреда александар марушић"
+    },
+    {
+      "id": "BIB15J3-MT-027",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-027",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, Саша Савовић, Равна гора (Београд: Службени гласник, 2014), 291 стр.",
+      "title": "Равна гора",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић",
+        "Саша Савовић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, саша савовић, равна гора (београд: службени гласник, 2014), 291 стр. равна гора милош тимотијевић саша савовић"
+    },
+    {
+      "id": "BIB15J3-MT-035",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-035",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, Чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи (Чачак: Народни музеј Чачак, 2013), 128 стр.",
+      "title": "Чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачак",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1944–1990"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи (чачак: народни музеј чачак, 2013), 128 стр. чачак у доба социјализма (1944–1990): фотографија као репрезент политичке моћи милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-036",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-036",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, Седамдесет година од победе над фашизмом (1945–2015) (Чачак: Народни музеј Чачак, 2015), 94 стр.",
+      "title": "Седамдесет година од победе над фашизмом (1945–2015)",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1945–2015"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, седамдесет година од победе над фашизмом (1945–2015) (чачак: народни музеј чачак, 2015), 94 стр. седамдесет година од победе над фашизмом (1945–2015) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-037",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-037",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Лидија Никитовић, Радивоје Бојовић, Делфина Рајић, Милица Дрињаковић, Снежана Ашанин, Милош Тимотијевић, Ивана Ћирјаковић, Катарина Дмитровић, Дејан Петровић, Пола века Народног музеја у Чачку 1952–2002 (Чачак: Народни музеј Чачак, 2002), 27 стр.",
+      "title": "Пола века Народног музеја у Чачку 1952–2002",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Лидија Никитовић",
+        "Радивоје Бојовић",
+        "Делфина Рајић",
+        "Милица Дрињаковић",
+        "Снежана Ашанин",
+        "Милош Тимотијевић",
+        "Ивана Ћирјаковић",
+        "Катарина Дмитровић",
+        "Дејан Петровић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1952–2002"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "лидија никитовић, радивоје бојовић, делфина рајић, милица дрињаковић, снежана ашанин, милош тимотијевић, ивана ћирјаковић, катарина дмитровић, дејан петровић, пола века народног музеја у чачку 1952–2002 (чачак: народни музеј чачак, 2002), 27 стр. пола века народног музеја у чачку 1952–2002 лидија никитовић радивоје бојовић делфина рајић милица дрињаковић снежана ашанин милош тимотијевић ивана ћирјаковић катарина дмитровић дејан петровић"
+    },
+    {
+      "id": "BIB15J3-MT-039",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-039",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Биљана Чкоњевић, Александра Гојгић, Марина Котарац, Делфина Рајић, Радивоје Бојовић, Милош Тимотијевић, Ивана Ћирјаковић, Благо Народног музеја: истраживања 2002–2012 (Чачак: Народни музеј Чачак, 2012), 45 стр.",
+      "title": "Благо Народног музеја: истраживања 2002–2012",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Биљана Чкоњевић",
+        "Александра Гојгић",
+        "Марина Котарац",
+        "Делфина Рајић",
+        "Радивоје Бојовић",
+        "Милош Тимотијевић",
+        "Ивана Ћирјаковић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "2002–2012"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "биљана чкоњевић, александра гојгић, марина котарац, делфина рајић, радивоје бојовић, милош тимотијевић, ивана ћирјаковић, благо народног музеја: истраживања 2002–2012 (чачак: народни музеј чачак, 2012), 45 стр. благо народног музеја: истраживања 2002–2012 биљана чкоњевић александра гојгић марина котарац делфина рајић радивоје бојовић милош тимотијевић ивана ћирјаковић"
+    },
+    {
+      "id": "BIB15J3-MT-044",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-044",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Паланачки живот у доба социјализма”, у: Миодраг Јаћимовић, Предајте се, Срби (Београд, 2008), 147–155.",
+      "title": "Паланачки живот у доба социјализма",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T14"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „паланачки живот у доба социјализма”, у: миодраг јаћимовић, предајте се, срби (београд, 2008), 147–155. паланачки живот у доба социјализма милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-045",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-045",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Дуг пут оснивања Музеја у Чачку”, у: Споменица Народног музеја у Чачку 1952–2012, ур. Делфина Рајић (Чачак: Народни музеј Чачак, 2013), 5–13.",
+      "title": "Дуг пут оснивања Музеја у Чачку",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „дуг пут оснивања музеја у чачку”, у: споменица народног музеја у чачку 1952–2012, ур. делфина рајић (чачак: народни музеј чачак, 2013), 5–13. дуг пут оснивања музеја у чачку милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-046",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-046",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Шест деценија рада Народног музеја у Чачку (1952–2012)”, у: Споменица Народног музеја у Чачку 1952–2012, ур. Делфина Рајић (Чачак: Народни музеј Чачак, 2013), 15–111.",
+      "title": "Шест деценија рада Народног музеја у Чачку (1952–2012)",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1952–2012"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „шест деценија рада народног музеја у чачку (1952–2012)”, у: споменица народног музеја у чачку 1952–2012, ур. делфина рајић (чачак: народни музеј чачак, 2013), 15–111. шест деценија рада народног музеја у чачку (1952–2012) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-047",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-047",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76.",
+      "title": "Моје тајно благо у чачанском музеју",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић",
+        "Биљана Чкоњевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "чачанском",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, биљана чкоњевић, „моје тајно благо у чачанском музеју”, у: моје тајно благо: нови погледи ка наслеђу, ур. ана боловић, александар марушић, вишња кисић (горњи милановац: музеј рудничко-таковског краја, 2013), 66–76. моје тајно благо у чачанском музеју милош тимотијевић биљана чкоњевић"
+    },
+    {
+      "id": "BIB15J3-MT-048",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-048",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „’Код туцања у главу важно је не пропустити ни један дан’: фотографија као репрезент политичке моћи Јосипа Броза Тита (1944–1980)”, у: Тито и Срби: злочинац на челу колоне (Београд, 2013), 217–235.",
+      "title": "’Код туцања у главу важно је не пропустити ни један дан’: фотографија као репрезент политичке моћи Јосипа Броза Тита (1944–1980)",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1944–1980"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „’код туцања у главу важно је не пропустити ни један дан’: фотографија као репрезент политичке моћи јосипа броза тита (1944–1980)”, у: тито и срби: злочинац на челу колоне (београд, 2013), 217–235. ’код туцања у главу важно је не пропустити ни један дан’: фотографија као репрезент политичке моћи јосипа броза тита (1944–1980) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-050",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491.",
+      "title": "У социјалистичкој Југославији 1944–1990",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Југославији",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1944–1990"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „у социјалистичкој југославији 1944–1990”, у: рудник: шапат висина, ур. борисав челиковић, милојко кнежевић (београд: службени гласник, 2014), 459–491. у социјалистичкој југославији 1944–1990 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-055",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-055",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Спорт и идентитет града: једно интимно сведочанство о Чачку и кошарци”, у: Зоран Антоновић, Највеће победе Борца: мала сентиментална историја једног великог клуба — 75 година КК Борац (Чачак: Народни музеј Чачак, 2022), 162–165.",
+      "title": "Спорт и идентитет града: једно интимно сведочанство о Чачку и кошарци",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „спорт и идентитет града: једно интимно сведочанство о чачку и кошарци”, у: зоран антоновић, највеће победе борца: мала сентиментална историја једног великог клуба — 75 година кк борац (чачак: народни музеј чачак, 2022), 162–165. спорт и идентитет града: једно интимно сведочанство о чачку и кошарци милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-056",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-056",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Zlatna medalja iz Indijanopolisa i konstrukcija modernog nacionalnog identiteta Srbije”, u: Nenad Kiš, Bilo jednom u Indijanopolisu (Beograd: Albion Books; Košarkaški savez Srbije, 2024), 19–23.",
+      "title": "Zlatna medalja iz Indijanopolisa i konstrukcija modernog nacionalnog identiteta Srbije",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Srbije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „zlatna medalja iz indijanopolisa i konstrukcija modernog nacionalnog identiteta srbije”, u: nenad kiš, bilo jednom u indijanopolisu (beograd: albion books; košarkaški savez srbije, 2024), 19–23. zlatna medalja iz indijanopolisa i konstrukcija modernog nacionalnog identiteta srbije милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-060",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-060",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Таково и Равна Гора: ’старо’ и ’ново’ митско место”, у: Два века Другог српског устанка, Митолошки зборник 34 (Рача–Горњи Милановац, 2015), 311–344.",
+      "title": "Таково и Равна Гора: ’старо’ и ’ново’ митско место",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „таково и равна гора: ’старо’ и ’ново’ митско место”, у: два века другог српског устанка, митолошки зборник 34 (рача–горњи милановац, 2015), 311–344. таково и равна гора: ’старо’ и ’ново’ митско место милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-061",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-061",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Бој на Љубићу у званичној репрезентативној култури Чачка током XIX и XX века”, у: Српска револуција и обнова државности Србије: двеста година од Другог српског устанка, ур. Радомир Ј. Поповић (Београд: Историјски институт; Чачак: МИАЧ, 2016), 215–241.",
+      "title": "Бој на Љубићу у званичној репрезентативној култури Чачка током XIX и XX века",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачка",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „бој на љубићу у званичној репрезентативној култури чачка током xix и xx века”, у: српска револуција и обнова државности србије: двеста година од другог српског устанка, ур. радомир ј. поповић (београд: историјски институт; чачак: миач, 2016), 215–241. бој на љубићу у званичној репрезентативној култури чачка током xix и xx века милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-063",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-063",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Градски центар и архитектонско наслеђе социјализма: случај Чачка (1944–1990)”, у: Архитектура, урбанизам и уметност = Architecture, Urbanism and Art: proceedings (Међународна конференција Наслеђе социјализма) (Београд: Архив Србије; Љубљана: Форум словенских култура, 2019), 147–198.",
+      "title": "Градски центар и архитектонско наслеђе социјализма: случај Чачка (1944–1990)",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T05"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачка",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1944–1990"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „градски центар и архитектонско наслеђе социјализма: случај чачка (1944–1990)”, у: архитектура, урбанизам и уметност = architecture, urbanism and art: proceedings (међународна конференција наслеђе социјализма) (београд: архив србије; љубљана: форум словенских култура, 2019), 147–198. градски центар и архитектонско наслеђе социјализма: случај чачка (1944–1990) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-070",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-070",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Електрификација Србије после 1945. и подизање хидроелектрана у Овчарско-кабларској клисури”, у: Zbornik radova: 27. Međunarodna DQM konferencija Upravljanje kvalitetom i pouzdanošću ICDQM-2024 (Чачак: Istraživački centar DQM, 2024), 43–58.",
+      "title": "Електрификација Србије после 1945. и подизање хидроелектрана у Овчарско-кабларској клисури",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T09"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Србије",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Овчарско-кабларска клисура",
+          "matched_text": "Овчарско-кабларској клисури",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „електрификација србије после 1945. и подизање хидроелектрана у овчарско-кабларској клисури”, у: zbornik radova: 27. međunarodna dqm konferencija upravljanje kvalitetom i pouzdanošću icdqm-2024 (чачак: istraživački centar dqm, 2024), 43–58. електрификација србије после 1945. и подизање хидроелектрана у овчарско-кабларској клисури милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-072",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-072",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Оснивање и рад предузећа ‘Слобода – Чачак’ 1948–1958”, у: Zbornik radova: ICDQM-2025 (Чачак: Istraživački centar DQM, 2025), 33–43.",
+      "title": "Оснивање и рад предузећа ‘Слобода – Чачак’ 1948–1958",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T08"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачак",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1948–1958"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „оснивање и рад предузећа ‘слобода – чачак’ 1948–1958”, у: zbornik radova: icdqm-2025 (чачак: istraživački centar dqm, 2025), 33–43. оснивање и рад предузећа ‘слобода – чачак’ 1948–1958 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-079",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-079",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Називи улица Чачка 1893–1992: један век изграђивања колективног идентитета”, Годишњак за друштвену историју VII, 2–3 (2000), 221–250.",
+      "title": "Називи улица Чачка 1893–1992: један век изграђивања колективног идентитета",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачка",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1893–1992"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „називи улица чачка 1893–1992: један век изграђивања колективног идентитета”, годишњак за друштвену историју vii, 2–3 (2000), 221–250. називи улица чачка 1893–1992: један век изграђивања колективног идентитета милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-082",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-082",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Народни музеј Чачак 1952–2002”, Зборник радова Народног музеја XXXI (2001), 247–251, 283–285.",
+      "title": "Народни музеј Чачак 1952–2002",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачак",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1952–2002"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „народни музеј чачак 1952–2002”, зборник радова народног музеја xxxi (2001), 247–251, 283–285. народни музеј чачак 1952–2002 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-084",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-084",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Борба традиција: називи улица у Чачку 1893–2005”, Зборник радова Народног музеја XXXIV (2004), 75–106.",
+      "title": "Борба традиција: називи улица у Чачку 1893–2005",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1893–2005"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „борба традиција: називи улица у чачку 1893–2005”, зборник радова народног музеја xxxiv (2004), 75–106. борба традиција: називи улица у чачку 1893–2005 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-086",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-086",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Између ’старе’ и ’нове’ вере: религиозност у чачанском крају током XX века (други део)”, Зборник радова Народног музеја XXXVII (2007), 169–200.",
+      "title": "Између ’старе’ и ’нове’ вере: религиозност у чачанском крају током XX века (други део)",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T13"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "чачанском",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „између ’старе’ и ’нове’ вере: религиозност у чачанском крају током xx века (други део)”, зборник радова народног музеја xxxvii (2007), 169–200. између ’старе’ и ’нове’ вере: религиозност у чачанском крају током xx века (други део) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-089",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-089",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Манастир Стјеник под Јелицом: стварна и измишљена традиција”, Годишњак за друштвену историју XV, 1–3 (2008), 79–104.",
+      "title": "Манастир Стјеник под Јелицом: стварна и измишљена традиција",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „манастир стјеник под јелицом: стварна и измишљена традиција”, годишњак за друштвену историју xv, 1–3 (2008), 79–104. манастир стјеник под јелицом: стварна и измишљена традиција милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-094",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-094",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „’Иако телесно ви нисте живи, ви зрачите на нас као жива бића’: изградња спомен-костурнице и обликовање Централног трга у Чачку 1945–1955”, Зборник радова Народног музеја XLIII (2013), 127–169.",
+      "title": "’Иако телесно ви нисте живи, ви зрачите на нас као жива бића’: изградња спомен-костурнице и обликовање Централног трга у Чачку 1945–1955",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1945–1955"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „’иако телесно ви нисте живи, ви зрачите на нас као жива бића’: изградња спомен-костурнице и обликовање централног трга у чачку 1945–1955”, зборник радова народног музеја xliii (2013), 127–169. ’иако телесно ви нисте живи, ви зрачите на нас као жива бића’: изградња спомен-костурнице и обликовање централног трга у чачку 1945–1955 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-095",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-095",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „70 година од победе над фашизмом у Србији (1945–2015)”, Наша прошлост 15 (2014), 173–189.",
+      "title": "70 година од победе над фашизмом у Србији (1945–2015)",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Србији",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1945–2015"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „70 година од победе над фашизмом у србији (1945–2015)”, наша прошлост 15 (2014), 173–189. 70 година од победе над фашизмом у србији (1945–2015) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-096",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-096",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Симболички и ’стварни’ значај подручја планине Рудник у социјалистичкој Југославији (1944–1990)”, Зборник радова Музеја рудничко-таковског краја 7 (2014), 175–203.",
+      "title": "Симболички и ’стварни’ значај подручја планине Рудник у социјалистичкој Југославији (1944–1990)",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T03"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Рудник",
+          "matched_text": "планине Рудник",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Југославија",
+          "matched_text": "Југославији",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1944–1990"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „симболички и ’стварни’ значај подручја планине рудник у социјалистичкој југославији (1944–1990)”, зборник радова музеја рудничко-таковског краја 7 (2014), 175–203. симболички и ’стварни’ значај подручја планине рудник у социјалистичкој југославији (1944–1990) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-098",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-098",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Комунизам као нова религија”, Људи говоре 25–26 (2015), 256–271.",
+      "title": "Комунизам као нова религија",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „комунизам као нова религија”, људи говоре 25–26 (2015), 256–271. комунизам као нова религија милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-100",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-100",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Култ светитеља, места сећања и политички митови: пример манастира Вујан, гробне цркве породице Луњевица”, Годишњак за друштвену историју XXIII, 3 (2016), 33–63.",
+      "title": "Култ светитеља, места сећања и политички митови: пример манастира Вујан, гробне цркве породице Луњевица",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „култ светитеља, места сећања и политички митови: пример манастира вујан, гробне цркве породице луњевица”, годишњак за друштвену историју xxiii, 3 (2016), 33–63. култ светитеља, места сећања и политички митови: пример манастира вујан, гробне цркве породице луњевица милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-101",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-101",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Историјско одељење Народног музеја у Чачку: повест баштињења и структура сталне поставке (1953–2006)”, Зборник радова Народног музеја XLVI (2016), 85–96.",
+      "title": "Историјско одељење Народног музеја у Чачку: повест баштињења и структура сталне поставке (1953–2006)",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1953–2006"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „историјско одељење народног музеја у чачку: повест баштињења и структура сталне поставке (1953–2006)”, зборник радова народног музеја xlvi (2016), 85–96. историјско одељење народног музеја у чачку: повест баштињења и структура сталне поставке (1953–2006) милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-115",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-115",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Кошарка у Чачку 1940–1951”, Зборник радова Народног музеја LI–LII (2021–2022), 299–341.",
+      "title": "Кошарка у Чачку 1940–1951",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1940–1951"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „кошарка у чачку 1940–1951”, зборник радова народног музеја li–lii (2021–2022), 299–341. кошарка у чачку 1940–1951 милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-119",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-119",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Кошарка и конструкција локалног идентитета Чачка”, Зборник радова Народног музеја LIII (2023), 141–151.",
+      "title": "Кошарка и конструкција локалног идентитета Чачка",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачка",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „кошарка и конструкција локалног идентитета чачка”, зборник радова народног музеја liii (2023), 141–151. кошарка и конструкција локалног идентитета чачка милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-121",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-121",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Стална музејска поставка ’Устанци и ратови 1804–1941’ у Конаку Јована Обреновића у Чачку”, Зборник радова Народног музеја LIV (2024), 157–175.",
+      "title": "Стална музејска поставка ’Устанци и ратови 1804–1941’ у Конаку Јована Обреновића у Чачку",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T16"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1804–1941"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „стална музејска поставка ’устанци и ратови 1804–1941’ у конаку јована обреновића у чачку”, зборник радова народног музеја liv (2024), 157–175. стална музејска поставка ’устанци и ратови 1804–1941’ у конаку јована обреновића у чачку милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-123",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-123",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „’Икона Халијард’: један пример савременог конструисања српско-америчког савезништва у Другом светском рату”, Годишњак за друштвену историју XXXI, 3 (2024), 41–67.",
+      "title": "’Икона Халијард’: један пример савременог конструисања српско-америчког савезништва у Другом светском рату",
+      "verification": "V3",
+      "verification_as_recorded": "author_bibliography_landing_metadata",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "српско",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „’икона халијард’: један пример савременог конструисања српско-америчког савезништва у другом светском рату”, годишњак за друштвену историју xxxi, 3 (2024), 41–67. ’икона халијард’: један пример савременог конструисања српско-америчког савезништва у другом светском рату милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-131",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-131",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Делфина Рајић, Милош Тимотијевић, „Стварање ’Српске свете горе’: Овчарско-кабларски манастири од XIV до краја XX века”, Зборник радова Народног музеја XXXII (2002), 53–116.",
+      "title": "Стварање ’Српске свете горе’: Овчарско-кабларски манастири од XIV до краја XX века",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Делфина Рајић",
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T22"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Србија",
+          "matched_text": "Српске",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "делфина рајић, милош тимотијевић, „стварање ’српске свете горе’: овчарско-кабларски манастири од xiv до краја xx века”, зборник радова народног музеја xxxii (2002), 53–116. стварање ’српске свете горе’: овчарско-кабларски манастири од xiv до краја xx века делфина рајић милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-MT-145",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-145",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, Милан Лишанчић, „Концепт сталне поставке ’Музеја кошарке’ у Чачку”, Зборник радова Народног музеја LIII (2023), 175–188.",
+      "title": "Концепт сталне поставке ’Музеја кошарке’ у Чачку",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић",
+        "Милан Лишанчић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T17"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, милан лишанчић, „концепт сталне поставке ’музеја кошарке’ у чачку”, зборник радова народног музеја liii (2023), 175–188. концепт сталне поставке ’музеја кошарке’ у чачку милош тимотијевић милан лишанчић"
+    },
+    {
+      "id": "BIB15J3-MT-173",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-173",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Библиографија Зборника радова Народног музеја I–XXX”, Зборник радова Народног музеја XXX (2000), 289–312.",
+      "title": "Библиографија Зборника радова Народног музеја I–XXX",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T26"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „библиографија зборника радова народног музеја i–xxx”, зборник радова народног музеја xxx (2000), 289–312. библиографија зборника радова народног музеја i–xxx милош тимотијевић"
+    },
+    {
+      "id": "BIB15J3-NBS-005",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-NBS-005",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Драган Павловић, Добровољно ватрогасно друштво „Магнохром”: 45: 1954–1999 ([Краљево: Добровољно ватрогасно друштво „Магнохром”, 1999]).",
+      "title": "Добровољно ватрогасно друштво „Магнохром”: 45: 1954–1999",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Драган Павловић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [
+        "1954–1999"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "драган павловић, добровољно ватрогасно друштво „магнохром”: 45: 1954–1999 ([краљево: добровољно ватрогасно друштво „магнохром”, 1999]). добровољно ватрогасно друштво „магнохром”: 45: 1954–1999 драган павловић"
+    },
+    {
+      "id": "BIB15J3-NBS-008",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-NBS-008",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Александар Пауновић, Био једном један Magnohrom (Краљево: Историјски архив Краљево, 2026).",
+      "title": "Био једном један Magnohrom",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Александар Пауновић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T07"
+      ],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "александар пауновић, био једном један magnohrom (краљево: историјски архив краљево, 2026). био једном један magnohrom александар пауновић"
+    },
+    {
+      "id": "BIB15J3-NBS-015",
+      "iri": "https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-NBS-015",
+      "layer": "bibliography",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Milorad Simić, „Strukturne promene u industriji Jugoslavije izazvane tehničkim progresom”, Privredna izgradnja 18, br. 4 (1972): 5–24.",
+      "title": "Strukturne promene u industriji Jugoslavije izazvane tehničkim progresom",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Milorad Simić"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [
+        "T06"
+      ],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "milorad simić, „strukturne promene u industriji jugoslavije izazvane tehničkim progresom”, privredna izgradnja 18, br. 4 (1972): 5–24. strukturne promene u industriji jugoslavije izazvane tehničkim progresom milorad simić"
+    },
+    {
+      "id": "SRC15J3-FN-023",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN-023",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Zapisnici sa sednica Politbiroa Centralnog komiteta KPJ (11. jun 1945 – 7. jul 1948), prir. Branko Petranović (Beograd: Arhiv Jugoslavije; Službeni list SRJ, 1995).",
+      "title": "Zapisnici sa sednica Politbiroa Centralnog komiteta KPJ (11. jun 1945 – 7. jul 1948)",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_confirmed",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Објављена збирка докумената",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "zapisnici sa sednica politbiroa centralnog komiteta kpj (11. jun 1945 – 7. jul 1948), prir. branko petranović (beograd: arhiv jugoslavije; službeni list srj, 1995). zapisnici sa sednica politbiroa centralnog komiteta kpj (11. jun 1945 – 7. jul 1948) branko petranović"
+    },
+    {
+      "id": "SRC15J3-FN-071",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN-071",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Друштвени план Народног одбора среза Жичког – Краљево за 1954. годину: са документацијом (Краљево: [б. и.], 1954).",
+      "title": "Друштвени план Народног одбора среза жичког – Краљево за 1954. годину: са документацијом",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Плански документ",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "друштвени план народног одбора среза жичког – краљево за 1954. годину: са документацијом (краљево: [б. и.], 1954). друштвени план народног одбора среза жичког – краљево за 1954. годину: са документацијом"
+    },
+    {
+      "id": "SRC15J3-FN-072",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN-072",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Друштвени план среза Жичког – Краљево: за 1955 год.: са документацијом (Краљево: Народни одбор среза жичког, 1955).",
+      "title": "Друштвени план среза Жичког – Краљево: за 1955 год.: са документацијом",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Плански документ",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "друштвени план среза жичког – краљево: за 1955 год.: са документацијом (краљево: народни одбор среза жичког, 1955). друштвени план среза жичког – краљево: за 1955 год.: са документацијом"
+    },
+    {
+      "id": "SRC15J3-FN-077",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN-077",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Statistički godišnjak Jugoslavije 1971, god. XVIII (Beograd: Savezni zavod za statistiku, 1971).",
+      "title": "Statistički godišnjak Jugoslavije 1971",
+      "verification": "V2",
+      "verification_as_recorded": "official_digitized_metadata",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavije",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Статистички годишњак",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "statistički godišnjak jugoslavije 1971, god. xviii (beograd: savezni zavod za statistiku, 1971). statistički godišnjak jugoslavije 1971"
+    },
+    {
+      "id": "SRC15J3-FN-078",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN-078",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Привредни адресар среза Краљево (Краљево: Ибарске новости, 1964).",
+      "title": "Привредни адресар среза Краљево",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Привредни адресар",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "привредни адресар среза краљево (краљево: ибарске новости, 1964). привредни адресар среза краљево"
+    },
+    {
+      "id": "SRC15J3-FN4-044",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN4-044",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Просторни план града Крагујевца (Крагујевац, 2009), Службени лист града Крагујевца 32/2009.",
+      "title": "Просторни план града Крагујевца",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Крагујевац",
+          "matched_text": "Крагујевца",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Плански документ",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "просторни план града крагујевца (крагујевац, 2009), службени лист града крагујевца 32/2009. просторни план града крагујевца"
+    },
+    {
+      "id": "SRC15J3-FN4-046",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN4-046",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Просторни план општине Топола (Топола, 2011).",
+      "title": "Просторни план општине Топола",
+      "verification": "V3",
+      "verification_as_recorded": "V3",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Топола",
+          "matched_text": "Топола",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Плански документ",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "просторни план општине топола (топола, 2011). просторни план општине топола"
+    },
+    {
+      "id": "SRC15J3-FN4-052",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-FN4-052",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Стратегија одрживог развоја општине Горњи Милановац 2012–2021 (Горњи Милановац, 2012).",
+      "title": "Стратегија одрживог развоја општине Горњи Милановац 2012–2021",
+      "verification": "V2",
+      "verification_as_recorded": "V2",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Горњи Милановац",
+          "matched_text": "Горњи Милановац",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "2012–2021"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Стратегија развоја",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "стратегија одрживог развоја општине горњи милановац 2012–2021 (горњи милановац, 2012). стратегија одрживог развоја општине горњи милановац 2012–2021"
+    },
+    {
+      "id": "SRC15J3-MT-164",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-MT-164",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Списак стално запослених радника у Народном музеју у Чачку 1952–2002”, Зборник радова Народног музеја XXIX (2001), 281–283.",
+      "title": "Списак стално запослених радника у Народном музеју у Чачку 1952–2002",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачку",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [
+        "1952–2002"
+      ],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Објављени извор — списак запослених",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „списак стално запослених радника у народном музеју у чачку 1952–2002”, зборник радова народног музеја xxix (2001), 281–283. списак стално запослених радника у народном музеју у чачку 1952–2002 милош тимотијевић"
+    },
+    {
+      "id": "SRC15J3-MT-166",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-MT-166",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Милош Тимотијевић, „Религиозност ученика завршних разреда основних школа у чачанском крају: анкетно испитивање из 1985. године”, Токови историје 1–2 (2007), 280–290.",
+      "title": "Религиозност ученика завршних разреда основних школа у чачанском крају: анкетно испитивање из 1985. године",
+      "verification": "V5",
+      "verification_as_recorded": "author_bibliography_only",
+      "author_labels": [
+        "Милош Тимотијевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "чачанском",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Објављени извор — анкетна грађа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "милош тимотијевић, „религиозност ученика завршних разреда основних школа у чачанском крају: анкетно испитивање из 1985. године”, токови историје 1–2 (2007), 280–290. религиозност ученика завршних разреда основних школа у чачанском крају: анкетно испитивање из 1985. године милош тимотијевић"
+    },
+    {
+      "id": "SRC15J3-NBS-003",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-003",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Fabrika vagona Kraljevo - Jugoslavia: opruge - springs - пружины - federn (Kraljevo: Fabrika vagona, [1966]).",
+      "title": "Fabrika vagona Kraljevo - Jugoslavia: opruge - springs - пружины - federn",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Kraljevo",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavia",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Каталог производа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "fabrika vagona kraljevo - jugoslavia: opruge - springs - пружины - federn (kraljevo: fabrika vagona, [1966]). fabrika vagona kraljevo - jugoslavia: opruge - springs - пружины - federn"
+    },
+    {
+      "id": "SRC15J3-NBS-006",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-006",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Пословник рада радничког савета предузећа „Магнохром” Краљево (Краљево: Слово, 1955).",
+      "title": "Пословник рада радничког савета предузећа „Магнохром” Краљево",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Нормативни документ предузећа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "пословник рада радничког савета предузећа „магнохром” краљево (краљево: слово, 1955). пословник рада радничког савета предузећа „магнохром” краљево"
+    },
+    {
+      "id": "SRC15J3-NBS-009",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-009",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Нико Милошевић, Magnohrom, Kraljevo - Jugoslavija: 1969 (Kraljevo: Magnohrom, [1968]).",
+      "title": "Magnohrom, Kraljevo - Jugoslavija: 1969",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [
+        "Нико Милошевић"
+      ],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Kraljevo",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavija",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Сликовна грађа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "нико милошевић, magnohrom, kraljevo - jugoslavija: 1969 (kraljevo: magnohrom, [1968]). magnohrom, kraljevo - jugoslavija: 1969 нико милошевић"
+    },
+    {
+      "id": "SRC15J3-NBS-010",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-010",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Фабрика „Магнохром” (Краљево), Извештај о раду организације Савеза комуниста Фабрике „Магнохром” у 1963. и 1964. години (Краљево: Фабрика „Магнохром”, 1964).",
+      "title": "Извештај о раду организације Савеза комуниста Фабрике „Магнохром” у 1963. и 1964. години",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Институционални извештај",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "фабрика „магнохром” (краљево), извештај о раду организације савеза комуниста фабрике „магнохром” у 1963. и 1964. години (краљево: фабрика „магнохром”, 1964). извештај о раду организације савеза комуниста фабрике „магнохром” у 1963. и 1964. години"
+    },
+    {
+      "id": "SRC15J3-NBS-011",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-011",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Магнохром (Краљево), Magnohrom: rudnici i industrija visokovatrostalnog materijala: Kraljevo, Jugoslavija, decembar 1961 (Kraljevo: Magnohrom, 1961).",
+      "title": "Magnohrom: rudnici i industrija visokovatrostalnog materijala: Kraljevo, Jugoslavija, decembar 1961",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Краљево",
+          "matched_text": "Kraljevo",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Југославија",
+          "matched_text": "Jugoslavija",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Сликовна грађа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "магнохром (краљево), magnohrom: rudnici i industrija visokovatrostalnog materijala: kraljevo, jugoslavija, decembar 1961 (kraljevo: magnohrom, 1961). magnohrom: rudnici i industrija visokovatrostalnog materijala: kraljevo, jugoslavija, decembar 1961"
+    },
+    {
+      "id": "SRC15J3-NBS-012",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-012",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Fabrika elektrotermičkih proizvoda Magnohrom (Kraljevo), Magnohrom: elecrtic contact grills = elektrischer kontakt-grill = gril electrique a contact (Kraljevo: Fabrika elektrotermičkih proizvoda Magnohrom, 1989).",
+      "title": "Magnohrom: elecrtic contact grills = elektrischer kontakt-grill = gril electrique a contact",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Каталог производа",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "fabrika elektrotermičkih proizvoda magnohrom (kraljevo), magnohrom: elecrtic contact grills = elektrischer kontakt-grill = gril electrique a contact (kraljevo: fabrika elektrotermičkih proizvoda magnohrom, 1989). magnohrom: elecrtic contact grills = elektrischer kontakt-grill = gril electrique a contact"
+    },
+    {
+      "id": "SRC15J3-NBS-013",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-013",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Самоуправни споразуми радних организација: „Прва петолетка” Трстеник, „Слобода” Чачак, „Магнохром” здружено предузеће, Краљево – нацрт, „Аутопревоз” Чачак – нацрт, „Електросрбија” Краљево – тезе ([Б. м.: б. и., 197?]).",
+      "title": "Самоуправни споразуми радних организација: „Прва петолетка” Трстеник, „Слобода” Чачак, „Магнохром” здружено предузеће, Краљево – нацрт, „Аутопревоз” Чачак – нацрт, „Електросрбија” Краљево – тезе",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Чачак",
+          "matched_text": "Чачак",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Краљево",
+          "matched_text": "Краљево",
+          "scope_cue": "unspecified_scope_title_cue"
+        },
+        {
+          "place_label": "Трстеник",
+          "matched_text": "Трстеник",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Самоуправни и нормативни документи",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "самоуправни споразуми радних организација: „прва петолетка” трстеник, „слобода” чачак, „магнохром” здружено предузеће, краљево – нацрт, „аутопревоз” чачак – нацрт, „електросрбија” краљево – тезе ([б. м.: б. и., 197?]). самоуправни споразуми радних организација: „прва петолетка” трстеник, „слобода” чачак, „магнохром” здружено предузеће, краљево – нацрт, „аутопревоз” чачак – нацрт, „електросрбија” краљево – тезе"
+    },
+    {
+      "id": "SRC15J3-NBS-014",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-014",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Фабрика Магнохром (Краљево), Акциони програм Конференције Савеза комуниста „Магнохром” у вези са спровођењем задатака који проистичу из писма председника Савеза комуниста Југославије и Извршног бироа председништва СКЈ (Краљево: Фабрика „Магнохром”, 1972).",
+      "title": "Акциони програм Конференције Савеза комуниста „Магнохром” у вези са спровођењем задатака који проистичу из писма председника Савеза комуниста Југославије и Извршног бироа председништва СКЈ",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Југославија",
+          "matched_text": "Југославије",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Институционални програм",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "фабрика магнохром (краљево), акциони програм конференције савеза комуниста „магнохром” у вези са спровођењем задатака који проистичу из писма председника савеза комуниста југославије и извршног бироа председништва скј (краљево: фабрика „магнохром”, 1972). акциони програм конференције савеза комуниста „магнохром” у вези са спровођењем задатака који проистичу из писма председника савеза комуниста југославије и извршног бироа председништва скј"
+    },
+    {
+      "id": "SRC15J3-NBS-019",
+      "iri": "urn:kg-urban-002:k1:source:SRC15J3-NBS-019",
+      "layer": "source",
+      "origin": "BIB-15J.3-MT-FINAL",
+      "citation": "Друштвени план народног одбора среза Жичког-Ранковићево: за 1953 годину: са документацијом (Ранковићево: Народни одбор среза Жичког-Савет за привреду, 1953).",
+      "title": "Друштвени план народног одбора среза Жичког-Ранковићево: за 1953 годину: са документацијом",
+      "verification": "V2",
+      "verification_as_recorded": "catalogue_nbs_user_verified",
+      "author_labels": [],
+      "legacy_primary_topics": [],
+      "legacy_geographic_labels": [],
+      "title_supported_topics": [],
+      "other_candidate_topics": [],
+      "title_place_signals": [
+        {
+          "place_label": "Ранковићево",
+          "matched_text": "Ранковићево",
+          "scope_cue": "unspecified_scope_title_cue"
+        }
+      ],
+      "numeric_title_periods": [],
+      "other_title_period_signals": [],
+      "source_type_candidate": "Плански документ",
+      "classification_note": "supplement: candidate classification and title cues only",
+      "search_text": "друштвени план народног одбора среза жичког-ранковићево: за 1953 годину: са документацијом (ранковићево: народни одбор среза жичког-савет за привреду, 1953). друштвени план народног одбора среза жичког-ранковићево: за 1953 годину: са документацијом"
     }
   ]
 }
