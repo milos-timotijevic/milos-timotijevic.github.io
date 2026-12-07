@@ -66208,14 +66208,6 @@ prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-037> ;
 prov:wasGeneratedBy m:activity ;
 k1:basis "parsed_citation_not_field_verified" ;
 k1:originalValue "Милица Дрињаковић" .
-<urn:kg-urban-002:m:field:374c0eeaf9f8593edba2a74b> a k1:LexicalField ;
-rdf:object "Биљана Чкоњевић" ;
-rdf:predicate k1:citedAuthorLabel ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k1:basis "parsed_citation_not_field_verified" ;
-k1:originalValue "Биљана Чкоњевић" .
 <urn:kg-urban-002:m:field:37ffd77c08c77f95920bc530> a k1:LexicalField ;
 rdf:object "Милош Тимотијевић" ;
 rdf:predicate k1:citedAuthorLabel ;
@@ -66600,14 +66592,6 @@ prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-039> ;
 prov:wasGeneratedBy m:activity ;
 k1:basis "parsed_citation_not_field_verified" ;
 k1:originalValue "Милош Тимотијевић" .
-<urn:kg-urban-002:m:field:59fc46e25e8f5652e18b822a> a k1:LexicalField ;
-rdf:object "Милош Тимотијевић" ;
-rdf:predicate k1:citedAuthorLabel ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k1:basis "parsed_citation_not_field_verified" ;
-k1:originalValue "Милош Тимотијевић" .
 <urn:kg-urban-002:m:field:5a99ff3cb3d216453d775114> a k1:LexicalField ;
 rdf:object "Религиозност ученика завршних разреда основних школа у чачанском крају: анкетно испитивање из 1985. године" ;
 rdf:predicate k1:titleAsParsed ;
@@ -66704,14 +66688,6 @@ prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-123> ;
 prov:wasGeneratedBy m:activity ;
 k1:basis "parsed_citation_not_field_verified" ;
 k1:originalValue "’Икона Халијард’: један пример савременог конструисања српско-америчког савезништва у Другом светском рату" .
-<urn:kg-urban-002:m:field:6855d19b55ebba6f33c90ad8> a k1:LexicalField ;
-rdf:object "ISBN матичне публикације 978-86-82877-49-3; COBISS.SR-ID 199309324 (ниво непроверен)" ;
-rdf:predicate m:reportedCatalogueIdentifierText ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k1:basis "identifier_as_reported_scope_not_inferred" ;
-k1:originalValue "ISBN матичне публикације 978-86-82877-49-3; COBISS.SR-ID 199309324 (ниво непроверен)" .
 <urn:kg-urban-002:m:field:6881c3d967f3eeb9e47ce447> a k1:LexicalField ;
 rdf:object "ISBN 86-82937-02-6; NCID BA52779155" ;
 rdf:predicate m:reportedCatalogueIdentifierText ;
@@ -67448,14 +67424,6 @@ prov:wasDerivedFrom <urn:kg-urban-002:m:citation:SRC15J3-NBS-003> ;
 prov:wasGeneratedBy m:activity ;
 k1:basis "identifier_as_reported_scope_not_inferred" ;
 k1:originalValue "COBISS-ID 76299529" .
-<urn:kg-urban-002:m:field:b4ea85da4d3d99df5ff3ed7c> a k1:LexicalField ;
-rdf:object "Моје тајно благо у чачанском музеју" ;
-rdf:predicate k1:titleAsParsed ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k1:basis "parsed_citation_not_field_verified" ;
-k1:originalValue "Моје тајно благо у чачанском музеју" .
 <urn:kg-urban-002:m:field:b69a760b953ee87d38d87ef9> a k1:LexicalField ;
 rdf:object "Магнохром у Ранковићеву" ;
 rdf:predicate k1:titleAsParsed ;
@@ -68542,13 +68510,6 @@ prov:wasGeneratedBy m:activity ;
 k3:matchedText "Чачку" ;
 k3:scopeCue "unspecified_scope_title_cue" ;
 m:placeLabel "Чачак" .
-<urn:kg-urban-002:m:place:BIB15J3-MT-047:1a25a81344e4> a k3:TitlePlaceSignal ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k3:matchedText "чачанском" ;
-k3:scopeCue "unspecified_scope_title_cue" ;
-m:placeLabel "Чачак" .
 <urn:kg-urban-002:m:place:BIB15J3-MT-050:7fd56a7401a5> a k3:TitlePlaceSignal ;
 rdf:subject rec:record-BIB15J3-MT-050 ;
 prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-050> ;
@@ -69403,16 +69364,6 @@ prov:wasGeneratedBy m:activity ;
 k1:basis "supplement_register_editorial_classification" ;
 k1:evidenceTitle "Шест деценија рада Народног музеја у Чачку (1952–2012)" ;
 k1:topicRole "direct_subject_candidate" ;
-k3:retrievalDecision "candidate_only" .
-<urn:kg-urban-002:m:topic:BIB15J3-MT-047:T16> a k1:TopicCandidate ;
-rdf:object rec:topic-T16 ;
-rdf:predicate k1:proposedTopic ;
-rdf:subject rec:record-BIB15J3-MT-047 ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-k1:basis "supplement_register_editorial_classification" ;
-k1:evidenceTitle "Моје тајно благо у чачанском музеју" ;
-k1:topicRole "contextual_candidate" ;
 k3:retrievalDecision "candidate_only" .
 <urn:kg-urban-002:m:topic:BIB15J3-MT-048:T22> a k1:TopicCandidate ;
 rdf:object rec:topic-T22 ;
@@ -97844,41 +97795,6 @@ k1:titleAsParsed "Седамдесет година од победе над ф�
 k1:titlePeriodCue "1945–2015" ;
 m:reportedCatalogueIdentifierText "ISBN 978-86-84067-58-8; COBISS.SR-ID 218287372" ;
 m:reportedDOIText "10.5281/zenodo.20687743" .
-rec:record-BIB15J3-MT-047 a urban:BibliographicRecord,
-k1:ReconciledRecord ;
-rdfs:label "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76." ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-047> ;
-prov:wasGeneratedBy m:activity ;
-urban:citation "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76." ;
-schema:identifier "BIB15J3-MT-047" ;
-k1:citedAuthorLabel "Биљана Чкоњевић",
-"Милош Тимотијевић" ;
-k1:corpusLevel "Функционални контекст" ;
-k1:inheritedVerification "author_bibliography_only" ;
-k1:normalizedVerification k1:V5 ;
-k1:originalCitation "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76." ;
-k1:recordGate "supplement_candidate_not_authorized" ;
-k1:titleAsParsed "Моје тајно благо у чачанском музеју" ;
-k1:titlePlaceCue "Чачак" ;
-m:reportedCatalogueIdentifierText "ISBN матичне публикације 978-86-82877-49-3; COBISS.SR-ID 199309324 (ниво непроверен)" .
-rec:record-BIB15J3-MT-050 a urban:BibliographicRecord,
-k1:ReconciledRecord ;
-rdfs:label "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491." ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:citation:BIB15J3-MT-050> ;
-prov:wasGeneratedBy m:activity ;
-urban:citation "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491." ;
-schema:identifier "BIB15J3-MT-050" ;
-k1:citedAuthorLabel "Милош Тимотијевић" ;
-k1:corpusLevel "Основни корпус" ;
-k1:inheritedVerification "author_bibliography_only" ;
-k1:normalizedVerification k1:V5 ;
-k1:originalCitation "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491." ;
-k1:recordGate "supplement_candidate_not_authorized" ;
-k1:titleAsParsed "У социјалистичкој Југославији 1944–1990" ;
-k1:titlePeriodCue "1944–1990" ;
-k1:titlePlaceCue "Југославија" ;
-m:citedHostReference <urn:kg-urban-002:m:host:rudnik> ;
-m:reportedCatalogueIdentifierText "ISBN матичне публикације 978-86-519-1783-0; COBISS.SR-ID матичне публикације 206823692" .
 rec:record-BIB15J3-MT-061 a urban:BibliographicRecord,
 k1:ReconciledRecord ;
 rdfs:label "Милош Тимотијевић, „Бој на Љубићу у званичној репрезентативној култури Чачка током XIX и XX века”, у: Српска револуција и обнова државности Србије: двеста година од Другог српског устанка, ур. Радомир Ј. Поповић (Београд: Историјски институт; Чачак: МИАЧ, 2016), 215–241." ;
@@ -101609,12 +101525,6 @@ k1:reportedEvidence <urn:kg-urban-002:m:evidence:3a4692077e6d0f49e61a3a98>,
 <urn:kg-urban-002:m:evidence:9d25d50eb74d8b89cdfe8f0d>,
 <urn:kg-urban-002:m:evidence:c448db1e8ed7f8e2a5938577>,
 <urn:kg-urban-002:m:evidence:fd7edaaafa20cc2232f85ff4> .
-<urn:kg-urban-002:m:citation:BIB15J3-MT-047> a prov:Entity ;
-prov:wasDerivedFrom <urn:kg-urban-002:m:input:BIB-15J3-MT-FINAL_dopuna_L1.csv> ;
-schema:identifier "BIB15J3-MT-047" ;
-k1:originalCitation "Милош Тимотијевић, Биљана Чкоњевић, „Моје тајно благо у чачанском музеју”, у: Моје тајно благо: нови погледи ка наслеђу, ур. Ана Боловић, Александар Марушић, Вишња Кисић (Горњи Милановац: Музеј рудничко-таковског краја, 2013), 66–76." ;
-k1:reportedEvidence <urn:kg-urban-002:m:evidence:9454b8c24d5d4da7dfc4339d>,
-<urn:kg-urban-002:m:evidence:c448db1e8ed7f8e2a5938577> .
 <urn:kg-urban-002:m:citation:BIB15J3-MT-050> a prov:Entity ;
 prov:wasDerivedFrom <urn:kg-urban-002:m:input:BIB-15J3-MT-FINAL_dopuna_L1.csv> ;
 schema:identifier "BIB15J3-MT-050" ;
@@ -335635,3 +335545,201 @@ s2g:previousWorkingCitation "Statistički godišnjak Jugoslavije : 1991 (1991)."
 s2g:publicationPlace <urn:kg-urban-stat-001:g:publication-place:beograd> .
 s2g:activity a prov:Activity ;
 s2g:rule "Очување места издања из претходног библиографског навода rc3; није нова независна верификација." .
+
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:normalizedVerification> <urn:kg-urban-002:k1:V2> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:corpusLevel> "Основни корпус" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <https://schema.org/identifier> "BIB15J3-CORR-001" .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/2000/01/rdf-schema#label> "RC4-CORR-001 — ауторска коректура, 2026-12-07" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:titleAsParsed> "Бјесови" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:m:editorialGeographicCandidate> "Горњи Милановац" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:normalizedVerification> <urn:kg-urban-002:k1:V5> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <urn:kg-urban-002:k1:evidenceTitle> "Никад робом, књ. 1" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:citation:SRC15J3-CORR-001> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://milos-timotijevic.github.io/bibliography/> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://milos-timotijevic.github.io/data/urban/vocab#BibliographicRecord> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:ReconciledRecord> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://milos-timotijevic.github.io/data/urban/vocab#BibliographicRecord> .
+<urn:kg-urban-002:m:correctionActivity> <http://www.w3.org/2000/01/rdf-schema#comment> "Editorial correction provenance; original evidence retained for revised records." .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <urn:kg-urban-002:k1:evidenceTitle> "Никад робом, књ. 1" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:recordGate> "supplement_candidate_not_authorized" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <http://www.w3.org/2000/01/rdf-schema#label> "Зоран Маринковић, Бјесови, 2. изд. (Београд: Службени гласник, 2025), 316 стр. ISBN 978-86-519-3103-4." .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#endedAtTime> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <urn:kg-urban-002:k1:evidenceTitle> "Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964)" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:citedEditorialContributorLabel> "пр. Борисав Челиковић" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:titleAsParsed> "У социјалистичкој Југославији 1944–1990" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <https://schema.org/identifier> "BIB15J3-CORR-002" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:normalizedVerification> <urn:kg-urban-002:k1:V3> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:sourceTypeCandidate> "Стрип — накнадно издање / објављени извор" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:citedPublicationPlaceLabel> "Београд" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <https://schema.org/isbn> "978-86-82700-18-0" .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://plus-legacy.cobiss.net/cobiss/sr/en/bib/search?c=ar%3D11269223&r1=0> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:m:correctionActivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:inheritedVerification> "secondary_bibliographic_confirmation" .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <urn:kg-urban-002:k1:source:SRC15J3-CORR-001> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:publicationYearAsParsed> "2025" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://www.cacakmuzej.org.rs/bio_mtimotijevic.html> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:citedAuthorLabel> "Зоран Маринковић" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:m:editorialGeographicCandidate> "Горњи Милановац" .
+<urn:kg-urban-002:m:editorialGeographicCandidate> <http://www.w3.org/2000/01/rdf-schema#comment> "Editorial geographic retrieval candidate; neither title-derived nor proof of historical subject coverage." .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <http://www.w3.org/2000/01/rdf-schema#label> "Десимир Жижовић Буин, Никад робом, књ. 1, пр. Борисав Челиковић (Горњи Милановац: Графопринт, 2025), 144 стр." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:publicationYearAsParsed> "2025" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:citedPublisherLabel> "Службени гласник" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://seminari.slglasnik.com/e-prodavnica/proizvod/bjesovi-2-izd/222474> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:inheritedVerification> "author_bibliography_only" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <urn:kg-urban-002:k1:evidenceTitle> "Бјесови" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <urn:kg-urban-002:k1:originalCitation> "Зоран Маринковић, Бјесови, 2. изд. (Београд: Службени гласник, 2025), 316 стр. ISBN 978-86-519-3103-4." .
+<urn:kg-urban-002:m:citation:SRC15J3-CORR-001> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T17> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <urn:kg-urban-002:k1:originalCitation> "Борисав Челиковић, Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964) (Горњи Милановац: Музеј рудничко-таковског краја, 2026). ISBN 978-86-82700-18-0; COBISS.SR-ID 184647689." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:m:reportedCatalogueIdentifierText> "ISBN матичне публикације 978-86-519-1783-0; COBISS.SR-ID матичне публикације 206823692" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <https://milos-timotijevic.github.io/data/urban/vocab#citation> "Десимир Жижовић Буин, Никад робом, књ. 1, пр. Борисав Челиковић (Горњи Милановац: Графопринт, 2025), 144 стр." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:corpusLevel> "Основни корпус" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:citedAuthorLabel> "Десимир Жижовић Буин" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:m:editorialGeographicCandidate> "Рудник" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:originalCitation> "Борисав Челиковић, Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964) (Горњи Милановац: Музеј рудничко-таковског краја, 2026). ISBN 978-86-82700-18-0; COBISS.SR-ID 184647689." .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:SRC15J3-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T16> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:ReconciledRecord> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:citedPublisherLabel> "Музеј рудничко-таковског краја" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:SRC15J3-CORR-001> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <https://schema.org/identifier> "SRC15J3-CORR-001" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:inheritedVerification> "catalogue_and_publisher_metadata" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T22> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.muzejgm.org/promocija-monografije-od-buina-do-marvela-i-diznija-strip-u-decjim-novima-prva-knjiga-poceci-1957-1964/> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:SourceRecord> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:citedPublicationPlaceLabel> "Горњи Милановац" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:ReconciledRecord> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:citedAuthorLabel> "Борисав Челиковић" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <https://milos-timotijevic.github.io/data/urban/vocab#citation> "Борисав Челиковић, Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964) (Горњи Милановац: Музеј рудничко-таковског краја, 2026). ISBN 978-86-82700-18-0; COBISS.SR-ID 184647689." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:m:reportedCatalogueIdentifierText> "COBISS.SR-ID 184647689" .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k3:TitlePeriodSignal> .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <urn:kg-urban-002:k1:evidenceTitle> "Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964)" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <https://schema.org/isbn> "978-86-519-3103-4" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T16> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:citedPublicationPlaceLabel> "Горњи Милановац" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:citedAuthorLabel> "Милош Тимотијевић" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T14> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:corpusLevel> "Објављени извор" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <http://www.w3.org/2000/01/rdf-schema#label> "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491. ISBN 978-86-519-1783-0; COBISS.SR-ID 206823692 (матична публикација)." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <https://milos-timotijevic.github.io/data/urban/vocab#citation> "Зоран Маринковић, Бјесови, 2. изд. (Београд: Службени гласник, 2025), 316 стр. ISBN 978-86-519-3103-4." .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <urn:kg-urban-002:k1:evidenceTitle> "Бјесови" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:m:editorialGeographicCandidate> "Горњи Милановац" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:m:editorialGeographicCandidate> "Горњи Милановац" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <urn:kg-urban-002:k1:source:SRC15J3-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/184647689> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://plus-legacy.cobiss.net/cobiss/sr/en/bib/search?c=ar%3D11269223&r1=0> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:titlePeriodCue> "1944–1990" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:publicationYearAsParsed> "2026" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:corpusLevel> "Основни корпус" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <https://milos-timotijevic.github.io/data/urban/vocab#citation> "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491. ISBN 978-86-519-1783-0; COBISS.SR-ID 206823692 (матична публикација)." .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <http://www.w3.org/2000/01/rdf-schema#label> "Борисав Челиковић, Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964) (Горњи Милановац: Музеј рудничко-таковског краја, 2026). ISBN 978-86-82700-18-0; COBISS.SR-ID 184647689." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:m:citedHostReference> <urn:kg-urban-002:m:host:rudnik> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:titlePeriodCue> "1957–1964" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <https://schema.org/identifier> "BIB15J3-MT-050" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:SRC15J3-CORR-001> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <urn:kg-urban-002:k1:evidenceTitle> "Никад робом, књ. 1" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:originalCitation> "Милош Тимотијевић, „У социјалистичкој Југославији 1944–1990”, у: Рудник: шапат висина, ур. Борисав Челиковић, Милојко Кнежевић (Београд: Службени гласник, 2014), 459–491." .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://milos-timotijevic.github.io/data/urban/vocab#BibliographicRecord> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T16> .
+<urn:kg-urban-002:m:citation:SRC15J3-CORR-001> <https://schema.org/identifier> "SRC15J3-CORR-001" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-MT-050> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:originalCitation> "Зоран Маринковић, Бјесови, 2. изд. (Београд: Службени гласник, 2025), 316 стр. ISBN 978-86-519-3103-4." .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://seminari.slglasnik.com/e-prodavnica/proizvod/bjesovi-2-izd/222474> .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-001> .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <urn:kg-urban-002:k3:signalKind> "explicit_numeric_title_range" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:editorialGeographicCandidate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <https://schema.org/identifier> "BIB15J3-CORR-001" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T16> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
+<urn:kg-urban-002:m:citation:SRC15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T16> <urn:kg-urban-002:k1:topicRole> "contextual_candidate" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:ReconciledRecord> .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <urn:kg-urban-002:k1:proposedTopic> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:recordGate> "author_requested_correction" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:normalizedVerification> <urn:kg-urban-002:k1:V2> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:k1:titlePlaceCue> "Југославија" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:kg-urban-002:k1:TopicCandidate> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:citedPublisherLabel> "Графопринт" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:titleAsParsed> "Никад робом, књ. 1" .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T14> .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://milos-timotijevic.github.io/bibliography/> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:titleAsParsed> "Од Буина до Марвела и Дизнија: стрип у Дечјим новинама, књ. 1, Почеци (1957–1964)" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:recordGate> "author_requested_correction" .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <urn:kg-urban-002:k1:evidenceTitle> "Бјесови" .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-001> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/184647689> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://milos-timotijevic.github.io/data/urban/#topic-T14> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> .
+<urn:kg-urban-002:m:citation:BIB15J3-CORR-002> <https://schema.org/identifier> "BIB15J3-CORR-002" .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:SRC15J3-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <urn:kg-urban-002:k1:recordGate> "author_requested_correction" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-002> <urn:kg-urban-002:k1:inheritedVerification> "publisher_and_catalogue_metadata" .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:kg-urban-002:m:citation:BIB15J3-CORR-001> .
+<urn:kg-urban-002:k1:source:SRC15J3-CORR-001> <urn:kg-urban-002:k1:originalCitation> "Десимир Жижовић Буин, Никад робом, књ. 1, пр. Борисав Челиковић (Горњи Милановац: Графопринт, 2025), 144 стр." .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <urn:kg-urban-002:k3:matchedText> "1957–1964" .
+<urn:kg-urban-002:m:activity:RC4-CORR-001> <http://www.w3.org/ns/prov#used> <https://www.muzejgm.org/promocija-monografije-od-buina-do-marvela-i-diznija-strip-u-decjim-novima-prva-knjiga-poceci-1957-1964/> .
+<urn:kg-urban-002:m:period:BIB15J3-CORR-001:1957–1964> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-002:T17> <urn:kg-urban-002:k1:basis> "author_requested_editorial_classification" .
+<urn:kg-urban-002:m:citation:SRC15J3-CORR-001> <urn:kg-urban-002:k1:originalCitation> "Десимир Жижовић Буин, Никад робом, књ. 1, пр. Борисав Челиковић (Горњи Милановац: Графопринт, 2025), 144 стр." .
+<urn:kg-urban-002:m:topic:SRC15J3-CORR-001:T22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <urn:kg-urban-002:k1:source:SRC15J3-CORR-001> .
+<https://milos-timotijevic.github.io/data/urban/#record-BIB15J3-MT-050> <urn:kg-urban-002:m:correctionActivity> <urn:kg-urban-002:m:activity:RC4-CORR-001> .
+<urn:kg-urban-002:m:topic:BIB15J3-CORR-001:T14> <urn:kg-urban-002:k3:retrievalDecision> "candidate_only" .
