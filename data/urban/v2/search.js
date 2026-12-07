@@ -6,11 +6,63 @@ function terms(q){return [...String(q??'').matchAll(/"([^"\n]+)"|([^\s"]+)/g)].m
 function filterRows(rows,f={}){const q=terms(f.text);return rows.filter(r=>{const t={legacy:r.legacy_primary_topics,supported:r.title_supported_topics,candidate:r.other_candidate_topics},p={legacy:r.legacy_geographic_labels,title:r.title_place_signals.map(x=>x.place_label)};const tb=f.topicBasis||'conservative',pb=f.placeBasis||'any';const tv=tb==='any'?Object.values(t).flat():tb==='conservative'?[...t.legacy,...t.supported]:t[tb]||[];const pv=pb==='any'?Object.values(p).flat():p[pb]||[];const hay=norm([r.citation,r.title,r.id,...r.author_labels].join(' '));return (!f.layer||r.layer===f.layer)&&(!f.status||r.verification===f.status)&&q.every(w=>hay.includes(w))&&(f.topic?tv.includes(f.topic):['any','conservative'].includes(tb)||tv.length>0)&&(f.place?pv.includes(f.place):pb==='any'||pv.length>0)&&(!f.period||periods(r).includes(f.period));});}
 if(typeof module!=='undefined')module.exports={filterRows,norm,periods};
 if(typeof document!=='undefined'){
-const el=id=>document.getElementById(id);let rows=[],topics={},filtered=[],page=0,recordId=null;const size=25;
+const el=id=>document.getElementById(id);
+const form=el('filters');
+let rows=[],topics={},filtered=[],page=0,ready=false;
+const size=25;
+const fields=['text','layer','topic','topicBasis','place','placeBasis','period','status'];
+const statuses={V1:'непосредни увид',V2:'ауторитативни метаподаци',V3:'секундарна потврда',V4:'делимична потврда или противречност',V5:'преузети библиографски навод'};
 function appendText(parent,tag,content,cls){let n=document.createElement(tag);n.textContent=content;if(cls)n.className=cls;parent.append(n);return n;}
 function opts(id,values){for(const [value,label] of values){let n=document.createElement('option');n.value=value;n.textContent=label;el(id).append(n);}}
-function display(){el('results').replaceChildren();const total=filtered.length;el('resultCount').textContent=`Пронађено ${total} записа.`;el('page').textContent=total?`${page+1} / ${Math.ceil(total/size)}`:'0 / 0';el('prev').disabled=page===0;el('next').disabled=(page+1)*size>=total;for(const r of filtered.slice(page*size,(page+1)*size)){let a=document.createElement('article');a.id='record-'+r.id;appendText(a,'h3',r.citation);appendText(a,'p',`${r.id} · ${r.verification} · ${r.layer==='bibliography'?'Литература':'Извор'}`,'meta');for(const [label,values] of [['Тема из првобитне класификације',r.legacy_primary_topics.map(x=>topics[x]||x)],['Тема поткрепљена насловом',r.title_supported_topics.map(x=>topics[x]||x)],['Остале предложене теме',r.other_candidate_topics.map(x=>topics[x]||x)],['Географске одреднице из првобитне класификације',r.legacy_geographic_labels],['Географске одреднице издвојене из наслова',r.title_place_signals.map(x=>x.place_label)],['Временске одреднице издвојене из наслова',periods(r)],['Предложена врста извора',r.source_type_candidate?[r.source_type_candidate]:[]]])if(values.length)appendText(a,'p',`${label}: ${values.join('; ')}`,'meta');appendText(a,'p',`Порекло записа / Record origin: ${r.origin} · Ознака ресурса (IRI): ${r.iri}`,'meta');const link=appendText(a,'a','Веза до записа / Record view');link.href='https://milos-timotijevic.github.io/data/urban/v2/?record='+encodeURIComponent(r.id)+'#record-'+encodeURIComponent(r.id);const cite=appendText(a,'p',`${r.citation} [${r.id}; KG-URBAN-002, 2.0-rc1]`,'citation');const copy=appendText(a,'button','Копирај навод / Copy citation');copy.type='button';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cite.textContent+' '+link.href);el('actionStatus').textContent='Навод копиран / Citation copied';}catch{el('actionStatus').textContent='Копирајте приказани навод ручно / Copy the displayed citation manually';}});el('results').append(a);}}
-function apply(){const f={};for(const k of ['text','layer','topic','topicBasis','place','placeBasis','period','status'])f[k]=el(k).value;filtered=recordId!==null?rows.filter(r=>r.id===recordId):filterRows(rows,f);page=0;display();el('activeFilters').textContent=Object.entries(f).filter(([k,v])=>v&&v!=='any'&&v!=='conservative').map(([k,v])=>k==='text'?v:el(k).selectedOptions[0]?.textContent||v).join(' · ')||'Без додатних филтера / No additional filters';}
-Promise.all([fetch('search_index.json').then(r=>{if(!r.ok)throw Error('index');return r.json()}),fetch('topics.json').then(r=>{if(!r.ok)throw Error('topics');return r.json()})]).then(([idx,t])=>{rows=idx.records;topics=t;opts('topic',Object.entries(t).sort((a,b)=>a[1].localeCompare(b[1],'sr')));for(const [id,vals] of [['place',rows.flatMap(r=>[...r.legacy_geographic_labels,...r.title_place_signals.map(x=>x.place_label)])],['period',rows.flatMap(periods)]])opts(id,[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'sr')).map(v=>[v,v]));const rid=new URLSearchParams(location.search).get('record');if(rid!==null){recordId=rid;el('text').value=rid;}apply();if(recordId!==null&&filtered.length){document.getElementById('record-'+recordId)?.scrollIntoView();}}).catch(()=>{el('resultCount').textContent='Подаци за претрагу нису учитани. Отворите страницу на академском сајту или преузмите библиографију и списак извора у табеларном формату (CSV).';});
-el('filters').addEventListener('submit',e=>{e.preventDefault();recordId=null;apply()});el('filters').addEventListener('reset',()=>{recordId=null;setTimeout(apply,0)});el('prev').addEventListener('click',()=>{if(page>0){page--;display()}});el('next').addEventListener('click',()=>{if((page+1)*size<filtered.length){page++;display()}});
+function readFilters(){return Object.fromEntries(fields.map(k=>[k,el(k).value]));}
+function hasCriteria(f){return !!(terms(f.text).length||f.layer||f.topic||f.place||f.period||f.status||['legacy','supported','candidate'].includes(f.topicBasis)||['legacy','title'].includes(f.placeBasis));}
+function clearRecordURL(){const url=new URL(location.href);if(url.searchParams.has('record')){url.searchParams.delete('record');if(url.hash.startsWith('#record-'))url.hash='';history.replaceState(null,'',url);}}
+function idle(message='Унесите појам или изаберите критеријум претраге. / Enter a term or select a search criterion.'){
+  filtered=[];page=0;el('results').replaceChildren();el('activeFilters').textContent='';el('actionStatus').textContent='';el('resultCount').textContent=message;el('page').textContent='';el('pagination').hidden=true;el('prev').disabled=true;el('next').disabled=true;
+}
+function renderRecord(r,expand=false){
+  const a=document.createElement('article');a.id='record-'+r.id;
+  appendText(a,'h3',r.citation);
+  const primary=[...new Set(r.legacy_primary_topics.map(x=>topics[x]||x))];
+  const supported=[...new Set(r.title_supported_topics.map(x=>topics[x]||x))];
+  const geography=[...new Set(r.legacy_geographic_labels)];
+  if(primary.length)appendText(a,'p','Тема: '+primary.join('; '),'meta');
+  if(supported.length)appendText(a,'p','Тема поткрепљена насловом: '+supported.join('; '),'meta');
+  if(geography.length)appendText(a,'p','Географске одреднице из првобитне класификације: '+geography.join('; '),'meta');
+  const details=document.createElement('details');details.open=expand;a.append(details);
+  appendText(details,'summary','Детаљни подаци о запису / Record details');
+  appendText(details,'p',`Ознака записа: ${r.id} · ${r.layer==='bibliography'?'Литература':'Извор'}`,'meta');
+  appendText(details,'p',`Степен библиографске проверености: ${r.verification}${statuses[r.verification]?' — '+statuses[r.verification]:''}`,'meta');
+  for(const [label,values] of [['Тема из првобитне класификације',primary],['Тема поткрепљена насловом',supported],['Остале предложене теме',r.other_candidate_topics.map(x=>topics[x]||x)],['Географске одреднице из првобитне класификације',geography],['Географске одреднице издвојене из наслова',r.title_place_signals.map(x=>x.place_label)],['Временске одреднице издвојене из наслова',periods(r)],['Предложена врста извора',r.source_type_candidate?[r.source_type_candidate]:[]]])if(values.length)appendText(details,'p',`${label}: ${values.join('; ')}`,'meta');
+  appendText(details,'p',`Порекло записа / Record origin: ${r.origin} · Верзија издања: 2.0-rc1`,'meta');
+  appendText(details,'p',`Ознака ресурса (IRI): ${r.iri}`,'meta');
+  const actions=document.createElement('div');actions.className='buttons';a.append(actions);
+  const link=appendText(actions,'a','Веза до записа / Record view');link.href='https://milos-timotijevic.github.io/data/urban/v2/?record='+encodeURIComponent(r.id)+'#record-'+encodeURIComponent(r.id);
+  const copy=appendText(actions,'button','Копирај навод / Copy citation');copy.type='button';
+  const feedback=appendText(a,'p','','meta');feedback.setAttribute('role','status');feedback.hidden=true;
+  const citation=`${r.citation} [${r.id}; KG-URBAN-002, 2.0-rc1] ${link.href}`;
+  copy.addEventListener('click',async()=>{feedback.hidden=false;try{await navigator.clipboard.writeText(citation);feedback.textContent='Навод копиран / Citation copied';}catch{feedback.textContent='Означите и копирајте навод / Select and copy the citation';let fallback=a.querySelector('textarea');if(!fallback){fallback=document.createElement('textarea');fallback.readOnly=true;fallback.rows=4;fallback.style.width='100%';fallback.setAttribute('aria-label','Библиографски навод за копирање / Citation to copy');fallback.value=citation;a.append(fallback);}fallback.focus();fallback.select();}});
+  el('results').append(a);
+}
+function display(expand=false){
+  el('results').replaceChildren();const total=filtered.length;
+  el('resultCount').textContent=total?`Пронађено ${total} записа. / ${total} records found.`:'Нема записа који одговарају задатим критеријумима. / No matching records.';
+  el('pagination').hidden=total<=size;el('page').textContent=total?`${page+1} / ${Math.ceil(total/size)}`:'';
+  el('prev').disabled=page===0;el('next').disabled=(page+1)*size>=total;
+  for(const r of filtered.slice(page*size,(page+1)*size))renderRecord(r,expand);
+}
+function apply(){const f=readFilters();if(!hasCriteria(f)){idle();return;}filtered=filterRows(rows,f);page=0;el('actionStatus').textContent='';display();el('activeFilters').textContent=Object.entries(f).filter(([k,v])=>v&&v!=='any'&&v!=='conservative').map(([k,v])=>k==='text'?v:el(k).selectedOptions[0]?.textContent||v).join(' · ');}
+form.addEventListener('submit',e=>{e.preventDefault();if(!ready)return;clearRecordURL();apply();});
+form.addEventListener('reset',()=>{if(!ready)return;clearRecordURL();idle();});
+el('showAll').addEventListener('click',()=>{if(!ready)return;form.reset();filtered=rows.slice();page=0;el('activeFilters').textContent='Сви записи, према редоследу у регистру; нису препорука. / All records in register order; not a recommendation.';display();});
+el('prev').addEventListener('click',()=>{if(page>0){page--;display();}});
+el('next').addEventListener('click',()=>{if((page+1)*size<filtered.length){page++;display();}});
+Promise.all([fetch('search_index.json').then(r=>{if(!r.ok)throw Error('index');return r.json()}),fetch('topics.json').then(r=>{if(!r.ok)throw Error('topics');return r.json()})]).then(([idx,t])=>{
+  rows=idx.records;topics=t;opts('topic',Object.entries(t).sort((a,b)=>a[1].localeCompare(b[1],'sr')));
+  for(const [id,vals] of [['place',rows.flatMap(r=>[...r.legacy_geographic_labels,...r.title_place_signals.map(x=>x.place_label)])],['period',rows.flatMap(periods)]])opts(id,[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'sr')).map(v=>[v,v]));
+  ready=true;form.querySelector('button[type=submit]').disabled=false;el('showAll').disabled=false;
+  const rid=new URLSearchParams(location.search).get('record');
+  if(rid!==null){el('text').value=rid;filtered=rows.filter(r=>r.id===rid);el('activeFilters').textContent='Појединачни запис / Individual record';display(true);if(filtered.length)document.getElementById('record-'+rid)?.scrollIntoView();}
+  else idle();
+}).catch(()=>{ready=false;form.querySelector('button[type=submit]').disabled=true;el('showAll').disabled=true;idle('Подаци за претрагу нису учитани. Отворите страницу на академском сајту или преузмите библиографију и списак извора у табеларном формату (CSV). / Search data could not be loaded. Use the academic website or download the CSV files.');});
 }

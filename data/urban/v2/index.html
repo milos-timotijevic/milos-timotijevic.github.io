@@ -107,8 +107,9 @@
 </div>
 <p class="meta" lang="en-GB">Topic options: original classification and title-supported topics (default); all topics including other proposals; original classification only; title-supported topics only; other proposed topics only. Geographic basis: all, original classification, or title-derived labels. Verification categories are explained below.</p>
 </details>
-<div class="buttons"><button type="submit">Претражи / <span lang="en-GB">Search</span></button><button type="reset">Поништи филтере / <span lang="en-GB">Reset filters</span></button></div>
+<div class="buttons"><button type="submit" disabled>Претражи / <span lang="en-GB">Search</span></button><button id="showAll" type="button" disabled>Прикажи све записе / <span lang="en-GB">Show all records</span></button><button type="reset">Поништи филтере / <span lang="en-GB">Reset filters</span></button></div>
 </form>
+<p class="meta">Записи се приказују тек када покренете претрагу или изаберете „Прикажи све записе“. / <span lang="en-GB">Records appear only after a search or an explicit request to show all records.</span></p>
 <details><summary>Како претраживати литературу и изворе / <span lang="en-GB">Search tips</span></summary>
 <p>Можете користити ћирилицу или латиницу, са српским словима или без дијакритичких знакова. На пример, „Чачак“ и „Cacak“ дају исте резултате. Ако упишете више речи, претраживач тражи све те речи без обзира на њихов редослед. За тачан низ речи користите двоструке наводнике, на пример <code>"радничко становање"</code>.</p>
 <p>При избору тематске области претраживач подразумевано користи теме из првобитне класификације и теме поткрепљене насловом. Остале предложене теме видљиве су у записима; можете их укључити у напредној претрази. Ниједна од ових категорија сама по себи не доказује стварни предмет публикације.</p>
@@ -118,7 +119,7 @@
 <p id="actionStatus" role="status"></p>
 <p id="resultCount" aria-live="polite">Учитавање података…</p>
 <div id="results" aria-label="Резултати претраге"></div>
-<div class="buttons"><button id="prev" type="button" disabled>Претходна / <span lang="en-GB">Previous</span></button><span id="page" aria-live="polite"></span><button id="next" type="button" disabled>Следећа / <span lang="en-GB">Next</span></button></div>
+<div id="pagination" hidden><div class="buttons"><button id="prev" type="button" disabled>Претходна / <span lang="en-GB">Previous</span></button><span id="page" aria-live="polite"></span><button id="next" type="button" disabled>Следећа / <span lang="en-GB">Next</span></button></div></div>
 <noscript>За претрагу на сајту потребно је омогућити JavaScript у интернет прегледачу. Библиографију и списак извора можете преузети испод. <span lang="en-GB">Enable JavaScript to search online, or download the bibliography and source list below.</span></noscript>
 </section>
 <section aria-labelledby="method-heading">
@@ -138,7 +139,7 @@
 </section>
 <section aria-labelledby="citation-heading">
 <h2 id="citation-heading">Цитирање / <span lang="en-GB">Citation</span></h2>
-<p>У резултатима претраге налазе се библиографски навод, ознака записа (ID), веза до записа и дугме за копирање навода. При цитирању наведите и верзију издања (2.0-rc1) и датум приступа. Ознака ресурса IRI (<span lang="en-GB">Internationalized Resource Identifier</span>) служи идентификацији у графу и не мора водити до засебне веб-странице.</p>
+<p>У резултатима претраге налазе се библиографски навод, веза до записа и дугме за копирање навода. Ознака записа (ID), степен проверености и остали подаци налазе се у склопивом одељку „Детаљни подаци о запису“. При цитирању наведите и верзију издања (2.0-rc1) и датум приступа. Ознака ресурса IRI (<span lang="en-GB">Internationalized Resource Identifier</span>) служи идентификацији у графу и не мора водити до засебне веб-странице.</p>
 <p lang="en-GB">Use the citation, record ID, record-view link, version 2.0-rc1 and access date. The IRI identifies a resource in the graph and need not be a separate web page.</p>
 <p><a href="../../../citation/#urban-v2-citation">Образац цитирања проширеног издања / <span lang="en-GB">Expanded edition citation</span></a>.</p>
 </section>
