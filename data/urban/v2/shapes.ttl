@@ -35,3 +35,73 @@ k1:FieldShape a sh:NodeShape ; sh:targetClass k1:LexicalField ;
 k3:TopicDecisionShape a sh:NodeShape ; sh:targetClass k1:TopicCandidate ; sh:property [ sh:path k3:retrievalDecision ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "title_supported_retrieval" "candidate_only" ) ] .
 k3:PeriodSignalShape a sh:NodeShape ; sh:targetClass k3:TitlePeriodSignal ; sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:ReconciledRecord ] ; sh:property [ sh:path k3:matchedText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ; sh:property [ sh:path k3:signalKind ; sh:minCount 1 ; sh:maxCount 1 ] .
 k3:PlaceSignalShape a sh:NodeShape ; sh:targetClass k3:TitlePlaceSignal ; sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:ReconciledRecord ] ; sh:property [ sh:path k3:scopeCue ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix stat: <urn:kg-urban-stat-001:g:> .
+@prefix k1: <urn:kg-urban-002:k1:> .
+@prefix urban: <https://milos-timotijevic.github.io/data/urban/vocab#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+stat:StatisticalSourceShape a sh:NodeShape ; sh:targetClass stat:StatisticalPublicationRecord ; sh:class k1:SourceRecord ;
+ sh:property [ sh:path stat:publisherReference ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue <urn:kg-urban-stat-001:g:institution:savezni-zavod-za-statistiku> ; sh:class schema:Organization ] ;
+ sh:property [ sh:path stat:publicationPlaceReference ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Place ] ;
+ sh:property [ sh:path stat:publicationYear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:gYear ] ;
+ sh:property [ sh:path stat:publisherEvidenceBasis ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "researcher_confirmation_2026-12-07" "previous_F1_imprint" ) ] ;
+ sh:property [ sh:path stat:dataUseKind ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "projection_not_observation" "statistical_publication_metadata_only" ) ] ;
+ sh:property [ sh:path stat:cataloguePeriodAsRecorded ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path stat:seriesReference ; sh:class stat:SeriesReference ] ;
+ sh:property [ sh:path stat:workingTitleFamily ; sh:maxCount 1 ; sh:class stat:WorkingTitleFamily ] ;
+ sh:property [ sh:path stat:proposedUrbanTopic ; sh:minCount 1 ; sh:class skos:Concept ] .
+stat:SourceTopicShape a sh:NodeShape ; sh:targetClass stat:SourceTopicCandidate ;
+ sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class stat:StatisticalPublicationRecord ] ;
+ sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue stat:proposedUrbanTopic ] ;
+ sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:class skos:Concept ] .
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix s2: <urn:kg-urban-stat-002:e:> .
+@prefix k1: <urn:kg-urban-002:k1:> .
+@prefix stat: <urn:kg-urban-stat-001:g:> .
+@prefix schema: <https://schema.org/> .
+@prefix urban: <https://milos-timotijevic.github.io/data/urban/vocab#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+s2:PublicationShape a sh:NodeShape ; sh:targetClass s2:StatisticalCataloguePublication ; sh:class k1:SourceRecord ;
+ sh:property [ sh:path s2:publicationDateAsRecorded ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path s2:publicationYear ; sh:maxCount 1 ; sh:datatype xsd:gYear ] ;
+ sh:property [ sh:path s2:dataUseKind ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "publication_metadata_only" "projection_not_observation" "planning_document_not_observation" ) ] ;
+ sh:property [ sh:path stat:publisherReference ; sh:maxCount 1 ; sh:class schema:Organization ] ;
+ sh:property [ sh:path stat:publicationPlaceReference ; sh:maxCount 1 ; sh:class schema:Place ] ;
+ sh:property [ sh:path s2:proposedUrbanTopic ; sh:minCount 1 ; sh:class skos:Concept ] ;
+ sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:maxCount 1 ; sh:class s2:CatalogueRecordEvidence ] .
+s2:SerialShape a sh:NodeShape ; sh:targetClass s2:SerialCatalogueRecord ; sh:not [ sh:class k1:SourceRecord ] ;
+ sh:property [ sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class s2:CatalogueRecordEvidence ] .
+s2:RevisionShape a sh:NodeShape ; sh:targetClass s2:CatalogueRevision ;
+ sh:property [ sh:path s2:revisesRecord ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k1:SourceRecord ] ;
+ sh:property [ sh:path s2:priorCitation ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path s2:preferredWorkingCitation ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path s2:matchStatus ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "working_reconciliation" "provisional_multiple_candidates" ) ] .
+s2:EvidenceShape a sh:NodeShape ; sh:targetClass s2:CatalogueRecordEvidence ;
+ sh:property [ sh:path s2:catalogueID ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9]+$" ] ;
+ sh:property [ sh:path s2:catalogueURL ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+s2:RoleShape a sh:NodeShape ; sh:targetClass s2:InstitutionRoleAssertion ;
+ sh:property [ sh:path s2:institutionAuthority ; sh:minCount 1 ; sh:maxCount 1 ; sh:class s2:WorkingInstitutionAuthority ] ;
+ sh:property [ sh:path s2:roleKind ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "catalogue_responsibility_not_publisher" "publisher_documented_F1" ) ] .
+s2:TopicShape a sh:NodeShape ; sh:targetClass s2:CatalogueTopicCandidate ;
+ sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue s2:proposedUrbanTopic ] ;
+ sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:class skos:Concept ] .
+
+@prefix s2e1: <urn:kg-urban-stat-002:e1:> .
+s2e1:CorporateAuthorPublisherShape a sh:NodeShape ; sh:targetClass s2e1:CorporateAuthorPublisherAssertion ; sh:property [ sh:path s2e1:institution ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Organization ] ; sh:property [ sh:path s2e1:preferredCitation ; sh:minCount 1 ; sh:maxCount 1 ] ; sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ] .
+
+@prefix s2e2: <urn:kg-urban-stat-002:e2:> .
+s2e2:PublicationPlaceShape a sh:NodeShape ; sh:targetClass s2e2:PublicationPlaceAssertion ; sh:property [ sh:path s2e2:publicationPlace ; sh:minCount 1 ; sh:class schema:Place ] ; sh:property [ sh:path s2e2:preferredCitation ; sh:minCount 1 ; sh:maxCount 1 ] ; sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ] .
+
+@prefix s2g: <urn:kg-urban-stat-002:g:> .
+s2g:PriorImprintRestorationShape a sh:NodeShape ; sh:targetClass s2g:PriorImprintRestoration ; sh:property [ sh:path s2g:publicationPlace ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Place ] ; sh:property [ sh:path s2g:preferredCitation ; sh:minCount 1 ; sh:maxCount 1 ] ; sh:property [ sh:path s2g:publisher ; sh:maxCount 1 ; sh:class schema:Organization ] ; sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ] .
