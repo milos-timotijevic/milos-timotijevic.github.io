@@ -31,8 +31,8 @@
       ],
       "url": "https://milos-timotijevic.github.io/data/entities/",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-11-26",
-      "version": "1.4-rc1",
+      "dateModified": "2026-12-08",
+      "version": "1.5-rc1",
       "creator": {
         "@type": "Person",
         "name": "Miloš Timotijević",
@@ -12258,7 +12258,16 @@
         "@value": "Личност је представљена у сталној поставци цртежом, сликом и биографским контекстом.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q12747743"
+        }
+      ],
+      "description": {
+        "@value": "KRI-010/B2 (2026-12-08): Јован Курсула, устанички војвода, 1768–1813. Ауторитет: https://www.wikidata.org/wiki/Q12747743.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P054",
@@ -12332,9 +12341,9 @@
         "@value": "Централна личност рада; године живота наведене су у уводном делу.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Име и епископска улога; смрт 1956; Wikidata наводи 1880, локални запис 1881; датум се не мења. Универзитетска библиотека: 1881–1956. Ауторитет: https://www.wikidata.org/entity/Q566764. Допунски извор: https://pseudonimi.unilib.rs/pregled-lat/auth-10536807.",
         "@language": "sr"
       },
       "bornIn": [
@@ -12355,6 +12364,11 @@
       "visited": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL002"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q566764"
         }
       ]
     },
@@ -12389,11 +12403,16 @@
         "@value": "Централна фигура анализе заветне заједнице, светосавља и националног идентитета.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Свети Сава, први српски архиепископ; није храм или орден. Ауторитет: https://www.wikidata.org/entity/Q138465.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q138465"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P057",
@@ -12513,14 +12532,19 @@
         "@value": "Обрађен у контексту односа владике Николаја према антикомунизму и покрету Збор.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Димитрије Љотић, политичар, 1891–1945. Ауторитет: https://www.wikidata.org/wiki/Q725863.",
         "@language": "sr"
       },
       "memberOf": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I049"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q725863"
         }
       ]
     },
@@ -12557,11 +12581,16 @@
         "@value": "Помиње се у контексту црквеног и јавног деловања пред Други светски рат.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Гаврило Дожић, српски патријарх, 1881–1950. Ауторитет: https://www.wikidata.org/wiki/Q878894.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q878894"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P061",
@@ -12596,11 +12625,24 @@
         "@value": "Обрађен у контексту политичког сукоба са епископом Николајем.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Милан Стојадиновић, председник владе, 1888–1961. Ауторитет: https://www.wikidata.org/wiki/Q648570.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q648570"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/35376712"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000108874464"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P062",
@@ -12635,11 +12677,16 @@
         "@value": "Помиње се у анализи политичког контекста и државне политике пред рат.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Драгиша Цветковић, председник владе, 1893–1969. Ауторитет: https://www.wikidata.org/wiki/Q905523.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q905523"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P063",
@@ -12678,7 +12725,12 @@
       "description": {
         "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q352"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P064",
@@ -12721,6 +12773,11 @@
       "memberOf": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I050"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q9161"
         }
       ]
     },
@@ -12766,6 +12823,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I061"
         }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q156122"
+        }
       ]
     },
     {
@@ -12801,11 +12863,16 @@
         "@value": "Обрађен као један од православних критичара модерних идеологија.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Православни богослов, 1894–1979. Ауторитет: https://www.wikidata.org/entity/Q1283722.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1283722"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P067",
@@ -12882,7 +12949,12 @@
       "description": {
         "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q310197"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P069",
@@ -12958,7 +13030,12 @@
       "description": {
         "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q24445"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P071",
@@ -12993,11 +13070,16 @@
         "@value": "Обрађен у анализи Николајеве критике марксизма, атеизма и комунизма.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без засебне нормативне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Филозоф, 1818–1883. Ауторитет: https://www.wikidata.org/entity/Q9061.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q9061"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I001",
@@ -14342,12 +14424,28 @@
       },
       "verificationStatus": "source_verified_authority_pending",
       "description": {
-        "@value": "Wikidata претрага враћа две ставке истог назива; идентификатор није постављен без додатне проверe.",
+        "@value": "Ранија напомена: Wikidata претрага враћа две ставке истог назива; идентификатор није постављен без додатне проверe. KRI-010/B2 (2026-12-08): Институт за новију историју Србије, Београд; Q74435418 преусмерава на Q50040262; стари службени домен inisbgd.co.rs. Ауторитет: https://www.wikidata.org/wiki/Q50040262.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL004"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q50040262"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/135029346"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000110113103"
+        },
+        {
+          "@id": "https://ror.org/01w4b7951"
         }
       ]
     },
@@ -14705,12 +14803,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B1 (2026-12-08): Православни манастир Благовештење у Овчарско-кабларској клисури. Ауторитет: https://www.wikidata.org/entity/Q12754816.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q12754816"
         }
       ]
     },
@@ -14754,12 +14857,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B1 (2026-12-08): Православни манастир Никоље у Овчарско-кабларској клисури. Ауторитет: https://www.wikidata.org/entity/Q3320216.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3320216"
         }
       ]
     },
@@ -14803,12 +14911,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B2 (2026-12-08): Сретење, манастир у Овчарско-кабларској клисури, не истоимени манастири. Ауторитет: https://www.wikidata.org/wiki/Q3320378.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3320378"
         }
       ]
     },
@@ -14901,12 +15014,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B2 (2026-12-08): Преображење, манастир у Овчар Бањи, Епархија жичка. Ауторитет: https://www.wikidata.org/wiki/Q3320385.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3320385"
         }
       ]
     },
@@ -14950,12 +15068,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B2 (2026-12-08): Ваведење, Овчарско-кабларска клисура; не Q1565996 (Београд). Ауторитет: https://www.wikidata.org/wiki/Q3320372.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3320372"
         }
       ]
     },
@@ -15097,12 +15220,17 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Спољни ауторитетски идентификатор није унет без посебне провере.",
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без посебне провере. KRI-010/B2 (2026-12-08): Јовање, манастир у Овчарско-кабларској клисури. Ауторитет: https://www.wikidata.org/wiki/Q3320209.",
         "@language": "sr"
       },
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL016"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3320209"
         }
       ]
     },
@@ -15250,6 +15378,11 @@
       "preservesSource": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S020"
+        }
+      ],
+      "url": [
+        {
+          "@id": "https://arhivsrbije.rs/"
         }
       ]
     },
@@ -15628,6 +15761,16 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL004"
         }
+      ],
+      "url": [
+        {
+          "@id": "https://www.balkaninstitut.com/"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://netherlands.openaire.eu/search/organization?organizationId=openorgs____%3A%3A76eb32250d3c5687afa5a4fe9e5e4ec9"
+        }
       ]
     },
     {
@@ -15720,6 +15863,11 @@
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL044"
+        }
+      ],
+      "url": [
+        {
+          "@id": "https://www.maticasrpska.org.rs/"
         }
       ]
     },
@@ -16958,9 +17106,14 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Координате и спољни идентификатори остављени су празни до засебне ауторитетске провере.",
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су празни до засебне ауторитетске провере. KRI-010/B1 (2026-12-08): Град Благоевград, раније Горња Џумаја; не општина. Ауторитет: https://www.wikidata.org/entity/Q173277.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q173277"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL028",
@@ -16996,9 +17149,14 @@
       },
       "verificationStatus": "source_verified",
       "description": {
-        "@value": "Не мешати насеље са хидроелектраном I017.",
+        "@value": "Ранија напомена: Не мешати насеље са хидроелектраном I017. KRI-010/B1 (2026-12-08): Бањско насеље у Чачку; не хидроелектрана. Ауторитет: https://www.wikidata.org/entity/Q2283351.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q2283351"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL029",
@@ -17070,11 +17228,16 @@
         "@value": "Планина која образује северну страну Овчарско-кабларске клисуре.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу.",
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу. KRI-010/B1 (2026-12-08): Планина Каблар у централној Србији. Ауторитет: https://www.wikidata.org/entity/Q3191666.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3191666"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL031",
@@ -17108,11 +17271,16 @@
         "@value": "Планина која образује јужну страну Овчарско-кабларске клисуре.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу.",
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу. KRI-010/B1 (2026-12-08): Планина Овчар у Србији. Ауторитет: https://www.wikidata.org/entity/Q3358983.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3358983"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL032",
@@ -17260,11 +17428,19 @@
         "@value": "Место епископске службе и важна одредница развоја Николајеве мисли.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу.",
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу. KRI-010/B2 (2026-12-08): Охрид, град у Северној Македонији; не Q157218 (Бугарска). Ауторитет: https://www.wikidata.org/wiki/Q1223508.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1223508"
+        },
+        {
+          "@id": "https://www.geonames.org/787487"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL036",
@@ -17601,11 +17777,19 @@
         "@value": "Седиште Матице српске и место издавања часописа.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "description": {
-        "@value": "Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу.",
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за накнадну ауторитетску проверу. KRI-010/B2 (2026-12-08): Нови Сад, градско насеље; не Q16084152 (управна јединица). Ауторитет: https://www.wikidata.org/wiki/Q55630.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q55630"
+        },
+        {
+          "@id": "https://www.geonames.org/3194360"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#S001",
@@ -18635,6 +18819,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20459219"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/102126348"
+        }
       ]
     },
     {
@@ -18714,6 +18906,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S022"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20560394"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153334796"
         }
       ]
     },
@@ -18801,6 +19001,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S023"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20560203"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/157060620"
+        }
       ]
     },
     {
@@ -18879,6 +19087,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#P049"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20594974"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179033868"
+        }
       ]
     },
     {
@@ -18953,6 +19169,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20587704"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179034124"
+        }
       ]
     },
     {
@@ -19007,6 +19231,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20621484"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/186198540"
+        }
       ]
     },
     {
@@ -19037,6 +19269,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20561998"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/211321100"
         }
       ]
     },
@@ -19089,6 +19329,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20698727"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/252919308"
         }
       ]
     },
@@ -19152,6 +19400,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S009"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20556472"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/228923148"
+        }
       ]
     },
     {
@@ -19206,7 +19462,10 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL036"
         }
-      ]
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20675171"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-permanent-museum-exhibition-uprisings-and-wars-1804-1941-in-the-reside",
@@ -19276,6 +19535,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20699300"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/146115337"
+        }
       ]
     },
     {
@@ -19297,7 +19564,10 @@
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
         "https://doi.org/10.65627/ZRNMUC.2025.55.6",
-        "https://doi.org/10.5281/zenodo.20555510"
+        "https://doi.org/10.5281/zenodo.20555510",
+        {
+          "@id": "https://openalex.org/W7135401852"
+        }
       ],
       "concernsPerson": [
         {
@@ -19329,6 +19599,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S001"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/167759881"
+        }
       ]
     },
     {
@@ -19350,7 +19625,10 @@
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
         "https://doi.org/10.31212/tokovi.2026.1.tim.125-152",
-        "https://doi.org/10.5281/zenodo.20555310"
+        "https://doi.org/10.5281/zenodo.20555310",
+        {
+          "@id": "https://openalex.org/W7160095980"
+        }
       ],
       "concernsPerson": [
         {
@@ -19403,6 +19681,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I026"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/192672521"
+        }
       ]
     },
     {
@@ -19423,7 +19706,10 @@
       "url": "https://milos-timotijevic.github.io/articles/jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/zrnmuc.2026.56.2"
+        "https://doi.org/10.65627/zrnmuc.2026.56.2",
+        {
+          "@id": "https://openalex.org/W7166473609"
+        }
       ],
       "concernsPerson": [
         {
@@ -19482,6 +19768,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/195950857"
+        }
       ]
     },
     {
@@ -19502,7 +19793,10 @@
       "url": "https://milos-timotijevic.github.io/articles/stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.18485/ms_zmsi.2026.113.6"
+        "https://doi.org/10.18485/ms_zmsi.2026.113.6",
+        {
+          "@id": "https://openalex.org/W7204914609"
+        }
       ],
       "concernsPerson": [
         {
@@ -19578,7 +19872,10 @@
       "url": "https://milos-timotijevic.github.io/books/kulturna-riznica-cacka.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/nmuc_krcacak.2008"
+        "https://doi.org/10.65627/nmuc_krcacak.2008",
+        {
+          "@id": "https://openalex.org/W7162425871"
+        }
       ],
       "concernsPlace": [
         {
@@ -19661,6 +19958,11 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148226060"
         }
       ]
     },
@@ -19849,6 +20151,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I051"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20465231"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/168998412"
+        }
       ]
     },
     {
@@ -19869,7 +20179,10 @@
       "url": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/nmuc_balkan_city.2012"
+        "https://doi.org/10.65627/nmuc_balkan_city.2012",
+        {
+          "@id": "https://openalex.org/W7162452913"
+        }
       ],
       "concernsPlace": [
         {
@@ -19882,6 +20195,11 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/189046028"
         }
       ]
     },
@@ -19975,6 +20293,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I025"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/191652108"
+        }
       ]
     },
     {
@@ -19995,7 +20318,10 @@
       "url": "https://milos-timotijevic.github.io/books/hram-vaznesenja-gospodnjeg-u-cacku.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/nmuc_hram_cacak.2021"
+        "https://doi.org/10.65627/nmuc_hram_cacak.2021",
+        {
+          "@id": "https://openalex.org/W7162468026"
+        }
       ],
       "concernsInstitution": [
         {
@@ -20048,6 +20374,11 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/30891017"
         }
       ]
     },
@@ -20152,6 +20483,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I025"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20483989"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/173602825"
+        }
       ]
     },
     {
@@ -20172,7 +20511,10 @@
       "url": "https://milos-timotijevic.github.io/books/usklici-iskrenog-odusevljenja.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/nmuc_uio.2025"
+        "https://doi.org/10.65627/nmuc_uio.2025",
+        {
+          "@id": "https://openalex.org/W7162396569"
+        }
       ],
       "concernsPerson": [
         {
@@ -20309,6 +20651,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S008"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162860041"
+        }
       ]
     },
     {
@@ -20383,6 +20730,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S029"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20539190"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/144421132"
+        }
       ]
     },
     {
@@ -20447,7 +20802,10 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
-      ]
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20698401"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#catalogue-2010-album-of-old-cacak-1870-1941",
@@ -20485,6 +20843,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/175944972"
+        }
       ]
     },
     {
@@ -20515,6 +20878,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20463894"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/198796556"
         }
       ]
     },
@@ -20611,6 +20982,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S009"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20587526"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/15226377"
+        }
       ]
     },
     {
@@ -20670,6 +21049,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL013"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20551239"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/225112332"
         }
       ]
     },
@@ -20753,6 +21140,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I053"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20546789"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/122675209"
+        }
       ]
     },
     {
@@ -20828,6 +21223,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I003"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20541672"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/119857673"
+        }
       ]
     },
     {
@@ -20867,6 +21270,11 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I029"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/146999305"
         }
       ]
     },
@@ -20954,6 +21362,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S010"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20546645"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162265609"
+        }
       ]
     },
     {
@@ -20981,6 +21397,11 @@
       "concernsInstitution": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I027"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/170458377"
         }
       ]
     },
@@ -21596,7 +22017,10 @@
       "url": "https://milos-timotijevic.github.io/books/manastiri-ovcarsko-kablarske-klisure.html",
       "isPartOf": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset",
       "sameAs": [
-        "https://doi.org/10.65627/nmuc_ok_manastiri.2024"
+        "https://doi.org/10.65627/nmuc_ok_manastiri.2024",
+        {
+          "@id": "https://openalex.org/W7162408466"
+        }
       ],
       "concernsInstitution": [
         {
@@ -21647,6 +22071,11 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785"
         }
       ]
     },
@@ -31905,7 +32334,7 @@
         "@value": "Предговор одређује Драгишу Васића као средишњу личност монографије и разматра његов интелектуални и политички положај.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1885",
       "deathYear": "1945",
       "visited": [
@@ -31919,6 +32348,20 @@
       "memberOf": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I060"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1564011"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Драгиша Васић, књижевник, 1885–1945. Ауторитет: https://www.wikidata.org/wiki/Q1564011.",
+        "@language": "sr"
+      },
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/64881"
         }
       ]
     },
@@ -31953,12 +32396,26 @@
         "@value": "Једна од две личности чији се путописи о Совјетској Русији непосредно пореде у раду.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1893",
       "deathYear": "1981",
       "visited": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL045"
+        }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q325428"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Мирослав Крлежа, књижевник, 1893–1981. Ауторитет: https://www.wikidata.org/wiki/Q325428.",
+        "@language": "sr"
+      },
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/101793621"
         }
       ]
     },
@@ -31993,9 +32450,18 @@
         "@value": "Рад анализира сакрализацију Лењина и улогу његовог култа у комунистичкој политичкој религији.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1870",
-      "deathYear": "1924"
+      "deathYear": "1924",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1394"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Владимир Иљич Лењин, 1870–1924. Ауторитет: https://www.wikidata.org/entity/Q1394.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P075",
@@ -32098,9 +32564,18 @@
         "@value": "Важна личност Васићевог интелектуалног и политичког круга и деловања Српског културног клуба.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1869",
-      "deathYear": "1958"
+      "deathYear": "1958",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q89188"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Правник, историчар и политичар Слободан Јовановић; није истоимени кошаркаш; локални датуми остају. Ауторитет: https://www.wikidata.org/entity/Q89188.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P078",
@@ -32168,9 +32643,18 @@
         "@value": "Краљевско покровитељство и посвећивање соколских програма Петру II део су анализе државне идеологије покрета.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1923",
-      "deathYear": "1970"
+      "deathYear": "1970",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q223183"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B2 (2026-12-08): Петар II Карађорђевић, краљ Југославије, 1923–1970. Ауторитет: https://www.wikidata.org/wiki/Q223183.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I056",
@@ -32203,7 +32687,17 @@
         "@value": "Саиздавач зборника у коме је објављен рад.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified_no_external_id",
+      "url": [
+        {
+          "@id": "http://www.ikum.org.rs"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://cris.cobiss.net/ecris/sr/en/organization/429"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I057",
@@ -32444,7 +32938,16 @@
         "@value": "Средишњи простор Крлежиног и Васићевог путовања и поређења њихових утисака.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q649"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за засебну ауторитетску проверу. KRI-010/B1 (2026-12-08): Град Москва; не мењати историјске државне припадности. Ауторитет: https://www.wikidata.org/entity/Q649.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL046",
@@ -32477,7 +32980,16 @@
         "@value": "Град је обрађен у одељку о путовањима изван Москве; назив је усклађен са историјским периодом.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q656"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Не раздвајати историјске називе истог града у посебне ентитете. KRI-010/B1 (2026-12-08): Санкт Петербург / Петроград / Лењинград; историјски назив остаје. Ауторитет: https://www.wikidata.org/entity/Q656.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL047",
@@ -32510,7 +33022,16 @@
         "@value": "Место настанка и једно од главних средишта ширења соколског покрета.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1085"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Координате и спољни идентификатори остављени су за засебну ауторитетску проверу. KRI-010/B1 (2026-12-08): Град Праг; не преносити савремени административни статус у прошлост. Ауторитет: https://www.wikidata.org/entity/Q1085.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL048",
@@ -32576,7 +33097,16 @@
         "@value": "Главни државни и идеолошки простор компаративне анализе путописа.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q15180"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Моделован одвојено од Русије PL042 због различитог историјско-политичког значења. KRI-010/B1 (2026-12-08): Совјетски Савез, историјска држава 1922–1991; не Русија. Ауторитет: https://www.wikidata.org/entity/Q15180.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#S024",
@@ -32787,6 +33317,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S025"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20551100"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/116014089"
+        }
       ]
     },
     {
@@ -32866,6 +33404,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S009"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20465407"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/133083404"
         }
       ]
     },
@@ -32949,6 +33495,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S012"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20483785"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/274061068"
         }
       ]
     },
@@ -33050,6 +33604,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S017"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20476296"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/59304713"
         }
       ]
     },
@@ -34917,9 +35479,18 @@
         "@value": "Улица војводе Степе припада међуратном слоју назива који негује сећање на балканске и Први светски рат.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1856",
-      "deathYear": "1929"
+      "deathYear": "1929",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q640347"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Војвода, 1856–1929. Ауторитет: https://www.wikidata.org/entity/Q640347.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P095",
@@ -34952,9 +35523,23 @@
         "@value": "Назив улице и комеморативна пракса представљени су као део политике сећања у међуратном и постсоцијалистичком Чачку.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1845",
-      "deathYear": "1926"
+      "deathYear": "1926",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q313843"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Политичар, 1845–1926. Ауторитет: https://www.wikidata.org/entity/Q313843.",
+        "@language": "sr"
+      },
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/en/viaf/79400033"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P096",
@@ -35022,9 +35607,18 @@
         "@value": "Улица цара Николе II представља словенофилски и савезнички слој међуратне политике именовања улица.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1868",
-      "deathYear": "1918"
+      "deathYear": "1918",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q40787"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Последњи руски цар, Николај II Александрович Романов. Ауторитет: https://www.wikidata.org/entity/Q40787.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P098",
@@ -35057,9 +35651,18 @@
         "@value": "Теслина улица сврстана је у називе који афирмишу науку и индустријализацију.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id",
+      "verificationStatus": "source_verified",
       "birthYear": "1856",
-      "deathYear": "1943"
+      "deathYear": "1943",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q9036"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Проналазач и инжењер, 1856–1943. Ауторитет: https://www.wikidata.org/entity/Q9036.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P099",
@@ -35229,7 +35832,20 @@
       },
       "verificationStatus": "source_verified_no_external_id",
       "birthYear": "1937",
-      "deathYear": "2010"
+      "deathYear": "2010",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q976238"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/107592785"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000114796407"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P104",
@@ -35929,7 +36545,19 @@
         "@value": "Јосиф Шлезингер, предводник првог европског дувачког оркестра у Србији, означен је као Сомборац.",
         "@language": "sr"
       },
-      "verificationStatus": "source_verified_no_external_id"
+      "verificationStatus": "source_verified",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q204475"
+        },
+        {
+          "@id": "https://www.geonames.org/3190342"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни географски идентификатори остављени су за засебну ауторитетску проверу. KRI-010/B2 (2026-12-08): Сомбор, градско насеље; не Q1030629 (управна јединица). Ауторитет: https://www.wikidata.org/wiki/Q204475.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL052",
@@ -36396,6 +37024,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S031"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20623542"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148784652"
+        }
       ]
     },
     {
@@ -36509,6 +37145,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S030"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20562154"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/93029132"
         }
       ]
     },
@@ -36652,6 +37296,11 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/124283148"
         }
       ]
     },
@@ -38937,7 +39586,23 @@
         }
       ],
       "birthDate": "1911",
-      "deathDate": "1995"
+      "deathDate": "1995",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q153909"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/89623727"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000081630215"
+        },
+        {
+          "@id": "https://catalogue.bnf.fr/ark:/12148/cb119001991"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P111",
@@ -38971,7 +39636,20 @@
         }
       ],
       "birthDate": "1909",
-      "deathDate": "1983"
+      "deathDate": "1983",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q164756"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/64050531"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000121364717"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P113",
@@ -38988,7 +39666,16 @@
         }
       ],
       "birthDate": "1874",
-      "deathDate": "1965"
+      "deathDate": "1965",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q8016"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Спољни ауторитетски идентификатор није унет без засебне нормативне провере. KRI-010/B1 (2026-12-08): Британски државник, 1874–1965. Ауторитет: https://www.wikidata.org/entity/Q8016.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P114",
@@ -39005,7 +39692,20 @@
         }
       ],
       "birthDate": "1914",
-      "deathDate": "1990"
+      "deathDate": "1990",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q636637"
+        }
+      ],
+      "kg:authorityRecord": [
+        {
+          "@id": "https://viaf.org/viaf/59096211"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000121348362"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I077",
@@ -39125,6 +39825,16 @@
           "@value": "Historical Archives of Belgrade",
           "@language": "en"
         }
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q12752419"
+        }
+      ],
+      "url": [
+        {
+          "@id": "https://www.arhiv-beograda.org/"
+        }
       ]
     },
     {
@@ -39139,6 +39849,11 @@
         {
           "@value": "Archives of Yugoslavia",
           "@language": "en"
+        }
+      ],
+      "url": [
+        {
+          "@id": "https://www.arhivyu.rs/"
         }
       ]
     },
@@ -39204,7 +39919,16 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "TR"
+      "addressCountry": "TR",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q406"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; координате и спољни идентификатори нису унети без засебне нормативне провере. KRI-010/B1 (2026-12-08): Истанбул као град; не поистовећивати историјске територијалне јединице. Ауторитет: https://www.wikidata.org/entity/Q406.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL064",
@@ -39220,7 +39944,16 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "GB"
+      "addressCountry": "GB",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q84"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; координате и спољни идентификатори нису унети без засебне нормативне провере. KRI-010/B1 (2026-12-08): Град Лондон; не City of London. Ауторитет: https://www.wikidata.org/entity/Q84.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL065",
@@ -39236,7 +39969,16 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "EG"
+      "addressCountry": "EG",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q85"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; координате и спољни идентификатори нису унети без засебне нормативне провере. KRI-010/B1 (2026-12-08): Град Каиро, Египат. Ауторитет: https://www.wikidata.org/entity/Q85.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL066",
@@ -39475,6 +40217,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S035"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20682186"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/35040265"
+        }
       ]
     },
     {
@@ -39583,6 +40333,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S034"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20569174"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/272156940"
+        }
       ]
     },
     {
@@ -39604,7 +40362,10 @@
       "url": "https://milos-timotijevic.github.io/articles/finansije-jvuo-u-srbiji-1941-1944.html",
       "sameAs": [
         "https://doi.org/10.29362/IST20VEKA.2019.2.TIM.137-156",
-        "https://zenodo.org/records/20569110"
+        "https://zenodo.org/records/20569110",
+        {
+          "@id": "https://openalex.org/W2964384548"
+        }
       ],
       "concernsPerson": [
         {
@@ -39675,6 +40436,11 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S036"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/277493516"
         }
       ]
     },
@@ -39815,6 +40581,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I025"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20476473"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/264422156"
         }
       ]
     },
@@ -41879,7 +42653,16 @@
           "@value": "Yugoslav Radical Union",
           "@language": "en"
         }
-      ]
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q116009"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Назив и деловање потврђени су у наведеној публикацији; спољни идентификатор није унет. KRI-010/B1 (2026-12-08): Југословенска радикална заједница, политичка странка; датум оснивања 1934 у Wikidata, 1935 локално; не мењати датуме. Ауторитет: https://www.wikidata.org/entity/Q116009.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I087",
@@ -42027,7 +42810,19 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "BA"
+      "addressCountry": "BA",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q11194"
+        },
+        {
+          "@id": "https://www.geonames.org/3191281"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; спољни идентификатори нису унети без засебне провере. KRI-010/B2 (2026-12-08): Сарајево, град у Босни и Херцеговини. Ауторитет: https://www.wikidata.org/wiki/Q11194.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL071",
@@ -42043,7 +42838,19 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "RS"
+      "addressCountry": "RS",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1002841"
+        },
+        {
+          "@id": "https://www.geonames.org/789988"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; спољни идентификатори нису унети без засебне провере. KRI-010/B2 (2026-12-08): Ивањица, градско насеље у Моравичком округу. Ауторитет: https://www.wikidata.org/wiki/Q1002841.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL072",
@@ -42264,6 +43071,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S043"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20616690"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/88460300"
+        }
       ]
     },
     {
@@ -42326,6 +43141,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20595403"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/170040844"
         }
       ]
     },
@@ -42414,6 +43237,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S042"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20594587"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/64025090"
+        }
       ]
     },
     {
@@ -42494,6 +43325,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S036"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20678225"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/120190220"
         }
       ]
     },
@@ -42606,6 +43445,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S036"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20621072"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/95980044"
+        }
       ]
     },
     {
@@ -42627,7 +43474,10 @@
       "url": "https://milos-timotijevic.github.io/articles/tramvaj-fijaker-bicikl-okupirani-beograd-1941.html",
       "sameAs": [
         "https://doi.org/10.31212/tokovi.2021.2.mil.39-64",
-        "https://zenodo.org/records/20568893"
+        "https://zenodo.org/records/20568893",
+        {
+          "@id": "https://openalex.org/W3198621285"
+        }
       ],
       "concernsInstitution": [
         {
@@ -42675,6 +43525,11 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S037"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/44679433"
         }
       ]
     },
@@ -42750,6 +43605,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S033"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20677934"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/54238217"
         }
       ]
     },
@@ -45408,6 +46271,11 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL009"
         }
+      ],
+      "url": [
+        {
+          "@id": "https://nmuzice.org.rs/"
+        }
       ]
     },
     {
@@ -45427,6 +46295,11 @@
       "locatedIn": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL009"
+        }
+      ],
+      "url": [
+        {
+          "@id": "https://www.arhivue.org.rs/"
         }
       ]
     },
@@ -45460,7 +46333,19 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "RS"
+      "addressCountry": "RS",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q192606"
+        },
+        {
+          "@id": "https://www.geonames.org/788709"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; спољни идентификатори нису унети без засебне провере. KRI-010/B2 (2026-12-08): Лесковац, градско насеље; не истоимена управна јединица. Ауторитет: https://www.wikidata.org/wiki/Q192606.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL076",
@@ -45476,7 +46361,19 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "RS"
+      "addressCountry": "RS",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q201442"
+        },
+        {
+          "@id": "https://www.geonames.org/788975"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; спољни идентификатори нису унети без засебне провере. KRI-010/B2 (2026-12-08): Крушевац, градско насеље; не Q1538019 (управна јединица). Ауторитет: https://www.wikidata.org/wiki/Q201442.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL077",
@@ -45492,7 +46389,12 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "RS"
+      "addressCountry": "RS",
+      "sameAs": [
+        {
+          "@id": "https://www.geonames.org/789923"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL078",
@@ -45524,7 +46426,19 @@
           "@language": "en"
         }
       ],
-      "addressCountry": "RS"
+      "addressCountry": "RS",
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q922060"
+        },
+        {
+          "@id": "https://www.geonames.org/793093"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Место је потврђено у наведеном PDF-у; спољни идентификатори нису унети без засебне провере. KRI-010/B2 (2026-12-08): Ариље, градско насеље; не Q2041757 (општина). Ауторитет: https://www.wikidata.org/wiki/Q922060.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL080",
@@ -45847,6 +46761,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20561637"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/219619340"
+        }
       ]
     },
     {
@@ -45949,6 +46871,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20688034"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/81612297"
+        }
       ]
     },
     {
@@ -46036,6 +46966,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S034"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20688306"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/74203913"
         }
       ]
     },
@@ -46154,6 +47092,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I100"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20688612"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/49991689"
+        }
       ]
     },
     {
@@ -46270,6 +47216,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I099"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20688841"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/46450441"
         }
       ]
     },
@@ -49360,7 +50314,31 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889"
         }
-      ]
+      ],
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q112514230"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-0457-6125"
+        },
+        {
+          "@id": "https://openalex.org/authors/A5137924014"
+        },
+        {
+          "@id": "https://viaf.org/en/viaf/61861797"
+        },
+        {
+          "@id": "https://isni.org/isni/0000000109793615"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/#person"
+        }
+      ],
+      "description": {
+        "@value": "Ранија напомена: Идентитет је потврђен у наведеном PDF-у; спољни нормативни идентификатор није унет без засебне провере. KRI-010/B1 (2026-12-08): Историчар и музејски стручњак рођен 1969; потврђен и службеним профилом музеја. Не мешати са истоименим истраживачем. Ауторитет: https://www.wikidata.org/entity/Q112514230.",
+        "@language": "sr"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P127",
@@ -49603,6 +50581,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL081"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20476032"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/276209676"
+        }
       ]
     },
     {
@@ -49672,6 +50658,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I078"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20506529"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/207875596"
         }
       ]
     },
@@ -49769,6 +50763,14 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#PL085"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20474925"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/216279820"
         }
       ]
     },
@@ -71957,6 +72959,14 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#HAL-AC-062"
         }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20476861"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/18599689"
+        }
       ]
     },
     {
@@ -73611,6 +74621,14 @@
       "publishedBy": [
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I001"
+        }
+      ],
+      "kg:repositoryVersion": {
+        "@id": "https://doi.org/10.5281/zenodo.20484571"
+      },
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/117395977"
         }
       ]
     },
@@ -78360,7 +79378,12 @@
       "sourceEvidenceNote": {
         "@value": "Краљева посета 17/29. јуна 1889. на путу од Крушевца ка Краљеву.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q1535717"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I119",
@@ -78601,7 +79624,12 @@
       "sourceEvidenceNote": {
         "@value": "Краљ је преноћио у Трстенику 17/29. јуна после посете Љубостињи.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.geonames.org/784873"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL089",
@@ -78677,7 +79705,12 @@
       "sourceEvidenceNote": {
         "@value": "Долазак краља 26. јуна/8. јула и бакљада.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.geonames.org/793111"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#PL091",
@@ -78715,7 +79748,12 @@
       "sourceEvidenceNote": {
         "@value": "Посета 27. јуна/9. јула на повратку у Београд; веза са Првим српским устанком.",
         "@language": "sr"
-      }
+      },
+      "sameAs": [
+        {
+          "@id": "https://www.wikidata.org/entity/Q3175095"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#S049",
@@ -79368,6 +80406,11 @@
         },
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#S058"
+        }
+      ],
+      "kg:catalogRecord": [
+        {
+          "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369"
         }
       ]
     },
@@ -80864,6 +81907,1812 @@
         "@language": "sr"
       },
       "confidence": "high"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20465231",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20465230"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20465230",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162859054"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20463894",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20463893"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20463893",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162867545"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20465407",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20465406"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20465406",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162875205"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20459219",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20459218"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20459218",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162876831"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476032",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20476031"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476031",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162934226"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476296",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20476295"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476295",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162934445"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476861",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20476860"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476860",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162942743"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476473",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20476472"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20476472",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162943491"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20474925",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20474924"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20474924",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162959277"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20484571",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20484570"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20484570",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163011926"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20483989",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20483988"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20483988",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163054231"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20483785",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20483784"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20483784",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163058158"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20506529",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20506528"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20506528",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163147420"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20546789",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20546788"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20546788",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163535452"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20541672",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20541671"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20541671",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163541698"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20546645",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20546644"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20546644",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163552302"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20539190",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20539189"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20539189",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163588429"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20551239",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20551238"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20551238",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163648505"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20556472",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20556471"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20556471",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163660889"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20561637",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20561636"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20561636",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163662316"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20560203",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20560202"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20560202",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163663068"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20551100",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20551099"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20551099",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163674865"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20562154",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20562153"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20562153",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163696277"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20561998",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20561997"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20561997",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163711798"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20560394",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20560393"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20560393",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163713999"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20569174",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20569173"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20569173",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163746082"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20595403",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20595402"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20595402",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163867920"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20587704",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20587703"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20587703",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163889930"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20594587",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20594586"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20594586",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163896426"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20594974",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20594973"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20594973",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163910095"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20587526",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20587525"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20587525",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163927563"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20616690",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20616689"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20616689",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163991425"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20621484",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20621483"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20621483",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164121634"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20623542",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20623541"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20623541",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164182990"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20621072",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20621071"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20621071",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164209364"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20682186",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20682185"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20682185",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164647652"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20677934",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20677933"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20677933",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164655070"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20678225",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20678224"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20678224",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164658815"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20675171",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20675170"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20675170",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164677826"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688034",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20688033"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688033",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164739978"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688306",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20688305"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688305",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164751704"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688841",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20688840"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688840",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164755710"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688612",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20688611"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20688611",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164755727"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20699300",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20699298"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20699298",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164824988"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20698401",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20698400"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20698400",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164835132"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20698727",
+      "@type": "kg:RepositoryVersion",
+      "http://purl.org/dc/terms/isVersionOf": {
+        "@id": "https://doi.org/10.5281/zenodo.20698726"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.20698726",
+      "@type": "kg:RepositoryConcept",
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164848955"
+      },
+      "kg:crosswalkSource": {
+        "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
+      },
+      "kg:verificationBasis": "VERIFIED_REPORT / ZENODO_API_CONCEPT_VERSION"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/189046028",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 189046028",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 153675785",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148226060",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 148226060",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/117395977",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 117395977",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/274061068",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 274061068",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/216279820",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 216279820",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/173602825",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 173602825",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162860041",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 162860041",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/264422156",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 264422156",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/30891017",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 30891017",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/207875596",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 207875596",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/122675209",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 122675209",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/44679433",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 44679433",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/277493516",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 277493516",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/272156940",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 272156940",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/186198540",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 186198540",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/81612297",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 81612297",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/74203913",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 74203913",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/49991689",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 49991689",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/46450441",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 46450441",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/195950857",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 195950857",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/15226377",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 15226377",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/144421132",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 144421132",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/198796556",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 198796556",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148784652",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 148784652",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/95980044",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 95980044",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/93029132",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 93029132",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179034124",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 179034124",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/170040844",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 170040844",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/211321100",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 211321100",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/88460300",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 88460300",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/64025090",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 64025090",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179033868",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 179033868",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/167759881",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 167759881",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/228923148",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 228923148",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162265609",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 162265609",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/119857673",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 119857673",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/18599689",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 18599689",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/35040265",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 35040265",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/146115337",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 146115337",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/192672521",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 192672521",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/116014089",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 116014089",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/59304713",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 59304713",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153334796",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 153334796",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/54238217",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 54238217",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/276209676",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 276209676",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/120190220",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 120190220",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/219619340",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 219619340",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/225112332",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 225112332",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/102126348",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 102126348",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/124283148",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 124283148",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/133083404",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 133083404",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/157060620",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 157060620",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/175944972",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 175944972",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/252919308",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 252919308",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/168998412",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 168998412",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/191652108",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 191652108",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/146999305",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 146999305",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/170458377",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 170458377",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
+    },
+    {
+      "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369",
+      "@type": "kg:BibliographicCatalogRecord",
+      "identifier": "COBISS.SR-ID 205167369",
+      "kg:crosswalkSource": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "kg:verificationBasis": "local CSV and JSON-LD agreement; live catalogue not checked"
     }
   ]
 }
