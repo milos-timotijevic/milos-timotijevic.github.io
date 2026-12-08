@@ -91,6 +91,19 @@ def validate_documentation():
     check(len(bib)>=6 and len(bib)==len(set(bib)),'citation: missing or duplicate BibTeX keys')
     print('Documentation: catalogue, dataset identity, distribution coverage, anchors and BibTeX keys checked')
 
+def urban_discovery_version_errors(version, readme, llms):
+    """Check current public discovery entries, not historical release mentions."""
+    patterns = (
+        ('README.md', readme, r'^\| `data/urban/v2/` \|[^\n]*?research module \(([^()\n]+)\)'),
+        ('llms.txt', llms, r'^- \[Urban historiography[^\]\n]*corpus search, version ([^\]\n]+)\]\(https://milos-timotijevic\.github\.io/data/urban/v2/\):'),
+    )
+    result = []
+    for path, content, pattern in patterns:
+        matches = re.findall(pattern, content, re.MULTILINE)
+        if matches != [version]:
+            result.append(f'urban v2: {path} current version must be {version!r}; found {matches!r}')
+    return result
+
 def validate_urban_v2():
     u = DATA/'urban/v2'
     if not u.exists():
@@ -149,6 +162,9 @@ def validate_urban_v2():
         check(idx.get('status')==m['status'], 'urban v2: index release status mismatch')
         check(not re.search(r'<meta[^>]+(?:noindex|nofollow)', html, re.I), 'urban v2: approved release blocked by robots meta')
         check(url in (ROOT/'sitemap.xml').read_text(encoding='utf-8') and url in (ROOT/'llms.txt').read_text(encoding='utf-8'), 'urban v2: approved release missing discovery entry')
+        errors.extend(urban_discovery_version_errors(
+            m['version'], (ROOT/'README.md').read_text(encoding='utf-8'),
+            (ROOT/'llms.txt').read_text(encoding='utf-8')))
     else:
         check(False, 'urban v2: unknown release status')
     print(f'Urban v2: {n} manifest files; {len(b)} bibliography + {len(src)} sources; {len(records)} index records checked')
