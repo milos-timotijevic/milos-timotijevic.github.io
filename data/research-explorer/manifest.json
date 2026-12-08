@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "data/catalog/catalog-index.json": "e3ad488dad7b5377b5bb1c47e534074fbe50321c2e9fd6e9313d54ab3e6facbf",
+    "data/entities/aircraft.csv": "d891ba07bbc6c5fa7d4343d48bbabd1dd58016565a542c57b967ecbee36d8855",
+    "data/entities/institutions.csv": "18ca6f2d5ddc7200c5f3ff8a707b3697d20b97ded4febc59c4207f18a4fd4a79",
+    "data/entities/people.csv": "5a1087f1b3dff9dc120f3d2b71299191552fcdc7ce6f0562116837343c83f80e",
+    "data/entities/places.csv": "93965399cfa84de2eba83d2c5b8271c5e6e7c5108d7c5f603194f550347a7f31",
+    "data/entities/relation-types.csv": "1c534845807e141e7574c8fe1b4965d1985064e5ed1600540d0fa9605a421402",
+    "data/entities/relations.csv": "cbb50f689809c59548206e27a4cb2d23b14e96ddaa93854c85e8dc6979917d9c",
+    "data/entities/sources.csv": "caa408c7d981780286dc7d5e84ef8f93b357afaacea1bf9c972dbd8d28bdfb8b",
+    "data/research-explorer/entity-labels.json": "15d7795175845bbb09b10f2b46270f97f4822c2668b11db19696e8dd4a507b35",
+    "data/research-links/research-index.json": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251",
+    "data/research-links/urban/urban-research-index.json": "5498ac5cf303b284b02c3f869a4955d50bd2cb711894d49dca7f3213ec6ff07f"
+  },
+  "outputs": {
+    "data/research-explorer/README.md": "7b2ff4b9bbe0fad49a32e4766747ef912e741f74b0e8561d5a2944c90802f3fd",
+    "data/research-explorer/advanced.js": "d78f42a4ecccaeeb4dafd9dc1d9b4a96325ab396706255e25175aabb3c136234",
+    "data/research-explorer/app.js": "359bb041519bc8e1069c341cdb147b4b39ed42bdd260231fd7973b9c73cd465b",
+    "data/research-explorer/engine.js": "b935f2eadb6791a314d2db912cc9d8cdec143275404fb234b57b8b2de24d2caa",
+    "data/research-explorer/entity-labels.json": "15d7795175845bbb09b10f2b46270f97f4822c2668b11db19696e8dd4a507b35",
+    "data/research-explorer/explorer-payload.json": "c84a5038419f79783f3dcaf6fd69a700012f9ecef7f049d7826aff7756e9d012",
+    "data/research-explorer/index.html": "4eb93a73ede429ab35759b681d33a83154d4238badd696f1cf9c697997152212",
+    "data/research-explorer/style.css": "56f781c07777b8a33c7d2450444d695406e2f5e5f5e8123a6d588281a97809ac"
+  },
+  "scope": "retrieval interface, not historical assertion; regenerate after upstream change",
+  "status": "release_candidate_pending_deployment",
+  "version": "1.0-rc1"
+}
