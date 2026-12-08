@@ -1,0 +1,4237 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#"
+  },
+  "@graph": [
+    {
+      "@id": "https://doi.org/10.7910/DVN/LYPAQH",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Fixed, selective research-data release; distinct from the evolving website graph. Original code is MIT licensed; third-party material retains its source terms."
+        },
+        {
+          "@value": "Snapshot status: fixed_external_release_metadata_only"
+        }
+      ],
+      "http://purl.org/dc/terms/identifier": [
+        {
+          "@value": "10.7910/DVN/LYPAQH"
+        }
+      ],
+      "http://purl.org/dc/terms/issued": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-11-27"
+        }
+      ],
+      "http://purl.org/dc/terms/license": [
+        {
+          "@id": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Catalog declares CC BY 4.0 for fixed release; original code MIT; third-party materials retain source terms. Deposit not independently fetched in C1."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Local Modernity and Symbolic Power in Southeast Europe: A Historiography-Based Knowledge Graph"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Локална модерност и симболичка моћ у Југоисточној Европи: граф знања заснован на историографији"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Bibliographic register and associated DOI and authority tables, distinct from the broader structural knowledge-graph export."
+        },
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        }
+      ],
+      "http://purl.org/dc/terms/modified": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-12-06"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Bibliographic Data of the Digital Scholarly Corpus"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Библиографски подаци дигиталног научног корпуса"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4b4ddeb4b89331526e5a94dc791c84175dcc3d951cf065b7dd444a9d0fd852c2"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5e13c4903a0e4c42c0bb3dfd363386933fb50a386ff3373c98c1279b112eb351"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6534034509855ac1bc6198251bf74d5cca65f69a8b551d2fbe476f8f1d5af36d"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-af9de42b8786a5caecb0d3687f4cbbb8c6ceee0141f0759de5f6ef4aaa1ce3e2"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-ef123c04734fbf6ced242494ced17e476e6de75156e6890a903757a4eb9c8aa0"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Principal open exports including bibliographic data and the structural knowledge graph; see the main manifest."
+        },
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        }
+      ],
+      "http://purl.org/dc/terms/hasPart": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        }
+      ],
+      "http://purl.org/dc/terms/modified": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-12-06"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Open Data of the Digital Scholarly Corpus of Miloš Timotijević"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Главни отворени подаци дигиталног научног корпуса Милоша Тимотијевића"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-02a7b23400491ebca7d0f52410f155789060c0062c6c23c2ea0c75aeab7869d8"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-09ef4d76701dede0ecec2fbd05295821ef7c4c5e005c837f2634161138539e2d"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-393f803794a7afa540889bad236dcfb3b3a5e7e896e6f3df9cf44d69e61dbb0c"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5b749a0bdb847d049b592d8a322453405521b299a1431a5460bb70b75af1686f"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b8ad81b26374f69cba131a9e6b5502bcf8d83825b61b96227f061076cd991c98"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d3fb21c7b5a4b69d5b6cc6b965d50ee6e9859cc0e1704afbbf3f6d675377e511"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/#research-catalog",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Catalog"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Laboratory candidate; describes local snapshot, not proof of live deployment or repository deposit."
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#catalog"
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Integrated Research Data Catalogue"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Интегрисани каталог истраживачких података"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#dataset": [
+        {
+          "@id": "https://doi.org/10.7910/DVN/LYPAQH"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#bibliographic-data"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-links-c1"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-links-c2"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-catalog"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0-rc1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/#research-links-c1",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Derived thematic and bibliographic paths; not independent historical statements."
+        },
+        {
+          "@value": "Snapshot status: release_candidate_pending_deployment"
+        }
+      ],
+      "http://purl.org/dc/terms/license": [
+        {
+          "@id": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Conceptual research index"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Појмовни истраживачки индекс"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-0d858cccb61abd42e7b68a8f2143b391da6dc4f3c5c371695f81cebdd898a533"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9e4563e76439a46231b546da611b9e2aada6ca11a12aaf9b9256ed84e8db29c6"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-baa33e317f8d2fb39517bca23e14788cfde3abfd54429517243b391722b47df1"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d88d516e2ee952472a5396aad32790835cc9c6b1802eb44b8b4960a0df8af017"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-links-c1"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0-rc1"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/#dataset"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/#research-links-c2",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Derived thematic discovery links; candidates require consultation of source; metadata are not statistical observations."
+        },
+        {
+          "@value": "Snapshot status: release_candidate_pending_deployment"
+        }
+      ],
+      "http://purl.org/dc/terms/license": [
+        {
+          "@id": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Urban research index"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Урбани истраживачки индекс"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b895e47cf78ded9e194d5c248973ace173180a6a0b6d17e4165039f63b06b21"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1e69fcd3a17ff0af4c11ff1101a2961e37e1e82dfae3f0b111f08d086f9c03a6"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-3548e98e6efcc00420a721b11a556abc4049e3bdc13c9cd6e22b8491bc8daef0"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-37a00c66a3ed820a3a9322e661bb1c2045090fd9b09872c77e782942f04906f8"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-links-c2"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0-rc1"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/#research-links-c1"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/1901/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        },
+        {
+          "@value": "Source-attested records of awards, senators and deputies, derived from the 2025 monograph. Entries are not counts of distinct identified persons."
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/source": [
+        {
+          "@id": "https://doi.org/10.65627/nmuc_uio.2025"
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Historical Lists, 1901"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Историјски спискови из 1901."
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-11896bfd690b83134ed4545360c29fa0d365f5130ff5eb5fecf8e1b0406d53f7"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2d6a94e7d99f547824412d6d732b80899ee4a8df6d3016ead179014b820ae137"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d12897045dd9d753ba9cb3567555adab9e55d73b78d3ae82968b40c32c3bda8b"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e0bc00005652473bbf77e18cc9f29da06226972e7f1bb668258890ff74db8145"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-f44d83ca20e219f5cbb0eb8430e1cf557f9d374cfef1dda089c9110701b80ef0"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.1-rc1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-02a7b23400491ebca7d0f52410f155789060c0062c6c23c2ea0c75aeab7869d8",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "wikidata-items.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-02a7b23400491ebca7d0f52410f155789060c0062c6c23c2ea0c75aeab7869d8-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/wikidata-items.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "75759"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/wikidata-items.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-02a7b23400491ebca7d0f52410f155789060c0062c6c23c2ea0c75aeab7869d8-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "266016a3c3c16dbe22f356e2273b897a9cefafa438c521a3cf85c52c19ef9e47"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-09ef4d76701dede0ecec2fbd05295821ef7c4c5e005c837f2634161138539e2d",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-09ef4d76701dede0ecec2fbd05295821ef7c4c5e005c837f2634161138539e2d-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "121250"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-09ef4d76701dede0ecec2fbd05295821ef7c4c5e005c837f2634161138539e2d-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "913e987c0a919db8a70816607e2162f78753068649fa7e29b7618b929d97b113"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-0d858cccb61abd42e7b68a8f2143b391da6dc4f3c5c371695f81cebdd898a533",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "research-links.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-0d858cccb61abd42e7b68a8f2143b391da6dc4f3c5c371695f81cebdd898a533-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/research-links.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "2990198"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/research-links.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-0d858cccb61abd42e7b68a8f2143b391da6dc4f3c5c371695f81cebdd898a533-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "a5063bad6fd18ccb6caeef25162d106262cbec5ad1eaa064baf3d29b43205203"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-11896bfd690b83134ed4545360c29fa0d365f5130ff5eb5fecf8e1b0406d53f7",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "deputies-source-attested.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-11896bfd690b83134ed4545360c29fa0d365f5130ff5eb5fecf8e1b0406d53f7-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/deputies-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "36410"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/deputies-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-11896bfd690b83134ed4545360c29fa0d365f5130ff5eb5fecf8e1b0406d53f7-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "34475e8c140d75789ae6d26bc533192523e31b67f8f929dae8fb31ed3b28993d"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-19d5b38797800f6a14a950b2092ddaade2e79bf804c05efa1a5aa779d3c2a54d",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "places.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-19d5b38797800f6a14a950b2092ddaade2e79bf804c05efa1a5aa779d3c2a54d-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/places.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "45962"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/places.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-19d5b38797800f6a14a950b2092ddaade2e79bf804c05efa1a5aa779d3c2a54d-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "93965399cfa84de2eba83d2c5b8271c5e6e7c5108d7c5f603194f550347a7f31"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1a22f49e43e9b410217a0d89fb97885ee242cf1f5a7c8640fe78bb4f05445eac",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "bibliography.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1a22f49e43e9b410217a0d89fb97885ee242cf1f5a7c8640fe78bb4f05445eac-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/bibliography.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "396132"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/bibliography.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1a22f49e43e9b410217a0d89fb97885ee242cf1f5a7c8640fe78bb4f05445eac-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "86b5109c1410a3beb02730f381530196fc00bc488416678f7ba329173e17b15a"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b75d44c36d7b4c73976afe8193030cb43311a8684b173217ee089f8e7e6ee52",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "theme_vocabulary.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b75d44c36d7b4c73976afe8193030cb43311a8684b173217ee089f8e7e6ee52-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/theme_vocabulary.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "5062"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/theme_vocabulary.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b75d44c36d7b4c73976afe8193030cb43311a8684b173217ee089f8e7e6ee52-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "a4cef51302d7df50982adc732a081b8b0bf982e618cb09cf7d7bd92f75507ef7"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b895e47cf78ded9e194d5c248973ace173180a6a0b6d17e4165039f63b06b21",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-research-index.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b895e47cf78ded9e194d5c248973ace173180a6a0b6d17e4165039f63b06b21-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-research-index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "5503998"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-research-index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b895e47cf78ded9e194d5c248973ace173180a6a0b6d17e4165039f63b06b21-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "5498ac5cf303b284b02c3f869a4955d50bd2cb711894d49dca7f3213ec6ff07f"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1e69fcd3a17ff0af4c11ff1101a2961e37e1e82dfae3f0b111f08d086f9c03a6",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-bridge-register.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1e69fcd3a17ff0af4c11ff1101a2961e37e1e82dfae3f0b111f08d086f9c03a6-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-bridge-register.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "47938"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-bridge-register.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1e69fcd3a17ff0af4c11ff1101a2961e37e1e82dfae3f0b111f08d086f9c03a6-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "bccd9a504df0490a79a90dddf723b72d00c7580e435ca2d67db1ec6fb4f6ab60"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-285b2ad6035b21a418da48c24fccb85fdc069a010c47bd59c583dc1d9c2cd159",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "relation-types.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-285b2ad6035b21a418da48c24fccb85fdc069a010c47bd59c583dc1d9c2cd159-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/relation-types.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "12309"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/relation-types.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-285b2ad6035b21a418da48c24fccb85fdc069a010c47bd59c583dc1d9c2cd159-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "1c534845807e141e7574c8fe1b4965d1985064e5ed1600540d0fa9605a421402"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2d6a94e7d99f547824412d6d732b80899ee4a8df6d3016ead179014b820ae137",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "source-assertions.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2d6a94e7d99f547824412d6d732b80899ee4a8df6d3016ead179014b820ae137-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/source-assertions.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1018935"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/source-assertions.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2d6a94e7d99f547824412d6d732b80899ee4a8df6d3016ead179014b820ae137-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "def01e4a41d69913328ace57b561aa07b6ab3fb3069085a41d5561764ec2d4a5"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2dcbddf0a4854b611e448da0afe5b5acb2f6bd0cc9fb83b2657a04701cbcc938",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "sources.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2dcbddf0a4854b611e448da0afe5b5acb2f6bd0cc9fb83b2657a04701cbcc938-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/sources.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1606320"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/sources.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2dcbddf0a4854b611e448da0afe5b5acb2f6bd0cc9fb83b2657a04701cbcc938-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "e40aecc5fea84e442c2b08d388e790c357eb0bcf132feb2108f1178b0584eaa7"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-3548e98e6efcc00420a721b11a556abc4049e3bdc13c9cd6e22b8491bc8daef0",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-research-links.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-3548e98e6efcc00420a721b11a556abc4049e3bdc13c9cd6e22b8491bc8daef0-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-research-links.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "3443087"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/urban-research-links.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-3548e98e6efcc00420a721b11a556abc4049e3bdc13c9cd6e22b8491bc8daef0-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "cfd5f36621bc894125ba1dfa98f21d06649841a802ed633cb0729a23b78a089c"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-37a00c66a3ed820a3a9322e661bb1c2045090fd9b09872c77e782942f04906f8",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "summary.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-37a00c66a3ed820a3a9322e661bb1c2045090fd9b09872c77e782942f04906f8-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/summary.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1268"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/urban/summary.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-37a00c66a3ed820a3a9322e661bb1c2045090fd9b09872c77e782942f04906f8-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "94f896373ff0cdb8d2c64f016d0140d463a88f8d653735e16afe030c5b2d077a"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-393f803794a7afa540889bad236dcfb3b3a5e7e896e6f3df9cf44d69e61dbb0c",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-393f803794a7afa540889bad236dcfb3b3a5e7e896e6f3df9cf44d69e61dbb0c-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "207037"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-393f803794a7afa540889bad236dcfb3b3a5e7e896e6f3df9cf44d69e61dbb0c-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "6ba6a5cf0841eb874cee7f91f94add70d8c35793383b07781a26c3a42eeea1bc"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-49b0713c8aac3f2ab9ab9fdc13005954b599d1cae08a428ecde1af36cd8d1c9a",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "institutions.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-49b0713c8aac3f2ab9ab9fdc13005954b599d1cae08a428ecde1af36cd8d1c9a-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/institutions.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "72435"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/institutions.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-49b0713c8aac3f2ab9ab9fdc13005954b599d1cae08a428ecde1af36cd8d1c9a-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "18ca6f2d5ddc7200c5f3ff8a707b3697d20b97ded4febc59c4207f18a4fd4a79"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4b4ddeb4b89331526e5a94dc791c84175dcc3d951cf065b7dd444a9d0fd852c2",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "doi-list.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4b4ddeb4b89331526e5a94dc791c84175dcc3d951cf065b7dd444a9d0fd852c2-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/doi-list.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "26443"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/doi-list.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4b4ddeb4b89331526e5a94dc791c84175dcc3d951cf065b7dd444a9d0fd852c2-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "fb65065f906bab3734540e61e25b0974e92398c4602c9d9a41e72bf1d9afdcee"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4d8c02687e3d6d4858c659b0fb912bcda708ca8dccd9ad2c8d3956848a5c00a8",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "iconography-by-chapter.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4d8c02687e3d6d4858c659b0fb912bcda708ca8dccd9ad2c8d3956848a5c00a8-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconography-by-chapter.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "68199"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconography-by-chapter.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4d8c02687e3d6d4858c659b0fb912bcda708ca8dccd9ad2c8d3956848a5c00a8-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "143c14b7b53b260a48fd64be345226f5fb730aac5d53572a656a6be342ea7770"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-52922752c6682f9df39bd7bd14a3517cec929229d1261a216aea433375841faa",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-52922752c6682f9df39bd7bd14a3517cec929229d1261a216aea433375841faa-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "23914439"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-52922752c6682f9df39bd7bd14a3517cec929229d1261a216aea433375841faa-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "adb3338721947b112d53c473bc13ebcb664fb0c17f6a2516a1024cf7e99ede53"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5b749a0bdb847d049b592d8a322453405521b299a1431a5460bb70b75af1686f",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "knowledge-graph.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5b749a0bdb847d049b592d8a322453405521b299a1431a5460bb70b75af1686f-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "459873"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5b749a0bdb847d049b592d8a322453405521b299a1431a5460bb70b75af1686f-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "3345b16ee0bc38b6520cfb2727c7c07b6b245033833386ce7c4d08bf4857a7cc"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5e13c4903a0e4c42c0bb3dfd363386933fb50a386ff3373c98c1279b112eb351",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5e13c4903a0e4c42c0bb3dfd363386933fb50a386ff3373c98c1279b112eb351-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "207037"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-5e13c4903a0e4c42c0bb3dfd363386933fb50a386ff3373c98c1279b112eb351-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "6ba6a5cf0841eb874cee7f91f94add70d8c35793383b07781a26c3a42eeea1bc"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6534034509855ac1bc6198251bf74d5cca65f69a8b551d2fbe476f8f1d5af36d",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6534034509855ac1bc6198251bf74d5cca65f69a8b551d2fbe476f8f1d5af36d-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "75330"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6534034509855ac1bc6198251bf74d5cca65f69a8b551d2fbe476f8f1d5af36d-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "7f0ac27a7be1a6d3ec793cca7ac50ba5a45a917c76d7515d27b647b14963f8d5"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-658f0a4c82996c101badbdb9bbe6d12785aad18cf78e470eae8734def70e3d95",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban_entities.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-658f0a4c82996c101badbdb9bbe6d12785aad18cf78e470eae8734def70e3d95-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban_entities.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "131610"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban_entities.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-658f0a4c82996c101badbdb9bbe6d12785aad18cf78e470eae8734def70e3d95-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "a02a23743b8882dc00740189bc008fee0e3c113327fcd0bdac967e6d301088f0"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6ae87c73de209983f7ae519dcd82cc7eac58efa82a945be8fd0fd75ce88dd8e0",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "series_audit.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6ae87c73de209983f7ae519dcd82cc7eac58efa82a945be8fd0fd75ce88dd8e0-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/series_audit.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "42544"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/series_audit.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6ae87c73de209983f7ae519dcd82cc7eac58efa82a945be8fd0fd75ce88dd8e0-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "a2929956e8d3a249195c345a714156f1afa0a69b24abbabbe36aab258ba040fe"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6cb2af4636fe55457a5ce3b77d9f3c0b49339fbf2ad0f26c19166f344be3003e",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "search_index.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6cb2af4636fe55457a5ce3b77d9f3c0b49339fbf2ad0f26c19166f344be3003e-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/search_index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "12761514"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/search_index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6cb2af4636fe55457a5ce3b77d9f3c0b49339fbf2ad0f26c19166f344be3003e-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "c5d8a2d5fe12e9d029708bac23269ddfb979f90766ef77be6d938651a4a41e93"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6e688e574839b2b4ce227a868cc775b38bf5a7cc9c169b4b22b25d3bc6cb3017",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "topics.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6e688e574839b2b4ce227a868cc775b38bf5a7cc9c169b4b22b25d3bc6cb3017-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/topics.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "2535"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/topics.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6e688e574839b2b4ce227a868cc775b38bf5a7cc9c169b4b22b25d3bc6cb3017-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "83adef077dfe43d24d890bcf569f8fe216c6a7872da7e4f293e60e76de8191aa"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-74d09788209e5bbaab20bd6f4dab5fe07751ec36b386f96facf015d25f0ae3f1",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "predicate_dictionary.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-74d09788209e5bbaab20bd6f4dab5fe07751ec36b386f96facf015d25f0ae3f1-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/predicate_dictionary.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1870"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/predicate_dictionary.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-74d09788209e5bbaab20bd6f4dab5fe07751ec36b386f96facf015d25f0ae3f1-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "36e21c2dbdb3db9bca2c8dfdfbc6759bb041a06623964cbfb315992b833406bb"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8121b6852f27a9380a55cd9a4945af3490ac288ee89cae5d9d2ab22e5ce48884",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8121b6852f27a9380a55cd9a4945af3490ac288ee89cae5d9d2ab22e5ce48884-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "2836361"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8121b6852f27a9380a55cd9a4945af3490ac288ee89cae5d9d2ab22e5ce48884-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "6363126eb3f244f645688fc75352baee8f556d5463034b4c5578f666f8bf5b7c"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-83aa293650b567f02609826757d5fb87a1d30207c873f7d3ee9f172c9adb7436",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "iconographic-index.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-83aa293650b567f02609826757d5fb87a1d30207c873f7d3ee9f172c9adb7436-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconographic-index.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "44749"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/iconographic-index.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-83aa293650b567f02609826757d5fb87a1d30207c873f7d3ee9f172c9adb7436-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "f7fda33888cf98ef9bb195879a787d6989b1ebb367d2f888273bc424b7dd8b58"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-86074aeea523bd3c431dc5ceef3cca33395226a8c352678d84d957d2c38b1974",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "bibliography.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-86074aeea523bd3c431dc5ceef3cca33395226a8c352678d84d957d2c38b1974-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/bibliography.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "124542"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/bibliography.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-86074aeea523bd3c431dc5ceef3cca33395226a8c352678d84d957d2c38b1974-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "84e2357d39d734163b1eb5e970875f9222c4f6e45d016c10da8e5afb8f4016f2"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8b06b2f69895d977339b5b9f381fd19360a6974bad3c8628e22fc2f4bc031781",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-search-index.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8b06b2f69895d977339b5b9f381fd19360a6974bad3c8628e22fc2f4bc031781-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-search-index.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "128380"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-search-index.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8b06b2f69895d977339b5b9f381fd19360a6974bad3c8628e22fc2f4bc031781-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "31dbf01498fb9fd689f8d28b5e0237c0d1b683ccd82dbe1ced83ab2a16d70d1b"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8f39415529f58bbf0202295e9d292e5886606aca7f830ca3030fc8efd466e8c9",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "map-places.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8f39415529f58bbf0202295e9d292e5886606aca7f830ca3030fc8efd466e8c9-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/map-places.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "5590"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/map-places.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8f39415529f58bbf0202295e9d292e5886606aca7f830ca3030fc8efd466e8c9-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "af2af0f45750cc80fd0d21297c171d63a3312d5ee4d1e92b95103842e13722a2"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9082a48f35154ce228dac382ee57267d3244ea13fe6b4f43029dbb3c10211182",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-search-index.ttl"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9082a48f35154ce228dac382ee57267d3244ea13fe6b4f43029dbb3c10211182-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-search-index.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "96921"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-search-index.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9082a48f35154ce228dac382ee57267d3244ea13fe6b4f43029dbb3c10211182-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "91b280864a4c38e99c511a76563dbe8f91731c263c80099875b126db94ae84eb"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9e4563e76439a46231b546da611b9e2aada6ca11a12aaf9b9256ed84e8db29c6",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "research-index.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9e4563e76439a46231b546da611b9e2aada6ca11a12aaf9b9256ed84e8db29c6-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/research-index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1384218"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/research-index.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9e4563e76439a46231b546da611b9e2aada6ca11a12aaf9b9256ed84e8db29c6-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9f6d8f51b637c44f2b20cf0372f657869ef19d0f71da0e1baf459c68c160c56e",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban_relations.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9f6d8f51b637c44f2b20cf0372f657869ef19d0f71da0e1baf459c68c160c56e-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban_relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1153201"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban_relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9f6d8f51b637c44f2b20cf0372f657869ef19d0f71da0e1baf459c68c160c56e-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "332acfeb400392a269cc675033bc2c7fc55d6322cce8573ce4c3adbaeb82f86a"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-a3d902029dff3536c5672fdccf89be351ef44c72e0278c1f14aa189e98790aed",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "entity-graph.jsonld"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-a3d902029dff3536c5672fdccf89be351ef44c72e0278c1f14aa189e98790aed-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "3741655"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-graph.jsonld"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-a3d902029dff3536c5672fdccf89be351ef44c72e0278c1f14aa189e98790aed-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "6cacc5755c69f834ebad08521eb29d0ee315f5b36c3636c30665346040c9af6d"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-af9de42b8786a5caecb0d3687f4cbbb8c6ceee0141f0759de5f6ef4aaa1ce3e2",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-af9de42b8786a5caecb0d3687f4cbbb8c6ceee0141f0759de5f6ef4aaa1ce3e2-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "121250"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-af9de42b8786a5caecb0d3687f4cbbb8c6ceee0141f0759de5f6ef4aaa1ce3e2-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "913e987c0a919db8a70816607e2162f78753068649fa7e29b7618b929d97b113"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b0011bed391018ce95ade8255e44e552abea47c54267b814477ffb67ea72e6",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "personal-name-index.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b0011bed391018ce95ade8255e44e552abea47c54267b814477ffb67ea72e6-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/personal-name-index.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "76782"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/personal-name-index.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b0011bed391018ce95ade8255e44e552abea47c54267b814477ffb67ea72e6-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "039a8d6009dd02d78cb8bc92148e58c565079476b97e3c4a761cf984c2982f7c"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b72738e856fcb9b95b98b55024a1bb870208f2a4bc237019297be76425cac2",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "sources.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b72738e856fcb9b95b98b55024a1bb870208f2a4bc237019297be76425cac2-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/sources.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "26064"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/sources.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b72738e856fcb9b95b98b55024a1bb870208f2a4bc237019297be76425cac2-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "caa408c7d981780286dc7d5e84ef8f93b357afaacea1bf9c972dbd8d28bdfb8b"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2ff8892d24bb23b7336fb599af1343be286c558c2ec0edee9fc15201e2e3882",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "relations.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2ff8892d24bb23b7336fb599af1343be286c558c2ec0edee9fc15201e2e3882-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "742338"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2ff8892d24bb23b7336fb599af1343be286c558c2ec0edee9fc15201e2e3882-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "cbb50f689809c59548206e27a4cb2d23b14e96ddaa93854c85e8dc6979917d9c"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b3dcf65ddd6033f145d025ae8f77c4cd73bedf28f1834b96259433ff69cb4632",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b3dcf65ddd6033f145d025ae8f77c4cd73bedf28f1834b96259433ff69cb4632-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "24381619"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b3dcf65ddd6033f145d025ae8f77c4cd73bedf28f1834b96259433ff69cb4632-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "3ca014e58cee721665b3b02410deed12db65c1e159ea126d15db40b994cb717d"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b8ad81b26374f69cba131a9e6b5502bcf8d83825b61b96227f061076cd991c98",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "doi-list.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b8ad81b26374f69cba131a9e6b5502bcf8d83825b61b96227f061076cd991c98-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/doi-list.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "26443"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/doi-list.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b8ad81b26374f69cba131a9e6b5502bcf8d83825b61b96227f061076cd991c98-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "fb65065f906bab3734540e61e25b0974e92398c4602c9d9a41e72bf1d9afdcee"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b94d311fb9e971429a979604abe88fc603c530d30ec35502a5107fb2147886c8",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "people.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b94d311fb9e971429a979604abe88fc603c530d30ec35502a5107fb2147886c8-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/people.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "356909"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/people.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b94d311fb9e971429a979604abe88fc603c530d30ec35502a5107fb2147886c8-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "5a1087f1b3dff9dc120f3d2b71299191552fcdc7ce6f0562116837343c83f80e"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-baa33e317f8d2fb39517bca23e14788cfde3abfd54429517243b391722b47df1",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "summary.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-baa33e317f8d2fb39517bca23e14788cfde3abfd54429517243b391722b47df1-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/summary.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1065"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/summary.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-baa33e317f8d2fb39517bca23e14788cfde3abfd54429517243b391722b47df1-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "0e04f1017f7d2a389368ac0e815d24a8a1221ec5658a44566eecb090954f6e05"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-c1a424b5aa6fd1278bb17cd7a4b88dcac6a0a3b3c4ed946e17a8c4f6c212a1ee",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "aircraft.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-c1a424b5aa6fd1278bb17cd7a4b88dcac6a0a3b3c4ed946e17a8c4f6c212a1ee-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/aircraft.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "31382"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/aircraft.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-c1a424b5aa6fd1278bb17cd7a4b88dcac6a0a3b3c4ed946e17a8c4f6c212a1ee-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "d891ba07bbc6c5fa7d4343d48bbabd1dd58016565a542c57b967ecbee36d8855"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-cfaf4a0ec582fff9c9655939a2830c96e00d26b27041967b2b2ff4eaf01b6b2a",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "suggested-graph-relations.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-cfaf4a0ec582fff9c9655939a2830c96e00d26b27041967b2b2ff4eaf01b6b2a-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/suggested-graph-relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "2361"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/suggested-graph-relations.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-cfaf4a0ec582fff9c9655939a2830c96e00d26b27041967b2b2ff4eaf01b6b2a-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "4ef8131920a16c2f039eff8ae07c4b87e0d480116082c16ad5b2bbfcd7790215"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d12897045dd9d753ba9cb3567555adab9e55d73b78d3ae82968b40c32c3bda8b",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "awards-source-attested.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d12897045dd9d753ba9cb3567555adab9e55d73b78d3ae82968b40c32c3bda8b-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/awards-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "369269"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/awards-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d12897045dd9d753ba9cb3567555adab9e55d73b78d3ae82968b40c32c3bda8b-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "17efe39a73cb72f305dc4a0f601f12baa2211c0816620980ad075ed1c2ed39d8"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d3fb21c7b5a4b69d5b6cc6b965d50ee6e9859cc0e1704afbbf3f6d675377e511",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "publications.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d3fb21c7b5a4b69d5b6cc6b965d50ee6e9859cc0e1704afbbf3f6d675377e511-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "75330"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d3fb21c7b5a4b69d5b6cc6b965d50ee6e9859cc0e1704afbbf3f6d675377e511-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "7f0ac27a7be1a6d3ec793cca7ac50ba5a45a917c76d7515d27b647b14963f8d5"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d88d516e2ee952472a5396aad32790835cc9c6b1802eb44b8b4960a0df8af017",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "link-register.json"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d88d516e2ee952472a5396aad32790835cc9c6b1802eb44b8b4960a0df8af017-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/link-register.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "1592091"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/research-links/link-register.json"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/application/json"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d88d516e2ee952472a5396aad32790835cc9c6b1802eb44b8b4960a0df8af017-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "4b6c0e1c175ede23798bbcee916170226f913b3684270607c979b515af08c0a0"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e08bea9275b1142654a9d5f21884467f28b3f4980187011872a466774e94857f",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e08bea9275b1142654a9d5f21884467f28b3f4980187011872a466774e94857f-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "2463674"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/urban-knowledge-graph.ttl"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e08bea9275b1142654a9d5f21884467f28b3f4980187011872a466774e94857f-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "e8762d357ad602aae366caecd5a866733daf8bdd3e0a8d60579dba84b7c9796f"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e0bc00005652473bbf77e18cc9f29da06226972e7f1bb668258890ff74db8145",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "heading-boundary-audit.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e0bc00005652473bbf77e18cc9f29da06226972e7f1bb668258890ff74db8145-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/heading-boundary-audit.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "4502"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/heading-boundary-audit.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e0bc00005652473bbf77e18cc9f29da06226972e7f1bb668258890ff74db8145-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "822a456fddaebc1a0451614bac30015260f2f1450625e9f67864615bebcafe15"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-ef123c04734fbf6ced242494ced17e476e6de75156e6890a903757a4eb9c8aa0",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within author rights; third-party full texts, photographs and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "wikidata-items.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-ef123c04734fbf6ced242494ced17e476e6de75156e6890a903757a4eb9c8aa0-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/wikidata-items.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "75759"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/wikidata-items.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-ef123c04734fbf6ced242494ced17e476e6de75156e6890a903757a4eb9c8aa0-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "266016a3c3c16dbe22f356e2273b897a9cefafa438c521a3cf85c52c19ef9e47"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-f44d83ca20e219f5cbb0eb8430e1cf557f9d374cfef1dda089c9110701b80ef0",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Rights in source book remain unchanged; separate digital dataset authorship not established; no explicit dataset licence in local manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "senators-source-attested.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-f44d83ca20e219f5cbb0eb8430e1cf557f9d374cfef1dda089c9110701b80ef0-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/senators-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "11650"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/1901/senators-source-attested.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-f44d83ca20e219f5cbb0eb8430e1cf557f9d374cfef1dda089c9110701b80ef0-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "04ccbfe9f5f380555911b6993e76856e79b3a438dd824ac2a29c440f0998d9f1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-fcf6a73cb2af4b687adf129143ebfc2ede036abd3e99ea11efbc113bef54b357",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Distribution"
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@value": "monastery-chapters.csv"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksum": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-fcf6a73cb2af4b687adf129143ebfc2ede036abd3e99ea11efbc113bef54b357-checksum"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#accessURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/monastery-chapters.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#byteSize": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+          "@value": "726"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#downloadURL": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/monastery-chapters.csv"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#mediaType": [
+        {
+          "@id": "https://www.iana.org/assignments/media-types/text/csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-fcf6a73cb2af4b687adf129143ebfc2ede036abd3e99ea11efbc113bef54b357-checksum",
+      "@type": [
+        "http://spdx.org/rdf/terms#Checksum"
+      ],
+      "http://spdx.org/rdf/terms#algorithm": [
+        {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        }
+      ],
+      "http://spdx.org/rdf/terms#checksumValue": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
+          "@value": "393d1a041525733eed696c98ada82a807858eae6b30cfc611dd2fd0d47829c49"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/entities/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Snapshot status: release_candidate_pending_deployment"
+        },
+        {
+          "@value": "Source-based entity and relation data linking 64 publications, 570 people, 121 institutions, 90 places, 58 historical sources and 62 aircraft through 2287 recorded relations and 24 relation types. Evidence confidence does not imply independent archival verification. Original metadata are licensed under CC BY 4.0 to the extent of the creator’s rights; third-party materials retain their applicable terms. Authority and catalogue additions; existing licence retained."
+        }
+      ],
+      "http://purl.org/dc/terms/issued": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-09-20"
+        }
+      ],
+      "http://purl.org/dc/terms/modified": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-12-08"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/entity-manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Original metadata CC BY 4.0 within creator rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Entity and Relation Data of the Research Corpus — Pilot"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Ентитети и односи истраживачког корпуса — пилот"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-19d5b38797800f6a14a950b2092ddaade2e79bf804c05efa1a5aa779d3c2a54d"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-285b2ad6035b21a418da48c24fccb85fdc069a010c47bd59c583dc1d9c2cd159"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-49b0713c8aac3f2ab9ab9fdc13005954b599d1cae08a428ecde1af36cd8d1c9a"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-a3d902029dff3536c5672fdccf89be351ef44c72e0278c1f14aa189e98790aed"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b72738e856fcb9b95b98b55024a1bb870208f2a4bc237019297be76425cac2"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2ff8892d24bb23b7336fb599af1343be286c558c2ec0edee9fc15201e2e3882"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b94d311fb9e971429a979604abe88fc603c530d30ec35502a5107fb2147886c8"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-c1a424b5aa6fd1278bb17cd7a4b88dcac6a0a3b3c4ed946e17a8c4f6c212a1ee"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/entities/"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.5-rc1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        },
+        {
+          "@value": "Structured indexes derived from the third edition (2024), with print-page and chapter locators; chapter matches are not artwork attributions."
+        }
+      ],
+      "http://purl.org/dc/terms/modified": [
+        {
+          "@type": "http://www.w3.org/2001/XMLSchema#date",
+          "@value": "2026-12-05"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "Authorship of source book does not establish dataset authorship; rights in texts and illustrations unchanged; no explicit dataset licence in manifest or dataset node."
+        }
+      ],
+      "http://purl.org/dc/terms/source": [
+        {
+          "@id": "https://doi.org/10.65627/nmuc_ok_manastiri.2024"
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Iconographic and Name Indexes — Ovčar-Kablar Monasteries"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Иконографски и именски регистри — Манастири Овчарско-кабларске клисуре"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-4d8c02687e3d6d4858c659b0fb912bcda708ca8dccd9ad2c8d3956848a5c00a8"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-83aa293650b567f02609826757d5fb87a1d30207c873f7d3ee9f172c9adb7436"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8f39415529f58bbf0202295e9d292e5886606aca7f830ca3030fc8efd466e8c9"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b2b0011bed391018ce95ade8255e44e552abea47c54267b814477ffb67ea72e6"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-cfaf4a0ec582fff9c9655939a2830c96e00d26b27041967b2b2ff4eaf01b6b2a"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-fcf6a73cb2af4b687adf129143ebfc2ede036abd3e99ea11efbc113bef54b357"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/heritage/ovcar-kablar-2024/"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0-rc1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/urban/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "An evolving bibliography and thematic classification for the historiography of socialist cities, with provenance and verification metadata. Formal SHACL validation is deferred. CC BY 4.0 applies only to original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain applicable."
+        },
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/manifest.json"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original bibliographic processing, thematic classification and data structure within author rights; third-party terms remain."
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Historiography of Socialist Cities"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Историографија социјалистичких градова"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1b75d44c36d7b4c73976afe8193030cb43311a8684b173217ee089f8e7e6ee52"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-658f0a4c82996c101badbdb9bbe6d12785aad18cf78e470eae8734def70e3d95"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-74d09788209e5bbaab20bd6f4dab5fe07751ec36b386f96facf015d25f0ae3f1"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8121b6852f27a9380a55cd9a4945af3490ac288ee89cae5d9d2ab22e5ce48884"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-86074aeea523bd3c431dc5ceef3cca33395226a8c352678d84d957d2c38b1974"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-8b06b2f69895d977339b5b9f381fd19360a6974bad3c8628e22fc2f4bc031781"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9082a48f35154ce228dac382ee57267d3244ea13fe6b4f43029dbb3c10211182"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9f6d8f51b637c44f2b20cf0372f657869ef19d0f71da0e1baf459c68c160c56e"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-e08bea9275b1142654a9d5f21884467f28b3f4980187011872a466774e94857f"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "1.0-rc1"
+        }
+      ]
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset",
+      "@type": [
+        "http://www.w3.org/ns/dcat#Dataset"
+      ],
+      "http://purl.org/dc/terms/description": [
+        {
+          "@value": "Expanded urban bibliography and published sources; version 2.0-rc4-supp1; 5157 active records; 96 separate serial descriptions; metadata, not observed statistics. Shapes provided as documentation; formal SHACL validation deferred."
+        },
+        {
+          "@value": "Snapshot status: reference_snapshot"
+        }
+      ],
+      "http://purl.org/dc/terms/references": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/manifest.json"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/shapes.ttl"
+        }
+      ],
+      "http://purl.org/dc/terms/rights": [
+        {
+          "@value": "CC BY 4.0 for original processing within author rights; third-party terms remain; full texts, photos and illustrations excluded."
+        }
+      ],
+      "http://purl.org/dc/terms/source": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/#dataset"
+        }
+      ],
+      "http://purl.org/dc/terms/title": [
+        {
+          "@language": "en",
+          "@value": "Historiography of Socialist Cities — expanded edition (KG-URBAN-002)"
+        },
+        {
+          "@language": "sr-Cyrl",
+          "@value": "Историографија социјалистичких градова — проширено издање (KG-URBAN-002)"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#distribution": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-1a22f49e43e9b410217a0d89fb97885ee242cf1f5a7c8640fe78bb4f05445eac"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-2dcbddf0a4854b611e448da0afe5b5acb2f6bd0cc9fb83b2657a04701cbcc938"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-52922752c6682f9df39bd7bd14a3517cec929229d1261a216aea433375841faa"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6ae87c73de209983f7ae519dcd82cc7eac58efa82a945be8fd0fd75ce88dd8e0"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6cb2af4636fe55457a5ce3b77d9f3c0b49339fbf2ad0f26c19166f344be3003e"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-6e688e574839b2b4ce227a868cc775b38bf5a7cc9c169b4b22b25d3bc6cb3017"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/catalog/#distribution-b3dcf65ddd6033f145d025ae8f77c4cd73bedf28f1834b96259433ff69cb4632"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#landingPage": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/urban/v2/"
+        }
+      ],
+      "http://www.w3.org/ns/dcat#version": [
+        {
+          "@value": "2.0-rc4-supp1"
+        }
+      ]
+    }
+  ]
+}
