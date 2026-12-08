@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "additional_candidate_bibliography_records_global": 414,
+    "additional_candidate_pairs": 6702,
+    "additional_candidate_source_records_global": 2428,
+    "assignments": {
+      "legacy_primary_topics": 343,
+      "other_candidate_topics": 8280,
+      "title_supported_topics": 46
+    },
+    "bridges": 35,
+    "cluster_pairs": 14,
+    "cluster_topic_witnesses": 23,
+    "clusters": 6,
+    "concepts_mapped": 30,
+    "default_bibliography_records": 232,
+    "default_concept_record_pairs": 494,
+    "default_source_records": 0,
+    "doi_cross_references": 1,
+    "formal_shacl": "deferred",
+    "mapped_topics": 14,
+    "production_mutated": false,
+    "rdf_triples": 39892,
+    "stage": "KRI-010/C2",
+    "tests": {
+      "active_ids_unique": true,
+      "csv_projection_exact": true,
+      "exact_additional_candidates": true,
+      "exact_default_pairs": true,
+      "no_equivalence": true,
+      "source_rdf_endpoints_exist": true,
+      "unique_doi_cross_reference": true,
+      "v1_lineage_preserved": true
+    },
+    "topics": 26,
+    "unclassified_records": 138,
+    "unique_candidate_only_records_global": 2842,
+    "unique_default_records": 232,
+    "urban_version": "2.0-rc4-supp1",
+    "v1_records": 343,
+    "v1_v2_overlap": 343,
+    "v2_bibliography": 929,
+    "v2_records": 5157,
+    "v2_sources": 4228,
+    "version": "1.0-rc1"
+  },
+  "files": [
+    {
+      "bytes": 2980,
+      "path": "README.md",
+      "sha256": "371fc92a1c2fe1b12c925161fcda05919dc4ff5b04e79481f06943403453d4ae"
+    },
+    {
+      "bytes": 1268,
+      "path": "summary.json",
+      "sha256": "94f896373ff0cdb8d2c64f016d0140d463a88f8d653735e16afe030c5b2d077a"
+    },
+    {
+      "bytes": 47938,
+      "path": "urban-bridge-register.json",
+      "sha256": "bccd9a504df0490a79a90dddf723b72d00c7580e435ca2d67db1ec6fb4f6ab60"
+    },
+    {
+      "bytes": 5503998,
+      "path": "urban-research-index.json",
+      "sha256": "5498ac5cf303b284b02c3f869a4955d50bd2cb711894d49dca7f3213ec6ff07f"
+    },
+    {
+      "bytes": 3443087,
+      "path": "urban-research-links.jsonld",
+      "sha256": "cfd5f36621bc894125ba1dfa98f21d06649841a802ed633cb0729a23b78a089c"
+    }
+  ],
+  "inputs": {
+    "data/publications.csv": "7f0ac27a7be1a6d3ec793cca7ac50ba5a45a917c76d7515d27b647b14963f8d5",
+    "data/research-links/research-index.json": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251",
+    "data/urban/bibliography.csv": "84e2357d39d734163b1eb5e970875f9222c4f6e45d016c10da8e5afb8f4016f2",
+    "data/urban/theme_vocabulary.csv": "a4cef51302d7df50982adc732a081b8b0bf982e618cb09cf7d7bd92f75507ef7",
+    "data/urban/v2/bibliography.csv": "86b5109c1410a3beb02730f381530196fc00bc488416678f7ba329173e17b15a",
+    "data/urban/v2/search_index.json": "c5d8a2d5fe12e9d029708bac23269ddfb979f90766ef77be6d938651a4a41e93",
+    "data/urban/v2/sources.csv": "e40aecc5fea84e442c2b08d388e790c357eb0bcf132feb2108f1178b0584eaa7",
+    "data/urban/v2/topics.json": "83adef077dfe43d24d890bcf569f8fe216c6a7872da7e4f293e60e76de8191aa",
+    "data/urban/v2/urban-knowledge-graph.jsonld": "adb3338721947b112d53c473bc13ebcb664fb0c17f6a2516a1024cf7e99ede53"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "release_status": "release_candidate_pending_deployment",
+  "rights": "CC BY 4.0 applies only to original processing, classification, derived links and data structure to the extent of the creator’s rights. Underlying source records and third-party content retain their applicable terms; full texts, photographs and illustrations are excluded.",
+  "version": "1.0-rc1"
+}

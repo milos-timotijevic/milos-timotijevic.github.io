@@ -1,0 +1,734 @@
+{
+  "bridges": [
+    {
+      "concept": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-urban-planning",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-urban-planning",
+        "data/urban/theme_vocabulary.csv: T05"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-5a7164f3d106959ad96a",
+      "rationale_sr": "Планирање града у оквиру урбанизма и просторног планирања.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T05",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T05"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-military-industry",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-military-industry",
+        "data/urban/theme_vocabulary.csv: T08"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-9315e8e92fc77ffd6837",
+      "rationale_sr": "Војна индустрија као посебна грана индустријализације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T08",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T08"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-private-life",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-private-life",
+        "data/urban/theme_vocabulary.csv: T14"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-492809f000b53c84e898",
+      "rationale_sr": "Приватни живот у оквиру истраживања свакодневице; не сви записи.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T14",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T14"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-social-change",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-social-change",
+        "data/urban/theme_vocabulary.csv: T13"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-76ce3ed01093e29e55a4",
+      "rationale_sr": "Друштвене промене као питање урбане социологије; шири тематски улаз.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T13",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T13"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-local-elites",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#concept-local-elites",
+        "data/urban/theme_vocabulary.csv: T12"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-4b81aca32eb525063140",
+      "rationale_sr": "Локалне елите у контексту локалне власти; не идентичан појам.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T12",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T12"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
+        "data/urban/theme_vocabulary.csv: T19"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-cf7e03672dae8d335734",
+      "rationale_sr": "Локална модерност у компаративном истраживању урбане модернизације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T19",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T19"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
+        "data/urban/theme_vocabulary.csv: T03"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-55690e1f33c5bf968c9b",
+      "rationale_sr": "Локалне историје као контекст, не синоним модерности.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T03",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T03"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-socialist-modernization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-socialist-modernization",
+        "data/urban/theme_vocabulary.csv: T19"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-151c19979ece259027c8",
+      "rationale_sr": "Компаративне студије модернизације; тематски и хронолошки обухват треба проверити.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T19",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T19"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-socialist-modernization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-socialist-modernization",
+        "data/urban/theme_vocabulary.csv: T06"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-458304f2f555a05a8ef6",
+      "rationale_sr": "Индустријализација као једна димензија социјалистичке модернизације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T06",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T06"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+        "data/urban/theme_vocabulary.csv: T04"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-659182abacf1b48e7a1a",
+      "rationale_sr": "Промене урбане мреже и регионалног развоја као један аспект трансформације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T04",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T04"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+        "data/urban/theme_vocabulary.csv: T05"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-93fe0c7761b8b56b1512",
+      "rationale_sr": "Просторно планирање као један аспект урбане трансформације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T05",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T05"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-urban-transformation",
+        "data/urban/theme_vocabulary.csv: T20"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-2d421919163cfe21f25b",
+      "rationale_sr": "Плански изграђена насеља као посебан случај урбане трансформације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T20",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T20"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-industrialization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-industrialization",
+        "data/urban/theme_vocabulary.csv: T06"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-3fbc0df5a37cadee776d",
+      "rationale_sr": "Индустријализација је изричити део назива области.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T06",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T06"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-industrialization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-industrialization",
+        "data/urban/theme_vocabulary.csv: T07"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-9db8bedd99899f938462",
+      "rationale_sr": "Предузећа и радништво као друштвена и институционална страна индустријализације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T07",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T07"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-everyday-life",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-everyday-life",
+        "data/urban/theme_vocabulary.csv: T14"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-311049e88589d0c2ef4d",
+      "rationale_sr": "Свакодневни живот је изричити део назива области.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T14",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T14"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-political-power",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-political-power",
+        "data/urban/theme_vocabulary.csv: T12"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-eae030e4fc099b0f8c28",
+      "rationale_sr": "Локална политичка моћ у контексту локалне власти и самоуправљања.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T12",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T12"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-9abc4f2767291c99a0df",
+      "rationale_sr": "Јавни простор је изричити део назива области.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-sport-urban-identity",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-sport-urban-identity",
+        "data/urban/theme_vocabulary.csv: T17"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-da9e63d3faa1ae8a16de",
+      "rationale_sr": "Спорт и локални идентитети као тематски улаз.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T17",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T17"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-identity",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-identity",
+        "data/urban/theme_vocabulary.csv: T17"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-5a0a5ea6fdbbf082bad1",
+      "rationale_sr": "Спорт и доколица као могући облици локалне идентификације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T17",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T17"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-2101d6f5fd900f88245b",
+      "rationale_sr": "Култура сећања и симболички простор као сродно истраживачко поље.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-8618b28619bfa8fb7d73",
+      "rationale_sr": "Култура сећања као истраживачки контекст колективног памћења.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-2fbbdac0f6db7d9c9c33",
+      "rationale_sr": "Индустријско наслеђе као подручје културног наслеђа.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-381de56fd8eb82880b0a",
+      "rationale_sr": "Музеји као део културних установа; не сви записи.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-1e3fa566a707887a20bb",
+      "rationale_sr": "Јавни простор као контекст музејског и јавног рада.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-58f9a70134120a4cb293",
+      "rationale_sr": "Меморијализација у контексту културе сећања.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-sporting-heritage",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-sporting-heritage",
+        "data/urban/theme_vocabulary.csv: T17"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-45c33c23b229f5c819b2",
+      "rationale_sr": "Историја спорта као контекст спортског наслеђа.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T17",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T17"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-c560615e90762a7ae0a5",
+      "rationale_sr": "Култура сећања као тематска област за истраживање памћења.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-a2f58f59ff53dc29d5a4",
+      "rationale_sr": "Јавни простор као место културне репрезентације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-local-identity",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-local-identity",
+        "data/urban/theme_vocabulary.csv: T17"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-1b0c35e7d3c6de506dc9",
+      "rationale_sr": "Локални идентитети у оквиру спорта и доколице.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T17",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T17"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-1c1d0a0f41725dd17568",
+      "rationale_sr": "Именовање као пракса обликовања симболичког простора.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-1aa4b11387814f087523",
+      "rationale_sr": "Меморијализација као пракса културе сећања.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-abf1f111d5e6dd50c882",
+      "rationale_sr": "Политичка употреба јавног простора као уже питање.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space",
+        "data/urban/theme_vocabulary.csv: T16"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-a02d0d854e44c05b1d63",
+      "rationale_sr": "Сакрални простор у односу на културне установе и јавни простор; посредна веза.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T16",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T16"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts",
+        "data/urban/theme_vocabulary.csv: T22"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-dff5fed5c9ab8003aca2",
+      "rationale_sr": "Спорне прошлости као истраживачко питање културе сећања.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T22",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T22"
+    },
+    {
+      "concept": "https://milos-timotijevic.github.io/books/nadezda-petrovic-life-art-service-nation.html#concept-womens-emancipation",
+      "evidence": [
+        "data/research-links/research-index.json: https://milos-timotijevic.github.io/books/nadezda-petrovic-life-art-service-nation.html#concept-womens-emancipation",
+        "data/urban/theme_vocabulary.csv: T14"
+      ],
+      "id": "https://milos-timotijevic.github.io/data/research-links/urban/#bridge-28bc1bfe0a3ae9801af2",
+      "rationale_sr": "Род и свакодневица као шири тематски оквир, не истоветност еманципације.",
+      "status": "curated_retrieval_route_pending_author_review",
+      "topic": "T14",
+      "topicIri": "https://milos-timotijevic.github.io/data/urban/#topic-T14"
+    }
+  ],
+  "clusterTopicWitnesses": [
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-identity",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-sport-urban-identity"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-sporting-heritage"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T17"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-identity",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-sport-urban-identity"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-local-identity"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T17"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-sporting-heritage"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-local-identity"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T17"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-museum-institution",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-collective-memory",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-cultural-heritage",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/cultural-heritage-museums-public-history.html#concept-memorialization"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/culture-nationalism-symbolic-representation.html#concept-collective-memory"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-political-public-space"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/religious-life-social-practices.html#concept-urban-sacred-space"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T16"
+    },
+    {
+      "left": "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#research-cluster",
+      "leftConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-memorialization",
+        "https://milos-timotijevic.github.io/knowledge-graph/research/political-rituals-symbolic-politics.html#concept-politics-of-naming"
+      ],
+      "right": "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#research-cluster",
+      "rightConcepts": [
+        "https://milos-timotijevic.github.io/knowledge-graph/research/war-propaganda-memory.html#concept-memory-contested-pasts"
+      ],
+      "status": "shared_retrieval_route_not_evidence",
+      "topic": "T22"
+    }
+  ],
+  "doiCrossReferences": [
+    {
+      "doi": "10.65627/nmuc_balkan_city.2012",
+      "evidence": [
+        "data/publications.csv: book-2012-balkan-city; doi_work_or_edition",
+        "data/urban/bibliography.csv: V05-007; DOI",
+        "data/urban/v2/bibliography.csv: V05-007; citation"
+      ],
+      "publication": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city",
+      "recordId": "V05-007",
+      "status": "exact_doi_cross_reference_not_identity",
+      "urbanRecord": "https://milos-timotijevic.github.io/data/urban/#record-V05-007"
+    }
+  ]
+}
