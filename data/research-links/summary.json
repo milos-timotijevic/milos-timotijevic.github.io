@@ -1,0 +1,41 @@
+{
+  "by_kind": {
+    "bibliographicLookup": 31,
+    "classifiedInCluster": 157,
+    "documentedStatement": 2287,
+    "memberOfTermSet": 121,
+    "topicResource": 257
+  },
+  "cluster_pair_witnesses": 40,
+  "cluster_pairs": 16,
+  "clusters": 7,
+  "concept_publication_pairs": 122,
+  "concept_publication_statement_paths": 6006,
+  "concepts": 149,
+  "concepts_with_bibliography": 71,
+  "concepts_with_resources": 89,
+  "concepts_with_statements": 70,
+  "formal_shacl": "deferred",
+  "held": 5,
+  "held_reasons": {
+    "multiple bibliographic records share landing page; no edition-level inference": 5
+  },
+  "label_groups": 21,
+  "links": 2853,
+  "production_mutated": false,
+  "publication_records": 118,
+  "rdf_triples": 20119,
+  "stage": "KRI-010/C1",
+  "statements": 2287,
+  "term_sets": 8,
+  "tests": {
+    "evidence_nonempty": true,
+    "exact_concept_publication_pairs": true,
+    "exact_statement_paths": true,
+    "no_equivalence": true,
+    "statement_index_coverage": true,
+    "unique_link_ids": true
+  },
+  "topic_resources": 97,
+  "version": "1.0-rc1"
+}
