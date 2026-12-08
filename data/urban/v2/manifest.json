@@ -1,20 +1,20 @@
 {
   "id": "KG-URBAN-002",
-  "version": "2.0-rc4",
-  "base_version": "2.0-rc4-E1-candidate",
+  "version": "2.0-rc4-supp1",
+  "base_version": "2.0-rc4",
   "status": "approved_for_website_publication",
   "counts": {
     "archive_records": 5852,
     "archive_cobiss_ids": 4878,
-    "bibliography": 819,
-    "sources": 4224,
-    "records": 5043,
+    "bibliography": 929,
+    "sources": 4228,
+    "records": 5157,
     "topics": 26,
     "new_source_records": 3779,
     "separate_series_records": 96,
     "base_triples": 107816,
     "delta_triples": 227784,
-    "rdf_triples": 335707,
+    "rdf_triples": 340968,
     "revision_records": 288,
     "changed_citations": 287,
     "provisional_revisions": 31,
@@ -35,15 +35,16 @@
     "verification": {
       "V5": 481,
       "V4": 225,
-      "V2": 4233,
-      "V3": 71,
-      "V1": 33
+      "V2": 4308,
+      "V3": 108,
+      "V1": 35
     },
     "source_verification": {
       "V5": 116,
-      "V2": 4061,
-      "V3": 3,
-      "V4": 44
+      "V2": 4062,
+      "V3": 5,
+      "V4": 44,
+      "V1": 1
     },
     "publisher_corrections_archive": 923,
     "publisher_corrections_active": 736,
@@ -60,7 +61,8 @@
     "prior_imprint_restorations": 21,
     "prior_imprint_citation_changes": 12,
     "prior_imprint_restored_publishers": 1,
-    "prior_E2_triples_preserved": 335323
+    "prior_E2_triples_preserved": 335323,
+    "statistical_publications": 4107
   },
   "formal_shacl": "deferred_with_author_approval",
   "dataverse_release": false,
@@ -68,28 +70,28 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5344,
-      "sha256": "f1801d9f233b6c85492fac64b61bde653f7fb75e49f65fee35bbfc51ca6f8cb5"
+      "bytes": 7558,
+      "sha256": "8c0e272c351540463d7c3bf7ad48c38caf0a49bd443cee653537c10d024a48b4"
     },
     {
       "path": "bibliography.csv",
-      "bytes": 343188,
-      "sha256": "370f8e9841f0124ba4bbafe6df2bc35611596b5b2f16bdd5b46bc21628ffdc2a"
+      "bytes": 396132,
+      "sha256": "86b5109c1410a3beb02730f381530196fc00bc488416678f7ba329173e17b15a"
     },
     {
       "path": "index.html",
-      "bytes": 24736,
-      "sha256": "e529221526f940bbf04f511f206e3fd130607f07f821ff139bd033efec32766e"
+      "bytes": 25172,
+      "sha256": "7312c6142afc267e3a1530276e1e78fd0af32f482b6f2d32a39337fd5f9cfbba"
     },
     {
       "path": "search.js",
-      "bytes": 14074,
-      "sha256": "1f03eeb4c4927cff259f19d7a8cc3f78409ddd0756437702a53f2afc574fcb51"
+      "bytes": 14532,
+      "sha256": "6ae80db49e1238d28b1c03bb070069d4d4ccad6ccddff1098df209a0a8a6c4d4"
     },
     {
       "path": "search_index.json",
-      "bytes": 12491081,
-      "sha256": "0630a9ff0724cd498e436a490142dbd117beb42f8288c501dd893cec26d06b14"
+      "bytes": 12761514,
+      "sha256": "c5d8a2d5fe12e9d029708bac23269ddfb979f90766ef77be6d938651a4a41e93"
     },
     {
       "path": "series_audit.csv",
@@ -103,8 +105,8 @@
     },
     {
       "path": "sources.csv",
-      "bytes": 1603800,
-      "sha256": "cf4aa32401b4881635e7d8168523da1af0e3fee751d1dea756283010f3d45499"
+      "bytes": 1606320,
+      "sha256": "e40aecc5fea84e442c2b08d388e790c357eb0bcf132feb2108f1178b0584eaa7"
     },
     {
       "path": "style.css",
@@ -118,18 +120,18 @@
     },
     {
       "path": "urban-knowledge-graph.jsonld",
-      "bytes": 23504155,
-      "sha256": "45d4c0e481b2de38d9a538cf81e17e15d3d19dce458b06bd891514099b347605"
+      "bytes": 23914439,
+      "sha256": "adb3338721947b112d53c473bc13ebcb664fb0c17f6a2516a1024cf7e99ede53"
     },
     {
       "path": "urban-knowledge-graph.ttl",
-      "bytes": 23967029,
-      "sha256": "ef2680fe407a7ab3ac061ba67e0bbb77f65cec618706294162a6882e5fc0220a"
+      "bytes": 24381619,
+      "sha256": "3ca014e58cee721665b3b02410deed12db65c1e159ea126d15db40b994cb717d"
     }
   ],
   "validation_shapes_revision": "G_corrected_publication_place_constraint",
   "license_policy": "CC_BY_4_0_original_processing_only_existing_policy_unchanged",
-  "release_source_revision": "KG-URBAN-STAT-002/G (rc4 E.2/G)",
+  "release_source_revision": "KG-URBAN-002/D-BIB-SUPP (F.3)",
   "formal_shacl_performed": false,
   "correction": {
     "id": "RC4-CORR-001",
@@ -151,5 +153,35 @@
     "added_triples": 181,
     "historical_phase_G_counters_unchanged": true,
     "formal_shacl_performed": false
+  },
+  "supplement": {
+    "id": "D-BIB-SUPP",
+    "date": "2026-12-08",
+    "base_commit": "268571b572b0c8ca430048abefb7b02d22bd5f8d",
+    "base_version": "2.0-rc4",
+    "base_active_records": 5043,
+    "base_rdf_triples": 335707,
+    "new_bibliography": 110,
+    "new_sources": 4,
+    "new_statistical_publications": 1,
+    "candidate_grade_counts": {
+      "V3": 37,
+      "V2": 75,
+      "V1": 2
+    },
+    "conditional_excluded": 130,
+    "reserve_excluded": 88,
+    "added_rdf_triples": 5261,
+    "historical_G_counters_unchanged": true,
+    "formal_shacl_performed": false,
+    "source_sha256": "78075238c5c0f050bcff0026afc049db073e255c2f46e824d907ce624277731d",
+    "bibliographic_verification": "inherited F.3; no new independent verification",
+    "candidate_public_id_mapping": "search_index.json: candidate_id, source_candidate_ids; RDF provenance entities",
+    "deployment_gate": "author approval required before uploading",
+    "baseline_active_catalogue_ids": 4068,
+    "current_active_catalogue_ids": 4069,
+    "new_active_catalogue_ids": 1,
+    "rdf_set_digest_sha256": "657b6316be90239d68a29cb7979183072c1e4bd3e5359bd752bdca057d25bb64",
+    "rdf_set_digest_method": "SHA-256 of concatenated sorted SHA-256 digests of UTF-8 RDF triples serialized as space-separated rdflib term n3() strings; no blank nodes"
   }
 }
