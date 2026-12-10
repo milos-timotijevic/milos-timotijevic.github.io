@@ -3935,11 +3935,15 @@
     },
     {
       "alternateName": "Локална модерност",
-      "bibliography": [],
+      "bibliography": [
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city"
+      ],
       "id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
       "name": "Local Modernity",
-      "resources": [],
-      "statementPathCount": 0,
+      "resources": [
+        "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#work"
+      ],
+      "statementPathCount": 39,
       "termSets": [
         "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#conceptual-network"
       ]

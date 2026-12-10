@@ -57592,6 +57592,29 @@
       }
     },
     {
+      "@id": "https://milos-timotijevic.github.io/data/research-links/#link-00ba7e7285ef39a49ad854f4",
+      "@type": "rl:DiscoveryLink",
+      "rl:evidence": [
+        "books/modernizacija-balkanskog-grada.html: about"
+      ],
+      "rl:object": {
+        "@id": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#work"
+      },
+      "rl:predicate": {
+        "@id": "https://milos-timotijevic.github.io/data/research-links/vocab#topicResource"
+      },
+      "rl:status": "existing_topic_metadata",
+      "rl:subject": {
+        "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/knowledge-graph/research/cacak-local-modernity-case-study.html#concept-local-modernity",
+      "rl:topicResource": {
+        "@id": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#work"
+      }
+    },
+    {
       "@id": "https://milos-timotijevic.github.io/data/research-links/#link-c0bcacea9b1f5943889a81a8",
       "@type": "rl:DiscoveryLink",
       "rl:evidence": [

@@ -6,27 +6,27 @@
       "classifiedInCluster": 157,
       "documentedStatement": 2287,
       "memberOfTermSet": 121,
-      "topicResource": 257
+      "topicResource": 258
     },
     "cluster_pair_witnesses": 40,
     "cluster_pairs": 16,
     "clusters": 7,
-    "concept_publication_pairs": 122,
-    "concept_publication_statement_paths": 6006,
+    "concept_publication_pairs": 123,
+    "concept_publication_statement_paths": 6045,
     "concepts": 149,
-    "concepts_with_bibliography": 71,
-    "concepts_with_resources": 89,
-    "concepts_with_statements": 70,
+    "concepts_with_bibliography": 72,
+    "concepts_with_resources": 90,
+    "concepts_with_statements": 71,
     "formal_shacl": "deferred",
     "held": 5,
     "held_reasons": {
       "multiple bibliographic records share landing page; no edition-level inference": 5
     },
     "label_groups": 21,
-    "links": 2853,
+    "links": 2854,
     "production_mutated": false,
     "publication_records": 118,
-    "rdf_triples": 20119,
+    "rdf_triples": 20126,
     "stage": "KRI-010/C1",
     "statements": 2287,
     "term_sets": 8,
@@ -48,24 +48,24 @@
       "sha256": "b297d04c418c0d6d6b6444ad82684d046e5342cf30b0a06b5c760bb2a3b429d7"
     },
     {
-      "bytes": 1592091,
+      "bytes": 1592597,
       "path": "link-register.json",
-      "sha256": "4b6c0e1c175ede23798bbcee916170226f913b3684270607c979b515af08c0a0"
+      "sha256": "b73ba34239ba3043441e09bbfc0550be6002ae57d5df27d45b54df7c956e4ce2"
     },
     {
-      "bytes": 1384218,
+      "bytes": 1384419,
       "path": "research-index.json",
-      "sha256": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251"
+      "sha256": "9fb476102b952c4dfb044cfb4bd27b00c17be2d2004c9caa66d8eae041901f49"
     },
     {
-      "bytes": 2990198,
+      "bytes": 2991200,
       "path": "research-links.jsonld",
-      "sha256": "a5063bad6fd18ccb6caeef25162d106262cbec5ad1eaa064baf3d29b43205203"
+      "sha256": "b103112b67cf49f5d8bec3949a299e01802aa590ad172f7821e0b9d9832cceca"
     },
     {
       "bytes": 1065,
       "path": "summary.json",
-      "sha256": "0e04f1017f7d2a389368ac0e815d24a8a1221ec5658a44566eecb090954f6e05"
+      "sha256": "5bca2abd1dcf40575b9b3f13e67312754b03f1c128f016a38e3b0d2fb75bb97d"
     }
   ],
   "inputs": {
@@ -135,7 +135,7 @@
     "books/manastiri-ovcarsko-kablarske-klisure.html": "30137f0a8eea6cc8257f44833cc9762b554fa0936b82909b4938f99276c90225",
     "books/misija-halyard.html": "e7e672efc71068cfe0fee740263ca2eec2fa171122a97108f927b02895764ddc",
     "books/mitovi-novije-srpske-istorije.html": "3a2f34e38880853a1727aafe4a42cbc61ebff0f0d5796731c8f6880872f2c98f",
-    "books/modernizacija-balkanskog-grada.html": "f5cd2241862823c0b16cfef9dd8c8b3feb169e258656f4ad977699355903f14f",
+    "books/modernizacija-balkanskog-grada.html": "7683d0b510badd2f0c7dbff1e71eaa928b75324c2d986f91fcb0401570b6608e",
     "books/nadezda-petrovic-life-art-service-nation.html": "dacbb5e6acf6693d4e9c59e9f3e348868f719050adca52289c34d00896aae428",
     "books/ravna-gora.html": "663a465997cabb066d83f44110a3b8f3ecce14390690311b8a1b547ed11ebdcc",
     "books/sokoli-cacka.html": "2798c3a2e87d87d22e2c8a548624751be737316e2705b99ed6c703e969db589b",
