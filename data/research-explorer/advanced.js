@@ -13,8 +13,8 @@ function create(r,u,c,e){
  const periodMap=new Map(Object.entries(u.records).map(([id,x])=>[id,x.numeric_title_periods.map(s=>{const m=String(s).match(/^(\d{4})\s*[–—-]\s*(\d{4})$/);return m&&+m[1]<=+m[2]?[+m[1],+m[2],s]:null;}).filter(Boolean)]));
  const yearMap=new Map(Object.entries(pubs).filter(([id,p])=>/^\d{4}$/.test(String(p.year))).map(([id,p])=>[id,+p.year]));
  const index={};for(const [id,s] of Object.entries(stmts))for(const key of [s.subject_id,s.object_id]){if(!index[key])index[key]=new Set();index[key].add(id);}
- function pivot(id){const found=byId.get(id);if(!found)return null;const selected=new Set([id]);let pids=new Set(),sids=new Set();const addPub=p=>{if(p&&pubs[p])pids.add(p);};
-  if(found.kind==='concept'){const x=concepts.get(id);for(const p of x.bibliography)addPub(p);for(const k of x.resources)selected.add(k);for(const row of core.search({concept:id}))selected.add(row.id);}
+ function pivot(id,candidates=false){const found=byId.get(id);if(!found)return null;const selected=new Set([id]);let pids=new Set(),sids=new Set();const addPub=p=>{if(p&&pubs[p])pids.add(p);};
+  if(found.kind==='concept'){const x=concepts.get(id);for(const p of x.bibliography)addPub(p);for(const k of x.resources)selected.add(k);for(const row of core.search({concept:id,candidates}))selected.add(row.id);}
   else if(found.kind==='publication'){addPub(id);for(const x of r.concepts)if(x.bibliography.includes(id))selected.add(x.id);}
   else if(found.kind==='entity'){for(const s of index[id]||[])sids.add(s);}
   else if(found.kind==='statement'){sids.add(id);}
@@ -26,14 +26,15 @@ function create(r,u,c,e){
   for(const p of pids)selected.add(p);
   return {id,title:found.title,kind:found.kind,ids:selected};
  }
- function search(o={}){const {placeExact,fromYear,toYear,timeMode,pivotId,...rest}=o;const p=pivotId?pivot(pivotId):null;if(pivotId&&!p)return [];
+ function search(o={}){const {placeExact,fromYear,toYear,timeMode,pivotId,...rest}=o;const p=pivotId?pivot(pivotId,!!rest.candidates):null;if(pivotId&&!p)return [];
   const lo=fromYear===''||fromYear==null?-Infinity:Number(fromYear),hi=toYear===''||toYear==null?Infinity:Number(toYear);if(Number.isNaN(lo)||Number.isNaN(hi)||lo>hi)return [];
   const bounded=Number.isFinite(lo)||Number.isFinite(hi);if(timeMode&&!['publication','titlePeriod'].includes(timeMode))return [];
   // Place search only uses documented place label fields, never dates or free text.
   const place=norm(rest.place);delete rest.place;
-  return core.search(rest).filter(x=>{if(p&&!p.ids.has(x.id))return false;if(place||placeExact){const rec=u.records[x.id];if(!rec)return false;const labels=placeLabels(rec).map(norm);if(place&&!labels.some(k=>k.includes(place)))return false;if(placeExact&&!labels.includes(norm(placeExact)))return false;}
+  const urbanPivot=p?.kind==='concept'?new Map(core.search({...rest,concept:p.id}).filter(x=>x.kind==='urbanBib'||x.kind==='urbanSource').map(x=>[x.id,x.status])):null;
+  return core.search(rest).filter(x=>{if(p&&!p.ids.has(x.id))return false;if(urbanPivot&&(x.kind==='urbanBib'||x.kind==='urbanSource')&&!urbanPivot.has(x.id))return false;if(place||placeExact){const rec=u.records[x.id];if(!rec)return false;const labels=placeLabels(rec).map(norm);if(place&&!labels.some(k=>k.includes(place)))return false;if(placeExact&&!labels.includes(norm(placeExact)))return false;}
    if(bounded){if(timeMode==='publication'){const y=yearMap.get(x.id);if(y===undefined||y<lo||y>hi)return false;}else if(timeMode==='titlePeriod'){if(!periodMap.get(x.id)?.some(([a,b])=>a<=hi&&b>=lo))return false;}else return false;}return true;
-  }).map(x=>({...x,publicationYear:yearMap.get(x.id)??'',titlePeriods:(periodMap.get(x.id)||[]).map(a=>a[2]).join(' | ')}));
+  }).map(x=>({...x,status:x.status.includes("кандидат")?x.status:(urbanPivot?.get(x.id)||x.status),publicationYear:yearMap.get(x.id)??'',titlePeriods:(periodMap.get(x.id)||[]).map(a=>a[2]).join(' | ')}));
  }
  function compare(a,b,o={}){if(!a||!b||norm(a)===norm(b)||!placeMap.has(norm(a))||!placeMap.has(norm(b)))return null;const opts={...o,place:'',placeExact:''};const left=search({...opts,placeExact:a}),right=search({...opts,placeExact:b}),rightIds=new Set(right.map(x=>x.id)),shared=left.filter(x=>rightIds.has(x.id));const tally=rows=>({bibliography:rows.filter(x=>x.kind==='urbanBib').length,sources:rows.filter(x=>x.kind==='urbanSource').length,candidates:rows.filter(x=>x.status.includes('кандидат')).length});return {left,right,shared,counts:{left:tally(left),right:tally(right),shared:tally(shared)}};}
  function csv(rows){const fields=['kind','id','title','alternate','detail','status','source','extra','url','publicationYear','titlePeriods'];const cell=v=>{let s=String(v??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};return '\ufeff'+fields.join(',')+'\r\n'+rows.map(r=>fields.map(k=>cell(r[k])).join(',')).join('\r\n');}
