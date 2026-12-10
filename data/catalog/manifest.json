@@ -8,17 +8,17 @@
     {
       "bytes": 46602,
       "path": "catalog-index.json",
-      "sha256": "e3ad488dad7b5377b5bb1c47e534074fbe50321c2e9fd6e9313d54ab3e6facbf"
+      "sha256": "93460143f69140a1e50439d7c810b5522bff6f2c2b1ce726cca99aa8e544323f"
     },
     {
       "bytes": 152098,
       "path": "catalog.jsonld",
-      "sha256": "0b94275d28f5647061c2c9b7acdb6edc95432c94633d3c2ae72cba4c11963696"
+      "sha256": "dc9bd63b2a92365fb9f7b51b718244f18005f1f5ab5e6573c14509c8e4763de8"
     },
     {
       "bytes": 195525,
       "path": "catalog.ttl",
-      "sha256": "11bf50caba6cff735e7fd27a406e0e292095205765f121fe7c0218e6d2abc77d"
+      "sha256": "a21a8029f27739a3717b9888085803f99ce0af132df6ae4f7195f6532e0f62d9"
     }
   ],
   "inputs": {
@@ -51,13 +51,13 @@
     "data/publications.json": "913e987c0a919db8a70816607e2162f78753068649fa7e29b7618b929d97b113",
     "data/publications.jsonld": "6ba6a5cf0841eb874cee7f91f94add70d8c35793383b07781a26c3a42eeea1bc",
     "data/research-links/README.md": "b297d04c418c0d6d6b6444ad82684d046e5342cf30b0a06b5c760bb2a3b429d7",
-    "data/research-links/link-register.json": "4b6c0e1c175ede23798bbcee916170226f913b3684270607c979b515af08c0a0",
-    "data/research-links/manifest.json": "ad1ad2b6c6410bf0adbd19c66bbe4f5f4af06b6d7572bf4029ededbd7834db50",
-    "data/research-links/research-index.json": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251",
-    "data/research-links/research-links.jsonld": "a5063bad6fd18ccb6caeef25162d106262cbec5ad1eaa064baf3d29b43205203",
-    "data/research-links/summary.json": "0e04f1017f7d2a389368ac0e815d24a8a1221ec5658a44566eecb090954f6e05",
+    "data/research-links/link-register.json": "b73ba34239ba3043441e09bbfc0550be6002ae57d5df27d45b54df7c956e4ce2",
+    "data/research-links/manifest.json": "e34a026cc7c99f5cff9e3205706051fd0c660b31f7e4ddf294c465519a88ad87",
+    "data/research-links/research-index.json": "9fb476102b952c4dfb044cfb4bd27b00c17be2d2004c9caa66d8eae041901f49",
+    "data/research-links/research-links.jsonld": "b103112b67cf49f5d8bec3949a299e01802aa590ad172f7821e0b9d9832cceca",
+    "data/research-links/summary.json": "5bca2abd1dcf40575b9b3f13e67312754b03f1c128f016a38e3b0d2fb75bb97d",
     "data/research-links/urban/README.md": "371fc92a1c2fe1b12c925161fcda05919dc4ff5b04e79481f06943403453d4ae",
-    "data/research-links/urban/manifest.json": "bae4968bf9f3916d937ffcd2e09a2b5ffc2b7973549f51bfe7d7eeb4d3153b0f",
+    "data/research-links/urban/manifest.json": "32292969486488d9760fad344f8497f9100dbba6dd18e2c94e146686f12a6341",
     "data/research-links/urban/summary.json": "94f896373ff0cdb8d2c64f016d0140d463a88f8d653735e16afe030c5b2d077a",
     "data/research-links/urban/urban-bridge-register.json": "bccd9a504df0490a79a90dddf723b72d00c7580e435ca2d67db1ec6fb4f6ab60",
     "data/research-links/urban/urban-research-index.json": "5498ac5cf303b284b02c3f869a4955d50bd2cb711894d49dca7f3213ec6ff07f",

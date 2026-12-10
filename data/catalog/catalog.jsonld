@@ -633,7 +633,7 @@
       "http://www.w3.org/ns/dcat#byteSize": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-          "@value": "2990198"
+          "@value": "2991200"
         }
       ],
       "http://www.w3.org/ns/dcat#downloadURL": [
@@ -660,7 +660,7 @@
       "http://spdx.org/rdf/terms#checksumValue": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
-          "@value": "a5063bad6fd18ccb6caeef25162d106262cbec5ad1eaa064baf3d29b43205203"
+          "@value": "b103112b67cf49f5d8bec3949a299e01802aa590ad172f7821e0b9d9832cceca"
         }
       ]
     },
@@ -2617,7 +2617,7 @@
       "http://www.w3.org/ns/dcat#byteSize": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-          "@value": "1384218"
+          "@value": "1384419"
         }
       ],
       "http://www.w3.org/ns/dcat#downloadURL": [
@@ -2644,7 +2644,7 @@
       "http://spdx.org/rdf/terms#checksumValue": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
-          "@value": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251"
+          "@value": "9fb476102b952c4dfb044cfb4bd27b00c17be2d2004c9caa66d8eae041901f49"
         }
       ]
     },
@@ -3284,7 +3284,7 @@
       "http://spdx.org/rdf/terms#checksumValue": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
-          "@value": "0e04f1017f7d2a389368ac0e815d24a8a1221ec5658a44566eecb090954f6e05"
+          "@value": "5bca2abd1dcf40575b9b3f13e67312754b03f1c128f016a38e3b0d2fb75bb97d"
         }
       ]
     },
@@ -3577,7 +3577,7 @@
       "http://www.w3.org/ns/dcat#byteSize": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-          "@value": "1592091"
+          "@value": "1592597"
         }
       ],
       "http://www.w3.org/ns/dcat#downloadURL": [
@@ -3604,7 +3604,7 @@
       "http://spdx.org/rdf/terms#checksumValue": [
         {
           "@type": "http://www.w3.org/2001/XMLSchema#hexBinary",
-          "@value": "4b6c0e1c175ede23798bbcee916170226f913b3684270607c979b515af08c0a0"
+          "@value": "b73ba34239ba3043441e09bbfc0550be6002ae57d5df27d45b54df7c956e4ce2"
         }
       ]
     },

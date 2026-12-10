@@ -665,27 +665,27 @@
           "classifiedInCluster": 157,
           "documentedStatement": 2287,
           "memberOfTermSet": 121,
-          "topicResource": 257
+          "topicResource": 258
         },
         "cluster_pair_witnesses": 40,
         "cluster_pairs": 16,
         "clusters": 7,
-        "concept_publication_pairs": 122,
-        "concept_publication_statement_paths": 6006,
+        "concept_publication_pairs": 123,
+        "concept_publication_statement_paths": 6045,
         "concepts": 149,
-        "concepts_with_bibliography": 71,
-        "concepts_with_resources": 89,
-        "concepts_with_statements": 70,
+        "concepts_with_bibliography": 72,
+        "concepts_with_resources": 90,
+        "concepts_with_statements": 71,
         "formal_shacl": "deferred",
         "held": 5,
         "held_reasons": {
           "multiple bibliographic records share landing page; no edition-level inference": 5
         },
         "label_groups": 21,
-        "links": 2853,
+        "links": 2854,
         "production_mutated": false,
         "publication_records": 118,
-        "rdf_triples": 20119,
+        "rdf_triples": 20126,
         "stage": "KRI-010/C1",
         "statements": 2287,
         "term_sets": 8,
@@ -703,32 +703,32 @@
       "description": "Derived thematic and bibliographic paths; not independent historical statements.",
       "distributions": [
         {
-          "bytes": 1592091,
+          "bytes": 1592597,
           "id": "https://milos-timotijevic.github.io/data/catalog/#distribution-d88d516e2ee952472a5396aad32790835cc9c6b1802eb44b8b4960a0df8af017",
           "integrity_manifest": "data/research-links/manifest.json",
           "media_type": "application/json",
           "path": "data/research-links/link-register.json",
-          "sha256": "4b6c0e1c175ede23798bbcee916170226f913b3684270607c979b515af08c0a0",
+          "sha256": "b73ba34239ba3043441e09bbfc0550be6002ae57d5df27d45b54df7c956e4ce2",
           "status": "release_candidate_pending_deployment",
           "url": "https://milos-timotijevic.github.io/data/research-links/link-register.json"
         },
         {
-          "bytes": 1384218,
+          "bytes": 1384419,
           "id": "https://milos-timotijevic.github.io/data/catalog/#distribution-9e4563e76439a46231b546da611b9e2aada6ca11a12aaf9b9256ed84e8db29c6",
           "integrity_manifest": "data/research-links/manifest.json",
           "media_type": "application/json",
           "path": "data/research-links/research-index.json",
-          "sha256": "6f592a42c11a7b69c1888cb9cb20d0bdf189ffa748b06277f350aa6e1c438251",
+          "sha256": "9fb476102b952c4dfb044cfb4bd27b00c17be2d2004c9caa66d8eae041901f49",
           "status": "release_candidate_pending_deployment",
           "url": "https://milos-timotijevic.github.io/data/research-links/research-index.json"
         },
         {
-          "bytes": 2990198,
+          "bytes": 2991200,
           "id": "https://milos-timotijevic.github.io/data/catalog/#distribution-0d858cccb61abd42e7b68a8f2143b391da6dc4f3c5c371695f81cebdd898a533",
           "integrity_manifest": "data/research-links/manifest.json",
           "media_type": "application/ld+json",
           "path": "data/research-links/research-links.jsonld",
-          "sha256": "a5063bad6fd18ccb6caeef25162d106262cbec5ad1eaa064baf3d29b43205203",
+          "sha256": "b103112b67cf49f5d8bec3949a299e01802aa590ad172f7821e0b9d9832cceca",
           "status": "release_candidate_pending_deployment",
           "url": "https://milos-timotijevic.github.io/data/research-links/research-links.jsonld"
         },
@@ -738,7 +738,7 @@
           "integrity_manifest": "data/research-links/manifest.json",
           "media_type": "application/json",
           "path": "data/research-links/summary.json",
-          "sha256": "0e04f1017f7d2a389368ac0e815d24a8a1221ec5658a44566eecb090954f6e05",
+          "sha256": "5bca2abd1dcf40575b9b3f13e67312754b03f1c128f016a38e3b0d2fb75bb97d",
           "status": "release_candidate_pending_deployment",
           "url": "https://milos-timotijevic.github.io/data/research-links/summary.json"
         }
