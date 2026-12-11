@@ -13,13 +13,13 @@
     "data/research-links/urban/urban-research-index.json": "5498ac5cf303b284b02c3f869a4955d50bd2cb711894d49dca7f3213ec6ff07f"
   },
   "outputs": {
-    "data/research-explorer/README.md": "9c84de5752b619aba709637dc61f8c07232708eb16cee452ff149a1c2e074140",
+    "data/research-explorer/README.md": "f6a909d67f9cadba8e6e5a4220f0db4458f7a585d2e60583dc0617a471ea5016",
     "data/research-explorer/advanced.js": "386c64af305d1a52884623fec8b819b1d9b7a96c96bf8f118cc2a630173c243d",
     "data/research-explorer/app.js": "359bb041519bc8e1069c341cdb147b4b39ed42bdd260231fd7973b9c73cd465b",
     "data/research-explorer/engine.js": "b935f2eadb6791a314d2db912cc9d8cdec143275404fb234b57b8b2de24d2caa",
     "data/research-explorer/entity-labels.json": "15d7795175845bbb09b10f2b46270f97f4822c2668b11db19696e8dd4a507b35",
     "data/research-explorer/explorer-payload.json": "0633cb524e7e7bec7d8fdc081f6d3ad76fa70145dc8a6674187153a0d033213a",
-    "data/research-explorer/index.html": "4eb93a73ede429ab35759b681d33a83154d4238badd696f1cf9c697997152212",
+    "data/research-explorer/index.html": "928496a0fe66a4abffca7794d5df60af7fb090fc221b58d064f1a5ee7deb1515",
     "data/research-explorer/style.css": "56f781c07777b8a33c7d2450444d695406e2f5e5f5e8123a6d588281a97809ac"
   },
   "scope": "retrieval interface, not historical assertion; regenerate after upstream change",
