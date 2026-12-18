@@ -10,10 +10,10 @@ MANIFEST=ROOT/'data/manifest.json'
 
 def main():
     rows=list(csv.DictReader(LINKS.open(encoding='utf-8-sig',newline='')))
-    if len(rows)!=67 or len({r['local_id'] for r in rows})!=67 or len({r['openalex_work_id'] for r in rows})!=67:
-        raise ValueError('Expected 67 unique verified local IDs and OpenAlex work IDs')
-    if any(r['link_status']!='VERIFIED_REPORT' or not re.fullmatch(r'W\d+',r['openalex_work_id']) for r in rows):
-        raise ValueError('Only audited VERIFIED_REPORT work IDs allowed')
+    if not rows or len({r['local_id'] for r in rows})!=len(rows) or len({r['openalex_work_id'] for r in rows})!=len(rows):
+        raise ValueError('Expected unique verified local IDs and OpenAlex work IDs')
+    if any(r['link_status'] not in {'VERIFIED_REPORT','VERIFIED_API'} or not re.fullmatch(r'W\d+',r['openalex_work_id']) for r in rows):
+        raise ValueError('Only audited VERIFIED_REPORT or VERIFIED_API work IDs allowed')
     data=json.loads(JSONLD.read_text(encoding='utf-8-sig'))
     nodes=data['@graph']; idx={}
     for node in nodes:

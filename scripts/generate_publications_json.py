@@ -7,6 +7,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -39,6 +40,22 @@ def main() -> int:
             for row in reader
         ]
 
+    # Registry is authoritative; refuse to generate stale or conflicting projections.
+    links_path = root / "data" / "openalex-links.csv"
+    with links_path.open(encoding="utf-8-sig", newline="") as handle:
+        links = list(csv.DictReader(handle))
+    mapping = {r["local_id"]: r["openalex_work_id"] for r in links}
+    if (len(mapping) != len(links) or len(set(mapping.values())) != len(links)
+            or any(r["link_status"] not in {"VERIFIED_REPORT", "VERIFIED_API"}
+                   or not re.fullmatch(r"W[0-9]+", r["openalex_work_id"]) for r in links)):
+        raise ValueError("Invalid OpenAlex crosswalk")
+    if not set(mapping).issubset({r["id"] for r in rows}):
+        raise ValueError("OpenAlex registry contains unknown publication IDs")
+    for row in rows:
+        if (row.get("openalex_work_id") or "") != mapping.get(row["id"], ""):
+            raise ValueError("Synchronize CSV OpenAlex projection with registry before generating: " + row["id"])
+    prior = json.loads(jsonld_path.read_text(encoding="utf-8")) if jsonld_path.exists() else {"@graph": []}
+    previous = {n["@id"]: n for n in prior["@graph"]}
     payload = {
         "name": "Open Data of the Digital Scholarly Corpus of Miloš Timotijević",
         "alternateName": "Отворени подаци дигиталног научног корпуса Милоша Тимотијевића",
@@ -64,6 +81,7 @@ def main() -> int:
         "book_chapter": "Chapter",
         "chapter": "Chapter",
         "catalogue": "Book",
+        "book-review": "Review",
         "conference-paper": "ScholarlyArticle",
         "conference_abstract": "ScholarlyArticle",
         "conference_paper": "ScholarlyArticle",
@@ -134,6 +152,26 @@ def main() -> int:
                 for cluster in row["cluster"].split(";")
                 if cluster.strip()
             ]
+        # Preserve curated extensions and confirmed local alias links in the existing export.
+        old = previous.get(work_id, {})
+        for key, value in old.items():
+            if key not in node and key not in {"sameAs", "identifier"}:
+                node[key] = value
+        def as_list(value):
+            return value if isinstance(value, list) else [] if value is None else [value]
+        same = as_list(node.get("sameAs")) + [
+            x for x in as_list(old.get("sameAs"))
+            if isinstance(x, str) and not re.fullmatch(r"https://openalex.org/(?:works/)?W[0-9]+", x)
+        ]
+        same = list(dict.fromkeys(same))
+        if row.get("openalex_work_id"):
+            w = row["openalex_work_id"]
+            same.append("https://openalex.org/" + w)
+            node["identifier"] = as_list(node["identifier"]) + [
+                {"@type": "PropertyValue", "propertyID": "OpenAlex", "value": w, "url": "https://openalex.org/" + w}
+            ]
+        if same:
+            node["sameAs"] = list(dict.fromkeys(same))
         graph.append(node)
 
     dataset_id = "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
@@ -167,6 +205,9 @@ def main() -> int:
             *graph,
         ],
     }
+    # Keep fixed dataset identity and extra curated dataset metadata.
+    if dataset_id in previous:
+        jsonld_payload["@graph"][0] = {**previous[dataset_id], **jsonld_payload["@graph"][0]}
     with jsonld_path.open("w", encoding="utf-8", newline="\n") as handle:
         json.dump(jsonld_payload, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
@@ -175,6 +216,8 @@ def main() -> int:
 
     formats = {
         csv_path: "text/csv",
+        root / "data" / "openalex-links.csv": "text/csv",
+        root / "data" / "openalex-redirects.csv": "text/csv",
         json_path: "application/json",
         jsonld_path: "application/ld+json",
         root / "data" / "wikidata-items.csv": "text/csv",

@@ -30,6 +30,7 @@ EXPECTED_FIELDS = [
     "cobiss",
     "cluster",
     "status",
+    "openalex_work_id",
 ]
 
 ALLOWED_STATUSES = {
@@ -241,6 +242,8 @@ def main() -> int:
             root / "data" / "doi-list.csv",
             csv_record_count(root / "data" / "doi-list.csv"),
         ),
+        "data/openalex-links.csv": (root / "data/openalex-links.csv", csv_record_count(root / "data/openalex-links.csv")),
+        "data/openalex-redirects.csv": (root / "data/openalex-redirects.csv", csv_record_count(root / "data/openalex-redirects.csv")),
         "data/knowledge-graph.jsonld": (
             knowledge_graph_path,
             knowledge_graph_count,
