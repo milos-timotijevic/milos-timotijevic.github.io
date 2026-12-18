@@ -4,8 +4,8 @@
   "description": "Machine-readable export of all bibliography records, including checked and draft records; consult each record status.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "source": "https://milos-timotijevic.github.io/data/publications.csv",
-  "dateModified": "2026-11-26",
-  "recordCount": 118,
+  "dateModified": "2026-12-18",
+  "recordCount": 122,
   "fields": [
     "id",
     "type",
@@ -23,7 +23,8 @@
     "wikidata",
     "cobiss",
     "cluster",
-    "status"
+    "status",
+    "openalex_work_id"
   ],
   "records": [
     {
@@ -43,7 +44,8 @@
       "wikidata": "Q138007034",
       "cobiss": "COBISS.SR-ID 189046028",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162452913"
     },
     {
       "id": "book-2024-ok-manastiri",
@@ -62,7 +64,8 @@
       "wikidata": "Q138425264",
       "cobiss": "COBISS.SR-ID 153675785",
       "cluster": "cultural-heritage-museums-public-history; religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162408466"
     },
     {
       "id": "book-2008-kulturna-riznica-cacka",
@@ -81,7 +84,8 @@
       "wikidata": "Q139055651",
       "cobiss": "COBISS.SR-ID 148226060",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162425871"
     },
     {
       "id": "book-2023-cacak-grad-kosarke",
@@ -100,7 +104,8 @@
       "wikidata": "Q139439617",
       "cobiss": "COBISS.SR-ID 117395977",
       "cluster": "cacak-local-modernity; culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7010664332"
     },
     {
       "id": "book-2019-dragisa-vasic-serbian-national-idea",
@@ -119,7 +124,8 @@
       "wikidata": "Q138006665",
       "cobiss": "COBISS.SR-ID 274061068",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163058158"
     },
     {
       "id": "book-2015-zvonko-vuckovic-ratna-biografija",
@@ -138,7 +144,8 @@
       "wikidata": "Q139378954",
       "cobiss": "COBISS.SR-ID 216279820",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7025703160"
     },
     {
       "id": "book-2025-nadezda-petrovic-life-art-service-nation",
@@ -157,7 +164,8 @@
       "wikidata": "Q138001364",
       "cobiss": "COBISS.SR-ID 173602825",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163054231"
     },
     {
       "id": "book-2025-usklici-iskrenog-odusevljenja",
@@ -176,7 +184,8 @@
       "wikidata": "Q138005790",
       "cobiss": "COBISS.SR-ID 162860041",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162396569"
     },
     {
       "id": "book-2018-zlato-cetnika-i-partizana-2018",
@@ -195,7 +204,8 @@
       "wikidata": "Q138658723",
       "cobiss": "COBISS.SR-ID 264422156",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162943491"
     },
     {
       "id": "book-2021-hram-vaznesenja-gospodnjeg-u-cacku",
@@ -214,7 +224,8 @@
       "wikidata": "Q139064421",
       "cobiss": "COBISS.SR-ID 30891017",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162468026"
     },
     {
       "id": "book-2014-ravna-gora",
@@ -233,7 +244,8 @@
       "wikidata": "Q139175311",
       "cobiss": "COBISS.SR-ID 207875596",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7049613778"
     },
     {
       "id": "book-chapter-2022-miroslav-jovanovic-drustvena-istorija",
@@ -252,7 +264,8 @@
       "wikidata": "Q138872140",
       "cobiss": "COBISS.SR-ID 74423561",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163568543"
     },
     {
       "id": "conference_paper-2022-interwar-attitudes-bishop-nikolaj-velimirovic-communists",
@@ -271,7 +284,8 @@
       "wikidata": "Q138841640",
       "cobiss": "COBISS.SR-ID 122675209",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163535452"
     },
     {
       "id": "conference_paper-2021-vojnici-smrt-nadgrobna-obelezja-2021-pun-rad",
@@ -290,7 +304,8 @@
       "wikidata": "Q138839085",
       "cobiss": "COBISS.SR-ID 53868553",
       "cluster": "religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163674533"
     },
     {
       "id": "article-2021-tramvaj-fijaker-bicikl-okupirani-beograd-1941",
@@ -309,7 +324,8 @@
       "wikidata": "Q138654626",
       "cobiss": "COBISS.SR-ID 44679433",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W3198621285"
     },
     {
       "id": "article-2019-finansije-jvuo-u-srbiji-1941-1944",
@@ -328,7 +344,8 @@
       "wikidata": "Q138654699",
       "cobiss": "COBISS.SR-ID 277493516",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W2964384548"
     },
     {
       "id": "article-2018-sudbina-srebra-uzicke-republike",
@@ -347,7 +364,8 @@
       "wikidata": "Q139540111",
       "cobiss": "COBISS.SR-ID 272156940",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163746082"
     },
     {
       "id": "article-2010-industrijalizacija-cacka-1944-1956",
@@ -366,7 +384,8 @@
       "wikidata": "Q139588535",
       "cobiss": "COBISS.SR-ID 186198540",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164121634"
     },
     {
       "id": "article-2024-varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941",
@@ -385,7 +404,8 @@
       "wikidata": "Q139549448",
       "cobiss": "COBISS.SR-ID 81612297",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164739978"
     },
     {
       "id": "article-2021-krv-medju-bracom-kriminal-sela-okupirana-srbija-1941",
@@ -404,7 +424,8 @@
       "wikidata": "Q139549372",
       "cobiss": "COBISS.SR-ID 74203913",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164751704"
     },
     {
       "id": "article-2021-grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941",
@@ -423,7 +444,8 @@
       "wikidata": "Q139549166",
       "cobiss": "COBISS.SR-ID 49991689",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164755727"
     },
     {
       "id": "article-2021-borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941",
@@ -442,7 +464,8 @@
       "wikidata": "Q139549107",
       "cobiss": "COBISS.SR-ID 46450441",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164755710"
     },
     {
       "id": "article-2026-jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta",
@@ -461,7 +484,8 @@
       "wikidata": "Q140353418",
       "cobiss": "COBISS.SR-ID 195950857",
       "cluster": "culture-nationalism-symbolic-representation; national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7166473609"
     },
     {
       "id": "conference-paper-2019-gradski-centar-arhitektonsko-nasledje-socijalizma-cacak",
@@ -480,7 +504,8 @@
       "wikidata": "Q138757156",
       "cobiss": "COBISS.SR-ID 15226377",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163927563"
     },
     {
       "id": "book-chapter-2007-grad-u-unutrasnjosti",
@@ -499,7 +524,8 @@
       "wikidata": "Q138862911",
       "cobiss": "COBISS.SR-ID 144421132",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163588429"
     },
     {
       "id": "catalogue-2013-cacak-in-the-era-of-socialism-1944-1990-photography-as-a-representatio",
@@ -518,7 +544,8 @@
       "wikidata": "Q139332468",
       "cobiss": "COBISS.SR-ID 198796556",
       "cluster": "cacak-local-modernity; culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162867545"
     },
     {
       "id": "article-2023-the-concept-of-the-permanent-exhibition-of-the-museum-of-basketball-in",
@@ -537,7 +564,8 @@
       "wikidata": "Q139471005",
       "cobiss": "COBISS.SR-ID 129404681",
       "cluster": "cacak-local-modernity; cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2023-kosarka-konstrukcija-lokalnog-identiteta-cacka",
@@ -556,7 +584,8 @@
       "wikidata": "Q139487858",
       "cobiss": "COBISS.SR-ID 129414665",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164204357"
     },
     {
       "id": "article-2022-basketball-in-cacak-1940-1951",
@@ -575,7 +604,8 @@
       "wikidata": "Q139488068",
       "cobiss": "COBISS.SR-ID 69176073",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2007-prostitucija-u-cacku-tokom-xx-veka",
@@ -594,7 +624,8 @@
       "wikidata": "Q139500857",
       "cobiss": "COBISS.SR-ID 148784652",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164182990"
     },
     {
       "id": "article-2000-cacak-pod-okupacijom-1941-1944-privreda-drustvo",
@@ -613,7 +644,8 @@
       "wikidata": "Q139549522",
       "cobiss": "COBISS.SR-ID 95980044",
       "cluster": "cacak-local-modernity; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164209364"
     },
     {
       "id": "article-2000-nazivi-ulica-cacka-1893-1992",
@@ -632,7 +664,8 @@
       "wikidata": "Q139555830",
       "cobiss": "COBISS.SR-ID 93029132",
       "cluster": "cacak-local-modernity; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163696277"
     },
     {
       "id": "article-2009-prvi-gradjanin-male-varosi",
@@ -651,7 +684,8 @@
       "wikidata": "Q139555900",
       "cobiss": "COBISS.SR-ID 179034124",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163889930"
     },
     {
       "id": "article-2008-u-lavirintu-unutrasnjih-granica",
@@ -670,7 +704,8 @@
       "wikidata": "Q139569269",
       "cobiss": "COBISS.SR-ID 170040844",
       "cluster": "cacak-local-modernity; culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163867920"
     },
     {
       "id": "article-2013-spomen-kosturnica-centralni-trg-cacak-1945-1955",
@@ -689,7 +724,8 @@
       "wikidata": "Q139569304",
       "cobiss": "COBISS.SR-ID 211321100",
       "cluster": "cacak-local-modernity; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163711798"
     },
     {
       "id": "article-2004-fight-among-traditions-street-names-in-cacak-1893-2005",
@@ -708,7 +744,8 @@
       "wikidata": "Q139588044",
       "cobiss": null,
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-1999-cacak-predvecerje-drugog-svetskog-rata-1938-1941",
@@ -727,7 +764,8 @@
       "wikidata": "Q139588128",
       "cobiss": "COBISS.SR-ID 88460300",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163991425"
     },
     {
       "id": "article-1997-opstinska-vlast-cacak-izmedju-dva-rata",
@@ -746,7 +784,8 @@
       "wikidata": "Q139592921",
       "cobiss": "COBISS.SR-ID 64025090",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163896426"
     },
     {
       "id": "article-2009-predsednici-opstine-cacak-1944-2010",
@@ -765,7 +804,8 @@
       "wikidata": "Q139593166",
       "cobiss": "COBISS.SR-ID 179033868",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163910095"
     },
     {
       "id": "article-2002-creation-of-the-serbian-holy-mountain-ovcar-kablar-monasteries-from-th",
@@ -784,7 +824,8 @@
       "wikidata": "Q139600895",
       "cobiss": "COBISS.SR-ID 111794956",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2025-ritual-and-politics-the-register-of-godparenthood-of-king-alexander-i",
@@ -803,7 +844,8 @@
       "wikidata": "Q138470911",
       "cobiss": "COBISS.SR-ID 167759881",
       "cluster": "national-ideology-intellectual-debates; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7135401852"
     },
     {
       "id": "article-2020-splendor-of-homeland-festivity-visit-of-king-alexander-and-queen-draga",
@@ -822,7 +864,8 @@
       "wikidata": "Q138479386",
       "cobiss": "COBISS.SR-ID 33205513",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2018-always-faithful-subjects-a-list-of-persons-who-were-awarded-an-order-o",
@@ -841,7 +884,8 @@
       "wikidata": "Q138479916",
       "cobiss": "COBISS.SR-ID 278253068",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2016-the-cult-of-saints-places-of-remembrance-and-political-myths-example-o",
@@ -860,7 +904,8 @@
       "wikidata": "Q138480439",
       "cobiss": "COBISS.SR-ID 228923148",
       "cluster": "national-ideology-intellectual-debates; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163660889"
     },
     {
       "id": "conference_paper-2024-ephemeral-spectacle-and-princely-visits-of-prince-mihailo-obrenovic-to",
@@ -879,7 +924,8 @@
       "wikidata": "Q138744868",
       "cobiss": "COBISS.SR-ID 162265609",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163552302"
     },
     {
       "id": "conference_paper-2023-rulers-and-towns-the-press-on-the-visits-of-the-obrenovic-and-karadjor",
@@ -898,7 +944,8 @@
       "wikidata": "Q138747994",
       "cobiss": "COBISS.SR-ID 119857673",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163541698"
     },
     {
       "id": "book-2020-operation-halyard-war-propaganda-the-bombing-of-serbian-cities-and-the",
@@ -917,7 +964,8 @@
       "wikidata": "Q139412435",
       "cobiss": "COBISS.SR-ID 18599689",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7030251711"
     },
     {
       "id": "article-2019-jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak",
@@ -936,7 +984,8 @@
       "wikidata": "Q139413108",
       "cobiss": "COBISS.SR-ID 14447625",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164652199"
     },
     {
       "id": "article-2015-communism-as-a-new-religion",
@@ -955,7 +1004,8 @@
       "wikidata": "Q139526047",
       "cobiss": null,
       "cluster": "national-ideology-intellectual-debates; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2021-deca-svetog-save-zavetna-zajednica",
@@ -974,7 +1024,8 @@
       "wikidata": "Q139528747",
       "cobiss": null,
       "cluster": "national-ideology-intellectual-debates; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164677826"
     },
     {
       "id": "article-2017-legends-of-the-buried-treasure-of-western-serbia",
@@ -993,7 +1044,8 @@
       "wikidata": "Q139539967",
       "cobiss": "COBISS.SR-ID 266484748",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2020-nebeski-znaci-zemaljske-prilike-srbija-1941",
@@ -1012,7 +1064,8 @@
       "wikidata": "Q139545635",
       "cobiss": "COBISS.SR-ID 35040265",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164647652"
     },
     {
       "id": "article-2005-conflicting-interpretations-of-world-war-ii-in-the-cacak-region",
@@ -1031,7 +1084,8 @@
       "wikidata": "Q139550827",
       "cobiss": "COBISS.SR-ID 141838092",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2014-70-years-after-the-victory-over-fascism-in-serbia-1945-2015",
@@ -1050,7 +1104,8 @@
       "wikidata": "Q139550895",
       "cobiss": "COBISS.SR-ID 214310412",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2024-permanent-museum-exhibition-uprisings-and-wars-1804-1941-in-the-reside",
@@ -1069,7 +1124,8 @@
       "wikidata": "Q139553899",
       "cobiss": "COBISS.SR-ID 146115337",
       "cluster": "cultural-heritage-museums-public-history; political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164824988"
     },
     {
       "id": "article-2012-patriotic-and-real-area-region-of-mountain-rudnik-in-the-kingdom-of-yu",
@@ -1088,7 +1144,8 @@
       "wikidata": "Q139587924",
       "cobiss": "COBISS.SR-ID 203228428",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2011-serbian-cultural-club-and-general-milan-nedic-a-document-on-private-in",
@@ -1107,7 +1164,8 @@
       "wikidata": "Q139593251",
       "cobiss": "COBISS.SR-ID 194630924",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2026-heroization-of-the-painter-nadezda-petrovic-1915-1941",
@@ -1126,7 +1184,8 @@
       "wikidata": "Q139593533",
       "cobiss": "COBISS.SR-ID 192672521",
       "cluster": "political-rituals-symbolic-politics; culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7160095980"
     },
     {
       "id": "conference_paper-2023-red-or-holy-russia-a-comparison-of-miroslav-krlezas-and-dragisa-vasics",
@@ -1145,7 +1204,8 @@
       "wikidata": "Q138824430",
       "cobiss": "COBISS.SR-ID 116014089",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163674865"
     },
     {
       "id": "conference_paper-2008-dragisa-vasic-and-srpski-glas-an-unfinished-national-project",
@@ -1164,7 +1224,8 @@
       "wikidata": "Q138857871",
       "cobiss": "COBISS.SR-ID 153298444",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-chapter-2018-plavi-horizonti-radojko-nikolic",
@@ -1183,7 +1244,8 @@
       "wikidata": "Q138872779",
       "cobiss": "COBISS.SR-ID 261062156",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163536789"
     },
     {
       "id": "book-chapter-2020-the-serbian-national-idea-a-brief-overview-of-the-formation-of-a-cultu",
@@ -1202,7 +1264,8 @@
       "wikidata": "Q139096645",
       "cobiss": "COBISS.SR-ID 13887241",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2022-myths-of-recent-serbian-history",
@@ -1221,7 +1284,8 @@
       "wikidata": "Q139439391",
       "cobiss": "COBISS.SR-ID 59304713",
       "cluster": "national-ideology-intellectual-debates; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162934445"
     },
     {
       "id": "article-2007-storm-winds-blew-bishop-nikolaj-velimirovics-attitudes-toward-jews-lib",
@@ -1240,7 +1304,8 @@
       "wikidata": "Q139514358",
       "cobiss": "COBISS.SR-ID 153334796",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163713999"
     },
     {
       "id": "conference_paper-2021-the-city-and-occupation-everyday-life-in-cacak-in-1941",
@@ -1259,7 +1324,8 @@
       "wikidata": "Q138837172",
       "cobiss": "COBISS.SR-ID 54238217",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164655070"
     },
     {
       "id": "conference-paper-2021-dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944",
@@ -1278,7 +1344,8 @@
       "wikidata": "Q138849395",
       "cobiss": "COBISS.SR-ID 53615113",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164642464"
     },
     {
       "id": "catalogue-2015-seventy-years-since-the-victory-over-fascism-1945-2015",
@@ -1297,7 +1364,8 @@
       "wikidata": "Q139378720",
       "cobiss": "COBISS.SR-ID 218287372",
       "cluster": "cultural-heritage-museums-public-history; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164742037"
     },
     {
       "id": "article-2015-zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja",
@@ -1316,7 +1384,8 @@
       "wikidata": "Q139385765",
       "cobiss": "COBISS.SR-ID 227508236",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164656111"
     },
     {
       "id": "book-2019-brave-partisans-evil-chetniks",
@@ -1335,7 +1404,8 @@
       "wikidata": "Q139385880",
       "cobiss": "COBISS.SR-ID 276209676",
       "cluster": "culture-nationalism-symbolic-representation; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7029133071"
     },
     {
       "id": "book-2019-memorial-book-of-those-killed-in-the-wars-of-1991-2000-from-the-kralje",
@@ -1354,7 +1424,8 @@
       "wikidata": "Q139393885",
       "cobiss": "COBISS.SR-ID 274586892",
       "cluster": "cultural-heritage-museums-public-history; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163137631"
     },
     {
       "id": "article-2024-icon-halyard-an-example-of-contemporary-construction-of-the-serbian-am",
@@ -1373,7 +1444,8 @@
       "wikidata": "Q139413207",
       "cobiss": "COBISS.SR-ID 171079945",
       "cluster": "culture-nationalism-symbolic-representation; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163642177"
     },
     {
       "id": "article-2002-the-beginning-of-the-civil-war-in-the-region-of-cacak-in-1941",
@@ -1392,7 +1464,8 @@
       "wikidata": "Q139496274",
       "cobiss": "COBISS.SR-ID 161705740",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2004-the-day-after-the-destruction-of-the-yugoslav-army-in-the-fatherland-a",
@@ -1411,7 +1484,8 @@
       "wikidata": "Q139496415",
       "cobiss": "COBISS.SR-ID 161725708",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2003-woman-and-war-the-other-side-of-the-occupation-1941-1945-in-the-cacak",
@@ -1430,7 +1504,8 @@
       "wikidata": "Q139497183",
       "cobiss": "COBISS.SR-ID 120190220",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164658815"
     },
     {
       "id": "article-2014-suffering-and-rescue-of-jews-in-cacak-and-its-surroundings-1941-1944",
@@ -1449,7 +1524,8 @@
       "wikidata": "Q139550037",
       "cobiss": "COBISS.SR-ID 219619340",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W6996858615"
     },
     {
       "id": "article-2019-documents-on-the-suffering-of-jews-in-cacak-1941-1942",
@@ -1468,7 +1544,8 @@
       "wikidata": "Q139550124",
       "cobiss": null,
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "conference_paper-2016-battle-of-ljubic-in-official-representative-culture-of-cacak-in-the-19",
@@ -1487,7 +1564,8 @@
       "wikidata": "Q138748192",
       "cobiss": "COBISS.SR-ID 225112332",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163648505"
     },
     {
       "id": "article-2001-politics-art-and-the-creation-of-traditions-the-erection-of-the-nadezd",
@@ -1506,7 +1584,8 @@
       "wikidata": "Q138824150",
       "cobiss": "COBISS.SR-ID 102126348",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162876831"
     },
     {
       "id": "book-2005-carnival-in-guca-trumpet-festival-1961-2004",
@@ -1525,7 +1604,8 @@
       "wikidata": "Q138912053",
       "cobiss": "COBISS.SR-ID 124283148",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2006-the-sokol-movement-in-cacak-1910-1941",
@@ -1544,7 +1624,8 @@
       "wikidata": "Q139255236",
       "cobiss": "COBISS.SR-ID 133083404",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7071298086"
     },
     {
       "id": "article-1998-the-balkan-alliance-1953-1954-and-the-yugoslav-media-image-of-the-poli",
@@ -1563,7 +1644,8 @@
       "wikidata": "Q139496049",
       "cobiss": "COBISS.SR-ID 8293890",
       "cluster": "culture-nationalism-symbolic-representation",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164850765"
     },
     {
       "id": "article-2008-monastery-of-stjenik-at-the-foot-of-jelica-mountain-real-and-invented",
@@ -1582,7 +1664,8 @@
       "wikidata": "Q139512370",
       "cobiss": "COBISS.SR-ID 157060620",
       "cluster": "culture-nationalism-symbolic-representation; religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7163663068"
     },
     {
       "id": "book-chapter-2013-the-long-road-to-the-establishment-of-the-national-museum-in-cacak",
@@ -1601,7 +1684,8 @@
       "wikidata": "Q138869770",
       "cobiss": "COBISS.SR-ID 203965708",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-chapter-2013-sest-decenija-rada-narodnog-muzeja-cacak-1952-2012",
@@ -1620,7 +1704,8 @@
       "wikidata": "Q138869859",
       "cobiss": "COBISS.SR-ID 203965708",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164835132"
     },
     {
       "id": "guidebook-2006-manastiri-ovcarsko-kablarske-klisure-vodic-2006",
@@ -1639,7 +1724,8 @@
       "wikidata": "Q138940681",
       "cobiss": "COBISS.SR-ID 131153932",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "guidebook-2011-crkva-svetog-vaznesenja-hristovog-u-cacku",
@@ -1658,7 +1744,8 @@
       "wikidata": "Q139066613",
       "cobiss": "COBISS.SR-ID 183519756",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2005-treasury-of-the-past-the-ovcar-kablar-gorge-and-its-monasteries",
@@ -1677,7 +1764,8 @@
       "wikidata": "Q139069298",
       "cobiss": "COBISS.SR-ID 122489612",
       "cluster": "cultural-heritage-museums-public-history; religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "catalogue-2010-album-of-old-cacak-1870-1941",
@@ -1696,7 +1784,8 @@
       "wikidata": "Q139082445",
       "cobiss": "COBISS.SR-ID 175944972",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "catalogue-2006-sokolsko-drustvo-u-cacku-1910-1941",
@@ -1715,7 +1804,8 @@
       "wikidata": "Q139255454",
       "cobiss": "COBISS.SR-ID 133085452",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-1996-the-founding-of-the-museum-in-cacak",
@@ -1734,7 +1824,8 @@
       "wikidata": "Q139553811",
       "cobiss": "COBISS.SR-ID 59397388",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2016-history-department-of-the-national-museum-in-cacak-development-and-str",
@@ -1753,7 +1844,8 @@
       "wikidata": "Q139553851",
       "cobiss": "COBISS.SR-ID 252919308",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7164848955"
     },
     {
       "id": "article-2003-monastery-of-the-annunciation-blagovestenje-ovcar-kablar",
@@ -1772,7 +1864,8 @@
       "wikidata": "Q139601363",
       "cobiss": "COBISS.SR-ID 120168716",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008",
@@ -1791,7 +1884,8 @@
       "wikidata": "Q139303677",
       "cobiss": "COBISS.SR-ID 168998412",
       "cluster": "religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7162859054"
     },
     {
       "id": "article-2007-religiosity-of-final-year-primary-school-students-in-the-cacak-region",
@@ -1810,7 +1904,8 @@
       "wikidata": "Q139501095",
       "cobiss": "COBISS.SR-ID 148823308",
       "cluster": "religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2006-neglected-lords-orchard-religiosity-in-the-cacak-region-during-the-20t",
@@ -1829,7 +1924,8 @@
       "wikidata": "Q139505986",
       "cobiss": "COBISS.SR-ID 144603916",
       "cluster": "religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "article-2007-between-old-and-new-religion-religiosity-in-the-cacak-region-during-th",
@@ -1848,7 +1944,8 @@
       "wikidata": "Q139507189",
       "cobiss": "COBISS.SR-ID 155951884",
       "cluster": "religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2019-zlato-cetnika-i-partizana-2019-drugo-izdanje",
@@ -1867,7 +1964,8 @@
       "wikidata": "Q138658776",
       "cobiss": "COBISS.SR-ID 280946700",
       "cluster": "war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "guidebook-2014-manastiri-ovcarsko-kablarske-klisure-vodic-2014-drugo-izdanje",
@@ -1886,7 +1984,8 @@
       "wikidata": "Q138941360",
       "cobiss": "COBISS.SR-ID 212318988",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2016-dragisa-vasic-serbian-national-idea",
@@ -1905,7 +2004,8 @@
       "wikidata": "Q138006665",
       "cobiss": "COBISS.SR-ID 228185356",
       "cluster": "national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W6999879405"
     },
     {
       "id": "book-2012-ok-manastiri",
@@ -1924,7 +2024,8 @@
       "wikidata": "Q138425681",
       "cobiss": "COBISS.SR-ID 191652108",
       "cluster": "cultural-heritage-museums-public-history; religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2004-ok-manastiri",
@@ -1943,7 +2044,8 @@
       "wikidata": "Q138426978",
       "cobiss": "COBISS.SR-ID 115837452",
       "cluster": "cultural-heritage-museums-public-history; religious-life-social-practices",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2020-brave-partisans-evil-chetniks",
@@ -1962,7 +2064,8 @@
       "wikidata": "Q139386073",
       "cobiss": "COBISS.SR-ID 16941321",
       "cluster": "culture-nationalism-symbolic-representation; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2022-brave-partisans-evil-chetniks",
@@ -1981,7 +2084,8 @@
       "wikidata": "Q139386130",
       "cobiss": "COBISS.SR-ID 72116233",
       "cluster": "culture-nationalism-symbolic-representation; war-propaganda-memory",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2026-usklici-iskrenog-odusevljenja",
@@ -2000,7 +2104,8 @@
       "wikidata": "Q141239391",
       "cobiss": "COBISS.SR-ID 199514377",
       "cluster": "political-rituals-symbolic-politics",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "book-2002-zatamnjena-proslost-1",
@@ -2019,7 +2124,8 @@
       "wikidata": "Q139119475",
       "cobiss": "COBISS.SR-ID 183860487",
       "cluster": "war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "book-2003-zatamnjena-proslost-2",
@@ -2038,7 +2144,8 @@
       "wikidata": "Q139119914",
       "cobiss": "COBISS.SR-ID 106914316",
       "cluster": "war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "book-2004-zatamnjena-proslost-3",
@@ -2057,7 +2164,8 @@
       "wikidata": "Q139146251",
       "cobiss": "COBISS.SR-ID 118526220",
       "cluster": "war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "book-2006-osvetljavanje-istine-1",
@@ -2076,7 +2184,8 @@
       "wikidata": "Q139146940",
       "cobiss": "COBISS.SR-ID 131159052",
       "cluster": "cacak-local-modernity; war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "catalogue-1999-opstina-cacak-predsednici-1918-1941",
@@ -2095,7 +2204,8 @@
       "wikidata": null,
       "cobiss": "COBISS.SR-ID 532911254",
       "cluster": "cacak-local-modernity; cultural-heritage-museums-public-history",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "catalogue-2002-pola-veka-narodnog-muzeja-cacak-1952-2002",
@@ -2114,7 +2224,8 @@
       "wikidata": null,
       "cobiss": "COBISS.SR-ID 99112204",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "book-chapter-2008-palanacki-zivot-u-doba-socijalizma",
@@ -2133,7 +2244,8 @@
       "wikidata": null,
       "cobiss": "COBISS.SR-ID 146879756",
       "cluster": "cacak-local-modernity",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "conference_paper-2015-takovo-ravna-gora-staro-novo-mitsko-mesto",
@@ -2152,7 +2264,8 @@
       "wikidata": "Q139586524",
       "cobiss": "COBISS.SR-ID 214063628",
       "cluster": "political-rituals-symbolic-politics; war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "conference_paper-2024-elektrifikacija-srbije-posle-1945-hidroelektrane-ovcarsko-kablarska-klisura",
@@ -2171,7 +2284,8 @@
       "wikidata": "Q140917822",
       "cobiss": "COBISS.SR-ID 146999305",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "conference_paper-2025-osnivanje-rad-preduzeca-sloboda-cacak-1948-1958",
@@ -2190,7 +2304,8 @@
       "wikidata": "Q140918531",
       "cobiss": "COBISS.SR-ID 170458377",
       "cluster": "cacak-local-modernity",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": null
     },
     {
       "id": "conference_paper-2025-dragisa-vasic-svetosavski-kongres-selo-ba",
@@ -2209,7 +2324,8 @@
       "wikidata": null,
       "cobiss": "COBISS.SR-ID 173092873",
       "cluster": "national-ideology-intellectual-debates; war-propaganda-memory",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "catalogue-2012-blago-narodnog-muzeja-istrazivanja-2002-2012",
@@ -2228,7 +2344,8 @@
       "wikidata": null,
       "cobiss": "COBISS.SR-ID 193081356",
       "cluster": "cultural-heritage-museums-public-history",
-      "status": "draft"
+      "status": "draft",
+      "openalex_work_id": null
     },
     {
       "id": "article-2026-stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941",
@@ -2247,7 +2364,8 @@
       "wikidata": "Q141252379",
       "cobiss": null,
       "cluster": "religious-life-social-practices; national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7204914609"
     },
     {
       "id": "article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889",
@@ -2266,7 +2384,88 @@
       "wikidata": "Q142166027",
       "cobiss": "COBISS.SR-ID 205167369",
       "cluster": "political-rituals-symbolic-politics; religious-life-social-practices; national-ideology-intellectual-debates",
-      "status": "checked"
+      "status": "checked",
+      "openalex_work_id": "W7238837395"
+    },
+    {
+      "id": "review-2020-pavlovic-dnevnik",
+      "type": "book-review",
+      "year": "2020",
+      "author_sr": "Милош Тимотијевић",
+      "author_en": "Miloš Timotijević",
+      "title_sr": "[Приказ] Коста Ст. Павловић, Дневник: 1930–1932",
+      "title_en": null,
+      "doi_work_or_edition": null,
+      "doi_landing_page": null,
+      "doi_repository": null,
+      "doi_note": "Book review; no DOI reported by OpenAlex. Bibliography and existing review page corroborate identity.",
+      "landing_page": "https://milos-timotijevic.github.io/book-reviews/yugoslav-political-intellectual-history.html#review-2020-pavlovic-dnevnik",
+      "zenodo": null,
+      "wikidata": null,
+      "cobiss": null,
+      "cluster": null,
+      "status": "checked",
+      "openalex_work_id": "W3121555071"
+    },
+    {
+      "id": "review-2020-jastrebov",
+      "type": "book-review",
+      "year": "2020",
+      "author_sr": "Милош Тимотијевић",
+      "author_en": "Miloš Timotijević",
+      "title_sr": "[Приказ] Иван С. Јастребов, Подаци за историју српске цркве и народа; Стара Србија и Албанија",
+      "title_en": null,
+      "doi_work_or_edition": null,
+      "doi_landing_page": null,
+      "doi_repository": null,
+      "doi_note": "Book review; no DOI reported by OpenAlex. Bibliography and existing review page corroborate identity.",
+      "landing_page": "https://milos-timotijevic.github.io/book-reviews/statehood-historical-heritage.html#review-2020-jastrebov",
+      "zenodo": null,
+      "wikidata": null,
+      "cobiss": null,
+      "cluster": null,
+      "status": "checked",
+      "openalex_work_id": "W3130367585"
+    },
+    {
+      "id": "review-2020-kopaonik-zupa-rasina",
+      "type": "book-review",
+      "year": "2020",
+      "author_sr": "Милош Тимотијевић",
+      "author_en": "Miloš Timotijević",
+      "title_sr": "[Приказ] Копаоник, Жупа, Расина, Трстеничка Морава: насеља, порекло становништва, обичаји",
+      "title_en": null,
+      "doi_work_or_edition": null,
+      "doi_landing_page": null,
+      "doi_repository": null,
+      "doi_note": "Book review; no DOI reported by OpenAlex. Bibliography and existing review page corroborate identity.",
+      "landing_page": "https://milos-timotijevic.github.io/book-reviews/local-regional-history.html#review-2020-kopaonik-zupa-rasina",
+      "zenodo": null,
+      "wikidata": null,
+      "cobiss": null,
+      "cluster": null,
+      "status": "checked",
+      "openalex_work_id": "W3136669796"
+    },
+    {
+      "id": "review-2021-ristanovic-iluzija-moci",
+      "type": "book-review",
+      "year": "2021",
+      "author_sr": "Милош Тимотијевић",
+      "author_en": "Miloš Timotijević",
+      "title_sr": "[Приказ] Петар Ристановић, Илузија моћи: српски критички интелектуалци и комунистички режим",
+      "title_en": null,
+      "doi_work_or_edition": null,
+      "doi_landing_page": null,
+      "doi_repository": null,
+      "doi_note": "Book review; no DOI reported by OpenAlex. Bibliography and existing review page corroborate identity.",
+      "landing_page": "https://milos-timotijevic.github.io/book-reviews/yugoslav-crisis-post-yugoslav-wars.html#review-2021-ristanovic-iluzija-moci",
+      "zenodo": null,
+      "wikidata": null,
+      "cobiss": null,
+      "cluster": null,
+      "status": "checked",
+      "openalex_work_id": "W3206875096"
     }
   ]
 }

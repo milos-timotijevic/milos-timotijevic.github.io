@@ -655,6 +655,12 @@
           "propertyID": "Wikidata",
           "value": "Q138007066",
           "url": "https://www.wikidata.org/wiki/Q138007066"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162452913",
+          "url": "https://openalex.org/W7162452913"
         }
       ],
       "sameAs": [
@@ -668,7 +674,9 @@
         "https://books.google.com/books?id=NARzMwEACAAJ",
         "https://openlibrary.org/works/OL23227475W",
         "https://openlibrary.org/books/OL31063323M",
-        "https://gateway-bayern.de/BV040355569"
+        "https://gateway-bayern.de/BV040355569",
+        "https://openalex.org/W7162452913",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city"
       ]
     },
     {
@@ -1621,6 +1629,12 @@
           "propertyID": "Open Library edition",
           "value": "OL23717321M",
           "url": "https://openlibrary.org/books/OL23717321M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162425871",
+          "url": "https://openalex.org/W7162425871"
         }
       ],
       "sameAs": [
@@ -1634,7 +1648,9 @@
         "https://search.worldcat.org/oclc/436221884",
         "https://search.worldcat.org/oclc/751431485",
         "https://www.loc.gov/item/2009449542/",
-        "https://openlibrary.org/books/OL23717321M"
+        "https://openlibrary.org/books/OL23717321M",
+        "https://openalex.org/W7162425871",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2008-kulturna-riznica-cacka"
       ],
       "associatedMedia": {
         "@type": "MediaObject",
@@ -2571,6 +2587,12 @@
           "propertyID": "OCLC",
           "value": "(OCoLC)1614951424",
           "url": "https://search.worldcat.org/oclc/1614951424"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163054231",
+          "url": "https://openalex.org/W7163054231"
         }
       ],
       "sameAs": [
@@ -2580,7 +2602,9 @@
         "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/173602825#full",
         "https://search.worldcat.org/isbn/9788651931850",
         "https://search.worldcat.org/oclc/1614951424",
-        "https://www.slglasnik.com/e-prodavnica/proizvod/nadezda-petrovic-zivot-i-umetnost-u-sluzbi-nacije/224543"
+        "https://www.slglasnik.com/e-prodavnica/proizvod/nadezda-petrovic-zivot-i-umetnost-u-sluzbi-nacije/224543",
+        "https://openalex.org/W7163054231",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-nadezda-petrovic-life-art-service-nation"
       ]
     },
     {
@@ -3367,6 +3391,12 @@
           "propertyID": "OCLC",
           "value": "1015543145",
           "url": "https://search.worldcat.org/oclc/1015543145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W6999879405",
+          "url": "https://openalex.org/W6999879405"
         }
       ],
       "sameAs": [
@@ -3377,7 +3407,9 @@
         "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/228185356#full",
         "https://www.loc.gov/item/2017384961/",
         "https://search.worldcat.org/oclc/1012492917",
-        "https://search.worldcat.org/oclc/1015543145"
+        "https://search.worldcat.org/oclc/1015543145",
+        "https://openalex.org/W6999879405",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2016-dragisa-vasic-serbian-national-idea"
       ],
       "subjectOf": [
         {
@@ -3536,6 +3568,12 @@
           "propertyID": "OCLC",
           "value": "1253432183",
           "url": "https://search.worldcat.org/oclc/1253432183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163058158",
+          "url": "https://openalex.org/W7163058158"
         }
       ],
       "sameAs": [
@@ -3546,7 +3584,9 @@
         "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/274061068#full",
         "https://www.loc.gov/item/2021394111/",
         "https://search.worldcat.org/oclc/1335710509",
-        "https://search.worldcat.org/oclc/1253432183"
+        "https://search.worldcat.org/oclc/1253432183",
+        "https://openalex.org/W7163058158",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-dragisa-vasic-serbian-national-idea"
       ]
     },
     {
@@ -4797,6 +4837,12 @@
           "propertyID": "OCLC",
           "value": "1576166420",
           "url": "https://search.worldcat.org/oclc/1576166420"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162396569",
+          "url": "https://openalex.org/W7162396569"
         }
       ],
       "sameAs": [
@@ -4811,7 +4857,9 @@
         "https://www.cacakmuzej.org.rs/nmuc_uio.2025.html",
         "https://www.cacakmuzej.org.rs/en/nmuc_uio.2025.html",
         "https://publikacije.doi.rs/monographs/6/",
-        "https://www.academia.edu/128576007"
+        "https://www.academia.edu/128576007",
+        "https://openalex.org/W7162396569",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-usklici-iskrenog-odusevljenja"
       ],
       "encoding": {
         "@type": "MediaObject",
@@ -5890,6 +5938,12 @@
           "propertyID": "Open Library edition",
           "value": "OL24543479M",
           "url": "https://openlibrary.org/books/OL24543479M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162859054",
+          "url": "https://openalex.org/W7162859054"
         }
       ],
       "sameAs": [
@@ -5901,7 +5955,9 @@
         "https://search.worldcat.org/oclc/645262003",
         "https://books.google.com/books?id=uTsvcgAACAAJ",
         "https://openlibrary.org/books/OL24543479M",
-        "https://www.academia.edu/30437764/%D0%92%D0%B5%D0%BA_%D1%81%D1%83%D0%BC%D1%9A%D0%B5_%D1%80%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D0%BE%D0%B7%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D1%87%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BA%D1%80%D0%B0%D1%98%D1%83_1886_2008"
+        "https://www.academia.edu/30437764/%D0%92%D0%B5%D0%BA_%D1%81%D1%83%D0%BC%D1%9A%D0%B5_%D1%80%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D0%BE%D0%B7%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D1%87%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BA%D1%80%D0%B0%D1%98%D1%83_1886_2008",
+        "https://openalex.org/W7162859054",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008"
       ]
     },
     {
@@ -7107,6 +7163,12 @@
           "propertyID": "ISBN-13",
           "value": "978-86-519-2606-1",
           "url": "https://search.worldcat.org/isbn/9788651926061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7030251711",
+          "url": "https://openalex.org/W7030251711"
         }
       ],
       "sameAs": [
@@ -7118,7 +7180,9 @@
         "https://search.worldcat.org/oclc/1227934650",
         "https://openlibrary.org/books/OL44037601M",
         "https://search.worldcat.org/isbn/9788651926061",
-        "https://www.slglasnik.com/e-prodavnica/proizvod/misija-halijard-1943-1944/126787"
+        "https://www.slglasnik.com/e-prodavnica/proizvod/misija-halijard-1943-1944/126787",
+        "https://openalex.org/W7030251711",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2020-operation-halyard-war-propaganda-the-bombing-of-serbian-cities-and-the"
       ],
       "associatedMedia": {
         "@type": "MediaObject",
@@ -8619,13 +8683,21 @@
           "propertyID": "COBISS.SR-ID",
           "value": "153675785",
           "url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785#full"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162408466",
+          "url": "https://openalex.org/W7162408466"
         }
       ],
       "sameAs": [
         "https://www.wikidata.org/wiki/Q138426939",
         "https://doi.org/10.65627/nmuc_ok_manastiri.2024",
         "https://zenodo.org/records/20524924",
-        "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785#full"
+        "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785#full",
+        "https://openalex.org/W7162408466",
+        "https://milos-timotijevic.github.io/data/publications.jsonld#book-2024-ok-manastiri"
       ],
       "exampleOfWork": {
         "@id": "https://milos-timotijevic.github.io/books/manastiri-ovcarsko-kablarske-klisure.html#work"
@@ -9191,23 +9263,23 @@
         },
         {
           "@type": "PropertyValue",
-          "propertyID": "OpenAlex",
-          "value": "W7238837395",
-          "url": "https://openalex.org/W7238837395"
-        },
-        {
-          "@type": "PropertyValue",
           "propertyID": "COBISS.SR-ID",
           "value": "205167369",
           "url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7238837395",
+          "url": "https://openalex.org/W7238837395"
         }
       ],
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142166027",
-        "https://openalex.org/W7238837395",
         "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369",
         "https://doi.org/10.21301/eap.v21i3.9",
-        "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889"
+        "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889",
+        "https://openalex.org/W7238837395"
       ],
       "pageStart": "955",
       "pageEnd": "980",
@@ -9307,12 +9379,23 @@
       "@type": "Dataset",
       "name": "Local Modernity and Symbolic Power in Southeast Europe: A Historiography-Based Knowledge Graph",
       "alternateName": "Локална модерност и симболичка моћ у Југоисточној Европи: граф знања заснован на историографији",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "DOI",
-        "value": "10.7910/DVN/LYPAQH"
-      },
-      "sameAs": "https://www.wikidata.org/entity/Q142312195",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.7910/DVN/LYPAQH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7240247442",
+          "url": "https://openalex.org/W7240247442"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q142312195",
+        "https://openalex.org/W7240247442"
+      ],
       "url": "https://doi.org/10.7910/DVN/LYPAQH",
       "datePublished": "2026-11-27",
       "version": "1.0",
@@ -9452,6 +9535,18 @@
           "@type": "DataDownload",
           "name": "doi-list.csv",
           "contentUrl": "https://milos-timotijevic.github.io/data/doi-list.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "openalex-links.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/openalex-links.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "openalex-redirects.csv",
+          "contentUrl": "https://milos-timotijevic.github.io/data/openalex-redirects.csv",
           "encodingFormat": "text/csv"
         }
       ],
@@ -9894,7 +9989,231 @@
         "@type": "DataDownload",
         "encodingFormat": "application/ld+json",
         "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld"
-      }
+      },
+      "hasPart": [
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2019-finansije-jvuo-u-srbiji-1941-1944"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-tramvaj-fijaker-bicikl-okupirani-beograd-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2025-ritual-and-politics-the-register-of-godparenthood-of-king-alexander-i"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-heroization-of-the-painter-nadezda-petrovic-1915-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-usklici-iskrenog-odusevljenja"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2024-ok-manastiri"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2008-kulturna-riznica-cacka"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2021-hram-vaznesenja-gospodnjeg-u-cacku"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#catalogue-2013-cacak-in-the-era-of-socialism-1944-1990-photography-as-a-representatio"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2006-the-sokol-movement-in-cacak-1910-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2001-politics-art-and-the-creation-of-traditions-the-erection-of-the-nadezd"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-brave-partisans-evil-chetniks"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2022-myths-of-recent-serbian-history"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2020-operation-halyard-war-propaganda-the-bombing-of-serbian-cities-and-the"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2018-zlato-cetnika-i-partizana-2018"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2015-zvonko-vuckovic-ratna-biografija"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2016-dragisa-vasic-serbian-national-idea"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2023-cacak-grad-kosarke"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-nadezda-petrovic-life-art-service-nation"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-dragisa-vasic-serbian-national-idea"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-memorial-book-of-those-killed-in-the-wars-of-1991-2000-from-the-kralje"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2014-ravna-gora"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2022-interwar-attitudes-bishop-nikolaj-velimirovic-communists"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2018-plavi-horizonti-radojko-nikolic"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2023-rulers-and-towns-the-press-on-the-visits-of-the-obrenovic-and-karadjor"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2024-ephemeral-spectacle-and-princely-visits-of-prince-mihailo-obrenovic-to"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2022-miroslav-jovanovic-drustvena-istorija"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2007-grad-u-unutrasnjosti"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2016-battle-of-ljubic-in-official-representative-culture-of-cacak-in-the-19"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-the-cult-of-saints-places-of-remembrance-and-political-myths-example-o"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2014-suffering-and-rescue-of-jews-in-cacak-and-its-surroundings-1941-1944"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-monastery-of-stjenik-at-the-foot-of-jelica-mountain-real-and-invented"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2021-vojnici-smrt-nadgrobna-obelezja-2021-pun-rad"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2023-red-or-holy-russia-a-comparison-of-miroslav-krlezas-and-dragisa-vasics"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-nazivi-ulica-cacka-1893-1992"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2013-spomen-kosturnica-centralni-trg-cacak-1945-1955"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2007-storm-winds-blew-bishop-nikolaj-velimirovics-attitudes-toward-jews-lib"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2018-sudbina-srebra-uzicke-republike"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-u-lavirintu-unutrasnjih-granica"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-prvi-gradjanin-male-varosi"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1997-opstinska-vlast-cacak-izmedju-dva-rata"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-predsednici-opstine-cacak-1944-2010"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference-paper-2019-gradski-centar-arhitektonsko-nasledje-socijalizma-cacak"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1999-cacak-predvecerje-drugog-svetskog-rata-1938-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2010-industrijalizacija-cacka-1944-1956"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2007-prostitucija-u-cacku-tokom-xx-veka"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2023-kosarka-konstrukcija-lokalnog-identiteta-cacka"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-cacak-pod-okupacijom-1941-1944-privreda-drustvo"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference-paper-2021-dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2020-nebeski-znaci-zemaljske-prilike-srbija-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2019-jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2021-the-city-and-occupation-everyday-life-in-cacak-in-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2015-zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2003-woman-and-war-the-other-side-of-the-occupation-1941-1945-in-the-cacak"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-deca-svetog-save-zavetna-zajednica"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#catalogue-2015-seventy-years-since-the-victory-over-fascism-1945-2015"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-krv-medju-bracom-kriminal-sela-okupirana-srbija-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-permanent-museum-exhibition-uprisings-and-wars-1804-1941-in-the-reside"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2013-sest-decenija-rada-narodnog-muzeja-cacak-1952-2012"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-history-department-of-the-national-museum-in-cacak-development-and-str"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-icon-halyard-an-example-of-contemporary-construction-of-the-serbian-am"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1998-the-balkan-alliance-1953-1954-and-the-yugoslav-media-image-of-the-poli"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-pavlovic-dnevnik"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-jastrebov"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-kopaonik-zupa-rasina"
+        },
+        {
+          "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2021-ristanovic-iluzija-moci"
+        }
+      ]
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/urban/v2/#dataset",
@@ -9911,6 +10230,2482 @@
         "@id": "https://milos-timotijevic.github.io/data/#catalog"
       },
       "identifier": "KG-URBAN-002"
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2019-finansije-jvuo-u-srbiji-1941-1944",
+      "@type": "ScholarlyArticle",
+      "name": "Financing of the Yugoslav Army in the Fatherland of General Mihailović in Serbia, 1941–1944",
+      "identifier": [
+        "article-2019-finansije-jvuo-u-srbiji-1941-1944",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.29362/IST20VEKA.2019.2.TIM.137-156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 277493516"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W2964384548",
+          "url": "https://openalex.org/W2964384548"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138654699",
+        "https://openalex.org/W2964384548",
+        "https://milos-timotijevic.github.io/articles/finansije-jvuo-u-srbiji-1941-1944.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/finansije-jvuo-u-srbiji-1941-1944.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-tramvaj-fijaker-bicikl-okupirani-beograd-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Tram, carriage and bicycle: Everyday traffic in occupied Belgrade in 1941",
+      "identifier": [
+        "article-2021-tramvaj-fijaker-bicikl-okupirani-beograd-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.31212/tokovi.2021.2.mil.39-64"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 44679433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W3198621285",
+          "url": "https://openalex.org/W3198621285"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138654626",
+        "https://openalex.org/W3198621285",
+        "https://milos-timotijevic.github.io/articles/tramvaj-fijaker-bicikl-okupirani-beograd-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/tramvaj-fijaker-bicikl-okupirani-beograd-1941.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2025-ritual-and-politics-the-register-of-godparenthood-of-king-alexander-i",
+      "@type": "ScholarlyArticle",
+      "name": "Ritual and Politics: The Register of Godparenthood of King Alexander I Karađorđević (1921–1934)",
+      "identifier": [
+        "article-2025-ritual-and-politics-the-register-of-godparenthood-of-king-alexander-i",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/ZRNMUC.2025.55.6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20555510"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 167759881"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7135401852",
+          "url": "https://openalex.org/W7135401852"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138470911",
+        "https://openalex.org/W7135401852",
+        "https://milos-timotijevic.github.io/articles/ritual-politika-knjiga-kumstva.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/ritual-politika-knjiga-kumstva.html",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-heroization-of-the-painter-nadezda-petrovic-1915-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Heroization of the Painter Nadežda Petrović (1915–1941)",
+      "identifier": [
+        "article-2026-heroization-of-the-painter-nadezda-petrovic-1915-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.31212/tokovi.2026.1.tim.125-152"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20555310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 192672521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7160095980",
+          "url": "https://openalex.org/W7160095980"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139593533",
+        "https://openalex.org/W7160095980",
+        "https://milos-timotijevic.github.io/articles/heroizacija-nadezde-petrovic.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/heroizacija-nadezde-petrovic.html",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-usklici-iskrenog-odusevljenja",
+      "@type": "Book",
+      "name": "Exclamations of Sincere Enthusiasm: The Ephemeral Spectacle and the Journey of King Alexander and Queen Draga Obrenović in 1901",
+      "identifier": [
+        "book-2025-usklici-iskrenog-odusevljenja",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/nmuc_uio.2025"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 162860041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162396569",
+          "url": "https://openalex.org/W7162396569"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138005790",
+        "https://openalex.org/W7162396569",
+        "https://milos-timotijevic.github.io/books/usklici-iskrenog-odusevljenja.html#edition-2025"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/usklici-iskrenog-odusevljenja.html",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2024-ok-manastiri",
+      "@type": "Book",
+      "name": "Monasteries of the Ovčar-Kablar Gorge",
+      "identifier": [
+        "book-2024-ok-manastiri",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/nmuc_ok_manastiri.2024"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 153675785"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162408466",
+          "url": "https://openalex.org/W7162408466"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138425264",
+        "https://openalex.org/W7162408466",
+        "https://milos-timotijevic.github.io/books/manastiri-ovcarsko-kablarske-klisure.html#edition-2024"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/manastiri-ovcarsko-kablarske-klisure.html",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2008-kulturna-riznica-cacka",
+      "@type": "Book",
+      "name": "Cultural Treasury of Čačak: From Prehistory to the Present Time",
+      "identifier": [
+        "book-2008-kulturna-riznica-cacka",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/nmuc_krcacak.2008"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 148226060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162425871",
+          "url": "https://openalex.org/W7162425871"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139055651",
+        "https://openalex.org/W7162425871",
+        "https://milos-timotijevic.github.io/books/kulturna-riznica-cacka.html#edition-2008"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/kulturna-riznica-cacka.html",
+      "datePublished": "2008",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city",
+      "@type": "Book",
+      "name": "Modernization of the Balkan City (1944–1989): A Comparative Analysis of the Development of Čačak and Blagoevgrad in the Socialist Era",
+      "identifier": [
+        "book-2012-balkan-city",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/nmuc_balkan_city.2012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 189046028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162452913",
+          "url": "https://openalex.org/W7162452913"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138007034",
+        "https://openalex.org/W7162452913",
+        "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html#edition-2012"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/modernizacija-balkanskog-grada.html",
+      "datePublished": "2012",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2021-hram-vaznesenja-gospodnjeg-u-cacku",
+      "@type": "Book",
+      "name": "The Church of the Holy Ascension of Christ in Čačak",
+      "identifier": [
+        "book-2021-hram-vaznesenja-gospodnjeg-u-cacku",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/nmuc_hram_cacak.2021"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 30891017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162468026",
+          "url": "https://openalex.org/W7162468026"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139064421",
+        "https://openalex.org/W7162468026",
+        "https://milos-timotijevic.github.io/books/hram-vaznesenja-gospodnjeg-u-cacku.html#edition-2021"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/hram-vaznesenja-gospodnjeg-u-cacku.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008",
+      "@type": "Book",
+      "name": "A Century of Doubt: Religious Life in the Čačak District, 1886–2008",
+      "identifier": [
+        "book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20465231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 168998412"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162859054",
+          "url": "https://openalex.org/W7162859054"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139303677",
+        "https://openalex.org/W7162859054",
+        "https://milos-timotijevic.github.io/books/vek-sumnje-religioznost.html#edition-2009"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/vek-sumnje-religioznost.html",
+      "datePublished": "2009",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#catalogue-2013-cacak-in-the-era-of-socialism-1944-1990-photography-as-a-representatio",
+      "@type": "Book",
+      "name": "Čačak in the Era of Socialism (1944–1990): Photography as a Representation of Political Power",
+      "identifier": [
+        "catalogue-2013-cacak-in-the-era-of-socialism-1944-1990-photography-as-a-representatio",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20463894"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 198796556"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162867545",
+          "url": "https://openalex.org/W7162867545"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139332468",
+        "https://openalex.org/W7162867545",
+        "https://milos-timotijevic.github.io/catalogues/cacak-u-doba-socijalizma.html#catalogue"
+      ],
+      "url": "https://milos-timotijevic.github.io/catalogues/cacak-u-doba-socijalizma.html",
+      "datePublished": "2013",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2006-the-sokol-movement-in-cacak-1910-1941",
+      "@type": "Book",
+      "name": "The Sokol Movement in Čačak, 1910–1941",
+      "identifier": [
+        "book-2006-the-sokol-movement-in-cacak-1910-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20465407"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 133083404"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7071298086",
+          "url": "https://openalex.org/W7071298086"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139255236",
+        "https://openalex.org/W7071298086",
+        "https://milos-timotijevic.github.io/books/sokoli-cacka.html#edition-2006"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/sokoli-cacka.html",
+      "datePublished": "2006",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2001-politics-art-and-the-creation-of-traditions-the-erection-of-the-nadezd",
+      "@type": "ScholarlyArticle",
+      "name": "Politics, Art and the Creation of Traditions: The Erection of the Nadežda Petrović Monument in Čačak in 1955",
+      "identifier": [
+        "article-2001-politics-art-and-the-creation-of-traditions-the-erection-of-the-nadezd",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20459219"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 102126348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162876831",
+          "url": "https://openalex.org/W7162876831"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138824150",
+        "https://openalex.org/W7162876831",
+        "https://milos-timotijevic.github.io/articles/politika-umetnost-stvaranje-tradicija.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/politika-umetnost-stvaranje-tradicija.html",
+      "datePublished": "2001",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-brave-partisans-evil-chetniks",
+      "@type": "Book",
+      "name": "“Brave” Partisans and “Evil” Chetniks: Studies on Serbia in the Second World War, 1941–1945",
+      "identifier": [
+        "book-2019-brave-partisans-evil-chetniks",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20476032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 276209676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7029133071",
+          "url": "https://openalex.org/W7029133071"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139385880",
+        "https://openalex.org/W7029133071",
+        "https://milos-timotijevic.github.io/books/brave-partisans-evil-chetniks.html#edition-2019"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/brave-partisans-evil-chetniks.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2022-myths-of-recent-serbian-history",
+      "@type": "Book",
+      "name": "Myths of Recent Serbian History",
+      "identifier": [
+        "book-2022-myths-of-recent-serbian-history",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20476296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 59304713"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162934445",
+          "url": "https://openalex.org/W7162934445"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139439391",
+        "https://openalex.org/W7162934445",
+        "https://milos-timotijevic.github.io/books/mitovi-novije-srpske-istorije.html#edition-2022"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/mitovi-novije-srpske-istorije.html",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2020-operation-halyard-war-propaganda-the-bombing-of-serbian-cities-and-the",
+      "@type": "Book",
+      "name": "Operation “Halyard”: War Propaganda, the Bombing of Serbian Cities, and the Evacuation of Allied Airmen, 1943–1944",
+      "identifier": [
+        "book-2020-operation-halyard-war-propaganda-the-bombing-of-serbian-cities-and-the",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20476861"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 18599689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7030251711",
+          "url": "https://openalex.org/W7030251711"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139412435",
+        "https://openalex.org/W7030251711",
+        "https://milos-timotijevic.github.io/books/misija-halyard.html#edition-2020"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/misija-halyard.html",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2018-zlato-cetnika-i-partizana-2018",
+      "@type": "Book",
+      "name": "Gold of the Chetniks and Partisans: Deconstruction of a Myth — Finances and Resistance to the Occupier in Serbia and Yugoslavia 1941–1945",
+      "identifier": [
+        "book-2018-zlato-cetnika-i-partizana-2018",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20476473"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 264422156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7162943491",
+          "url": "https://openalex.org/W7162943491"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138658723",
+        "https://openalex.org/W7162943491",
+        "https://milos-timotijevic.github.io/books/zlato-cetnika-i-partizana.html#book"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/zlato-cetnika-i-partizana.html",
+      "datePublished": "2018",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2015-zvonko-vuckovic-ratna-biografija",
+      "@type": "Book",
+      "name": "Zvonko Vučković: A Wartime Biography 1941–1944: A Debate on the Problems of Past and Present",
+      "identifier": [
+        "book-2015-zvonko-vuckovic-ratna-biografija",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20474925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 216279820"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7025703160",
+          "url": "https://openalex.org/W7025703160"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139378954",
+        "https://openalex.org/W7025703160",
+        "https://milos-timotijevic.github.io/books/zvonko-vuckovic-ratna-biografija.html#edition-2015"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/zvonko-vuckovic-ratna-biografija.html",
+      "datePublished": "2015",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2016-dragisa-vasic-serbian-national-idea",
+      "@type": "Book",
+      "name": "Dragiša Vasić (1885–1945) and the Serbian National Idea",
+      "identifier": [
+        "book-2016-dragisa-vasic-serbian-national-idea",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20483702"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 228185356"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W6999879405",
+          "url": "https://openalex.org/W6999879405"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138006665",
+        "https://openalex.org/W6999879405",
+        "https://milos-timotijevic.github.io/books/dragisa-vasic-serbian-national-idea.html#edition-2016"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/dragisa-vasic-serbian-national-idea.html",
+      "datePublished": "2016",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2023-cacak-grad-kosarke",
+      "@type": "Book",
+      "name": "How Čačak Became the City of Basketball, 1945–1969: Sport and Identity",
+      "identifier": [
+        "book-2023-cacak-grad-kosarke",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20484571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 117395977"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7010664332",
+          "url": "https://openalex.org/W7010664332"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139439617",
+        "https://openalex.org/W7010664332",
+        "https://milos-timotijevic.github.io/books/kako-je-cacak-postao-grad-kosarke.html#edition-2023"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/kako-je-cacak-postao-grad-kosarke.html",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-nadezda-petrovic-life-art-service-nation",
+      "@type": "Book",
+      "name": "Nadežda Petrović: Life and Art in the Service of the Nation",
+      "identifier": [
+        "book-2025-nadezda-petrovic-life-art-service-nation",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20483989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 173602825"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163054231",
+          "url": "https://openalex.org/W7163054231"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138001364",
+        "https://openalex.org/W7163054231",
+        "https://milos-timotijevic.github.io/books/nadezda-petrovic-life-art-service-nation.html#edition-2025"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/nadezda-petrovic-life-art-service-nation.html",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-dragisa-vasic-serbian-national-idea",
+      "@type": "Book",
+      "name": "Dragiša Vasić and the Serbian National Idea",
+      "identifier": [
+        "book-2019-dragisa-vasic-serbian-national-idea",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20483785"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 274061068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163058158",
+          "url": "https://openalex.org/W7163058158"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138006665",
+        "https://openalex.org/W7163058158",
+        "https://milos-timotijevic.github.io/books/dragisa-vasic-serbian-national-idea.html#edition-2019"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/dragisa-vasic-serbian-national-idea.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-memorial-book-of-those-killed-in-the-wars-of-1991-2000-from-the-kralje",
+      "@type": "Book",
+      "name": "Memorial Book of Those Killed in the Wars of 1991–2000 from the Kraljevo Area",
+      "identifier": [
+        "book-2019-memorial-book-of-those-killed-in-the-wars-of-1991-2000-from-the-kralje",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20506260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 274586892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163137631",
+          "url": "https://openalex.org/W7163137631"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139393885",
+        "https://openalex.org/W7163137631",
+        "https://milos-timotijevic.github.io/books/spomenica-poginulih-kraljevo.html#edition-2019"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/spomenica-poginulih-kraljevo.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2014-ravna-gora",
+      "@type": "Book",
+      "name": "Ravna gora",
+      "identifier": [
+        "book-2014-ravna-gora",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20506529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 207875596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7049613778",
+          "url": "https://openalex.org/W7049613778"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139175311",
+        "https://openalex.org/W7049613778",
+        "https://milos-timotijevic.github.io/books/ravna-gora.html#edition-2014"
+      ],
+      "url": "https://milos-timotijevic.github.io/books/ravna-gora.html",
+      "datePublished": "2014",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2022-interwar-attitudes-bishop-nikolaj-velimirovic-communists",
+      "@type": "ScholarlyArticle",
+      "name": "Interwar Attitudes of Bishop Nikolaj Velimirović toward the Communists",
+      "identifier": [
+        "conference_paper-2022-interwar-attitudes-bishop-nikolaj-velimirovic-communists",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20546789"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 122675209"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163535452",
+          "url": "https://openalex.org/W7163535452"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138841640",
+        "https://openalex.org/W7163535452",
+        "https://milos-timotijevic.github.io/conference-papers/interwar-attitudes-bishop-nikolaj-velimirovic-communists.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/interwar-attitudes-bishop-nikolaj-velimirovic-communists.html",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2018-plavi-horizonti-radojko-nikolic",
+      "@type": "Chapter",
+      "name": "Blue Horizons of Radojko Nikolić: From Microhistory to Social Anthropology",
+      "identifier": [
+        "book-chapter-2018-plavi-horizonti-radojko-nikolic",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20540729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 261062156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163536789",
+          "url": "https://openalex.org/W7163536789"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138872779",
+        "https://openalex.org/W7163536789",
+        "https://milos-timotijevic.github.io/book-chapters/plavi-horizonti-radojko-nikolic.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-chapters/plavi-horizonti-radojko-nikolic.html",
+      "datePublished": "2018",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2023-rulers-and-towns-the-press-on-the-visits-of-the-obrenovic-and-karadjor",
+      "@type": "ScholarlyArticle",
+      "name": "Rulers and Towns: The Press on the Visits of the Obrenović and Karađorđević Dynasties to Kraljevo, Čačak, and Gornji Milanovac",
+      "identifier": [
+        "conference_paper-2023-rulers-and-towns-the-press-on-the-visits-of-the-obrenovic-and-karadjor",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20541672"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 119857673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163541698",
+          "url": "https://openalex.org/W7163541698"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138747994",
+        "https://openalex.org/W7163541698",
+        "https://milos-timotijevic.github.io/conference-papers/vladari-i-varosi.html#chapter"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/vladari-i-varosi.html",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2024-ephemeral-spectacle-and-princely-visits-of-prince-mihailo-obrenovic-to",
+      "@type": "ScholarlyArticle",
+      "name": "Ephemeral Spectacle: The Official Visits of Prince Mihailo Obrenović to Serbian Towns",
+      "identifier": [
+        "conference_paper-2024-ephemeral-spectacle-and-princely-visits-of-prince-mihailo-obrenovic-to",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20546645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 162265609"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163552302",
+          "url": "https://openalex.org/W7163552302"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138744868",
+        "https://openalex.org/W7163552302",
+        "https://milos-timotijevic.github.io/conference-papers/efemerni-spektakl-knez-mihailo.html#chapter"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/efemerni-spektakl-knez-mihailo.html",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2022-miroslav-jovanovic-drustvena-istorija",
+      "@type": "Chapter",
+      "name": "Miroslav Jovanović and Social History",
+      "identifier": [
+        "book-chapter-2022-miroslav-jovanovic-drustvena-istorija",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20540231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 74423561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163568543",
+          "url": "https://openalex.org/W7163568543"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138872140",
+        "https://openalex.org/W7163568543",
+        "https://milos-timotijevic.github.io/book-chapters/miroslav-jovanovic-drustvena-istorija.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-chapters/miroslav-jovanovic-drustvena-istorija.html",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2007-grad-u-unutrasnjosti",
+      "@type": "Chapter",
+      "name": "Town in the Interior: Forms, Spaces and Boundaries of Private and Public in the 20th Century",
+      "identifier": [
+        "book-chapter-2007-grad-u-unutrasnjosti",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20539190"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 144421132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163588429",
+          "url": "https://openalex.org/W7163588429"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138862911",
+        "https://openalex.org/W7163588429",
+        "https://milos-timotijevic.github.io/book-chapters/grad-u-unutrasnjosti.html#chapter"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-chapters/grad-u-unutrasnjosti.html",
+      "datePublished": "2007",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2016-battle-of-ljubic-in-official-representative-culture-of-cacak-in-the-19",
+      "@type": "ScholarlyArticle",
+      "name": "The Battle of Ljubić in the Official Representative Culture of Čačak in the 19th and 20th Centuries",
+      "identifier": [
+        "conference_paper-2016-battle-of-ljubic-in-official-representative-culture-of-cacak-in-the-19",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20551239"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 225112332"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163648505",
+          "url": "https://openalex.org/W7163648505"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138748192",
+        "https://openalex.org/W7163648505",
+        "https://milos-timotijevic.github.io/conference-papers/boj-na-ljubicu-reprezentativna-kultura-cacka.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/boj-na-ljubicu-reprezentativna-kultura-cacka.html",
+      "datePublished": "2016",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-the-cult-of-saints-places-of-remembrance-and-political-myths-example-o",
+      "@type": "ScholarlyArticle",
+      "name": "The Cult of Saints, Sites of Memory, and Political Myths: The Example of Vujan Monastery, the Burial Church of the Lunjevica Family",
+      "identifier": [
+        "article-2016-the-cult-of-saints-places-of-remembrance-and-political-myths-example-o",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20556472"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 228923148"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163660889",
+          "url": "https://openalex.org/W7163660889"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138480439",
+        "https://openalex.org/W7163660889",
+        "https://milos-timotijevic.github.io/articles/kult-svetitelja-mesta-secanja-politicki-mitovi-vujan.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/kult-svetitelja-mesta-secanja-politicki-mitovi-vujan.html",
+      "datePublished": "2016",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2014-suffering-and-rescue-of-jews-in-cacak-and-its-surroundings-1941-1944",
+      "@type": "ScholarlyArticle",
+      "name": "Suffering and Rescue of Jews in Čačak and Its Surroundings, 1941–1944",
+      "identifier": [
+        "article-2014-suffering-and-rescue-of-jews-in-cacak-and-its-surroundings-1941-1944",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20561637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 219619340"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W6996858615",
+          "url": "https://openalex.org/W6996858615"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139550037",
+        "https://openalex.org/W6996858615",
+        "https://milos-timotijevic.github.io/articles/stradanje-spasavanje-jevreja-cacak-1941-1944.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/stradanje-spasavanje-jevreja-cacak-1941-1944.html",
+      "datePublished": "2014",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-monastery-of-stjenik-at-the-foot-of-jelica-mountain-real-and-invented",
+      "@type": "ScholarlyArticle",
+      "name": "Monastery of Stjenik at the Foot of Jelica Mountain: Real and Invented Traditions",
+      "identifier": [
+        "article-2008-monastery-of-stjenik-at-the-foot-of-jelica-mountain-real-and-invented",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20560203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 157060620"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163663068",
+          "url": "https://openalex.org/W7163663068"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139512370",
+        "https://openalex.org/W7163663068",
+        "https://milos-timotijevic.github.io/articles/manastir-stjenik-pod-jelicom.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/manastir-stjenik-pod-jelicom.html",
+      "datePublished": "2008",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2021-vojnici-smrt-nadgrobna-obelezja-2021-pun-rad",
+      "@type": "ScholarlyArticle",
+      "name": "Soldiers, Death and Tombstone Markings: Private Memories of the Great War in Western Serbia",
+      "identifier": [
+        "conference_paper-2021-vojnici-smrt-nadgrobna-obelezja-2021-pun-rad",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20551331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 53868553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163674533",
+          "url": "https://openalex.org/W7163674533"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138839085",
+        "https://openalex.org/W7163674533",
+        "https://milos-timotijevic.github.io/conference-papers/vojnici-smrt-nadgrobna-obelezja-veliki-rat.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/vojnici-smrt-nadgrobna-obelezja-veliki-rat.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2023-red-or-holy-russia-a-comparison-of-miroslav-krlezas-and-dragisa-vasics",
+      "@type": "ScholarlyArticle",
+      "name": "‘Red’ or ‘Holy’ Russia: A Comparison of Miroslav Krleža’s and Dragiša Vasić’s Travelogues on the First Country of Socialism",
+      "identifier": [
+        "conference_paper-2023-red-or-holy-russia-a-comparison-of-miroslav-krlezas-and-dragisa-vasics",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20551100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 116014089"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163674865",
+          "url": "https://openalex.org/W7163674865"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138824430",
+        "https://openalex.org/W7163674865",
+        "https://milos-timotijevic.github.io/conference-papers/crvena-ili-sveta-rusija-krleza-vasic.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/crvena-ili-sveta-rusija-krleza-vasic.html",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-nazivi-ulica-cacka-1893-1992",
+      "@type": "ScholarlyArticle",
+      "name": "The Street Names of Čačak, 1893–1992: A Century of Constructing Collective Identity",
+      "identifier": [
+        "article-2000-nazivi-ulica-cacka-1893-1992",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20562154"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 93029132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163696277",
+          "url": "https://openalex.org/W7163696277"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139555830",
+        "https://openalex.org/W7163696277",
+        "https://milos-timotijevic.github.io/articles/nazivi-ulica-cacka-1893-1992.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/nazivi-ulica-cacka-1893-1992.html",
+      "datePublished": "2000",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2013-spomen-kosturnica-centralni-trg-cacak-1945-1955",
+      "@type": "ScholarlyArticle",
+      "name": "“Although You Are Not Physically Alive, You Radiate Upon Us Like Living Beings”: The Construction of the Memorial Ossuary and the Shaping of the Central Square in Čačak, 1945–1955",
+      "identifier": [
+        "article-2013-spomen-kosturnica-centralni-trg-cacak-1945-1955",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20561998"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 211321100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163711798",
+          "url": "https://openalex.org/W7163711798"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139569304",
+        "https://openalex.org/W7163711798",
+        "https://milos-timotijevic.github.io/articles/spomen-kosturnica-centralni-trg-cacak-1945-1955.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/spomen-kosturnica-centralni-trg-cacak-1945-1955.html",
+      "datePublished": "2013",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2007-storm-winds-blew-bishop-nikolaj-velimirovics-attitudes-toward-jews-lib",
+      "@type": "ScholarlyArticle",
+      "name": "“Storm Winds Blew”: Bishop Nikolaj Velimirović’s Attitudes toward Jews, Liberalism, Communism, and Nazism in the Žiča Eparchy Press before World War II",
+      "identifier": [
+        "article-2007-storm-winds-blew-bishop-nikolaj-velimirovics-attitudes-toward-jews-lib",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20560394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 153334796"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163713999",
+          "url": "https://openalex.org/W7163713999"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139514358",
+        "https://openalex.org/W7163713999",
+        "https://milos-timotijevic.github.io/articles/dunuli-su-vihorni-vetrovi-nikolaj-velimirovic.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/dunuli-su-vihorni-vetrovi-nikolaj-velimirovic.html",
+      "datePublished": "2007",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2018-sudbina-srebra-uzicke-republike",
+      "@type": "ScholarlyArticle",
+      "name": "Destiny of Silver from the Republic of Užice",
+      "identifier": [
+        "article-2018-sudbina-srebra-uzicke-republike",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20569174"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 272156940"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163746082",
+          "url": "https://openalex.org/W7163746082"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139540111",
+        "https://openalex.org/W7163746082",
+        "https://milos-timotijevic.github.io/articles/sudbina-srebra-uzicke-republike.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/sudbina-srebra-uzicke-republike.html",
+      "datePublished": "2018",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-u-lavirintu-unutrasnjih-granica",
+      "@type": "ScholarlyArticle",
+      "name": "In the Labyrinth within Internal Boundaries: Location of Čačak in the Territorial Division of Serbia, 1804–2009",
+      "identifier": [
+        "article-2008-u-lavirintu-unutrasnjih-granica",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20595403"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 170040844"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163867920",
+          "url": "https://openalex.org/W7163867920"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139569269",
+        "https://openalex.org/W7163867920",
+        "https://milos-timotijevic.github.io/articles/u-lavirintu-unutrasnjih-granica.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/u-lavirintu-unutrasnjih-granica.html",
+      "datePublished": "2008",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-prvi-gradjanin-male-varosi",
+      "@type": "ScholarlyArticle",
+      "name": "“First Citizen of a Small Town”: The Role of the Municipal President in the Local Power Elite during Socialism — The Case of Čačak",
+      "identifier": [
+        "article-2009-prvi-gradjanin-male-varosi",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20587704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 179034124"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163889930",
+          "url": "https://openalex.org/W7163889930"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139555900",
+        "https://openalex.org/W7163889930",
+        "https://milos-timotijevic.github.io/articles/prvi-gradjanin-male-varosi.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/prvi-gradjanin-male-varosi.html",
+      "datePublished": "2009",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1997-opstinska-vlast-cacak-izmedju-dva-rata",
+      "@type": "ScholarlyArticle",
+      "name": "Municipal Government in Čačak between the Two World Wars",
+      "identifier": [
+        "article-1997-opstinska-vlast-cacak-izmedju-dva-rata",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20594587"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 64025090"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163896426",
+          "url": "https://openalex.org/W7163896426"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139592921",
+        "https://openalex.org/W7163896426",
+        "https://milos-timotijevic.github.io/articles/opstinska-vlast-cacak-izmedju-dva-rata.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/opstinska-vlast-cacak-izmedju-dva-rata.html",
+      "datePublished": "1997",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-predsednici-opstine-cacak-1944-2010",
+      "@type": "ScholarlyArticle",
+      "name": "Presidents of the Municipality of Čačak (1944–2010)",
+      "identifier": [
+        "article-2009-predsednici-opstine-cacak-1944-2010",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20594974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 179033868"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163910095",
+          "url": "https://openalex.org/W7163910095"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139593166",
+        "https://openalex.org/W7163910095",
+        "https://milos-timotijevic.github.io/articles/predsednici-opstine-cacak-1944-2010.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/predsednici-opstine-cacak-1944-2010.html",
+      "datePublished": "2009",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference-paper-2019-gradski-centar-arhitektonsko-nasledje-socijalizma-cacak",
+      "@type": "ScholarlyArticle",
+      "name": "City Center and Architectural Heritage of Socialism: The Case of Čačak (1944–1990)",
+      "identifier": [
+        "conference-paper-2019-gradski-centar-arhitektonsko-nasledje-socijalizma-cacak",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20587526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 15226377"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163927563",
+          "url": "https://openalex.org/W7163927563"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138757156",
+        "https://openalex.org/W7163927563",
+        "https://milos-timotijevic.github.io/conference-papers/gradski-centar-arhitektonsko-nasledje-socijalizma-cacak.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/gradski-centar-arhitektonsko-nasledje-socijalizma-cacak.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1999-cacak-predvecerje-drugog-svetskog-rata-1938-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Čačak on the Eve of the Second World War, 1938–1941: Social, Economic, and Political Structure",
+      "identifier": [
+        "article-1999-cacak-predvecerje-drugog-svetskog-rata-1938-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20616690"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 88460300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163991425",
+          "url": "https://openalex.org/W7163991425"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139588128",
+        "https://openalex.org/W7163991425",
+        "https://milos-timotijevic.github.io/articles/cacak-predvecerje-drugog-svetskog-rata-1938-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/cacak-predvecerje-drugog-svetskog-rata-1938-1941.html",
+      "datePublished": "1999",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2010-industrijalizacija-cacka-1944-1956",
+      "@type": "ScholarlyArticle",
+      "name": "Industrialization of Čačak 1944–1956",
+      "identifier": [
+        "article-2010-industrijalizacija-cacka-1944-1956",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20621484"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 186198540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164121634",
+          "url": "https://openalex.org/W7164121634"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139588535",
+        "https://openalex.org/W7164121634",
+        "https://milos-timotijevic.github.io/articles/industrijalizacija-cacka-1944-1956.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/industrijalizacija-cacka-1944-1956.html",
+      "datePublished": "2010",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2007-prostitucija-u-cacku-tokom-xx-veka",
+      "@type": "ScholarlyArticle",
+      "name": "Prostitution in Čačak during the 20th Century",
+      "identifier": [
+        "article-2007-prostitucija-u-cacku-tokom-xx-veka",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20623542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 148784652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164182990",
+          "url": "https://openalex.org/W7164182990"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139500857",
+        "https://openalex.org/W7164182990",
+        "https://milos-timotijevic.github.io/articles/prostitucija-u-cacku-tokom-xx-veka.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/prostitucija-u-cacku-tokom-xx-veka.html",
+      "datePublished": "2007",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2023-kosarka-konstrukcija-lokalnog-identiteta-cacka",
+      "@type": "ScholarlyArticle",
+      "name": "Basketball and the Creation of the Local Identity of Čačak",
+      "identifier": [
+        "article-2023-kosarka-konstrukcija-lokalnog-identiteta-cacka",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20624010"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 129414665"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164204357",
+          "url": "https://openalex.org/W7164204357"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139487858",
+        "https://openalex.org/W7164204357",
+        "https://milos-timotijevic.github.io/articles/kosarka-konstrukcija-lokalnog-identiteta-cacka.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/kosarka-konstrukcija-lokalnog-identiteta-cacka.html",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-cacak-pod-okupacijom-1941-1944-privreda-drustvo",
+      "@type": "ScholarlyArticle",
+      "name": "Čačak under Occupation, 1941–1944: Economy and Society",
+      "identifier": [
+        "article-2000-cacak-pod-okupacijom-1941-1944-privreda-drustvo",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20621072"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 95980044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164209364",
+          "url": "https://openalex.org/W7164209364"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139549522",
+        "https://openalex.org/W7164209364",
+        "https://milos-timotijevic.github.io/articles/cacak-pod-okupacijom-1941-1944-privreda-drustvo.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/cacak-pod-okupacijom-1941-1944-privreda-drustvo.html",
+      "datePublished": "2000",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference-paper-2021-dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944",
+      "@type": "ScholarlyArticle",
+      "name": "“Come and Drink Serbian Blood, You Anglo-American Hyenas!”: The Allied Bombing of Serbia 1943–1944 and the Propaganda of the Collaborationist Press",
+      "identifier": [
+        "conference-paper-2021-dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20681588"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 53615113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164642464",
+          "url": "https://openalex.org/W7164642464"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138849395",
+        "https://openalex.org/W7164642464",
+        "https://milos-timotijevic.github.io/conference-papers/dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944-propaganda.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/dodjite-da-locete-srpsku-krv-saveznicko-bombardovanje-srbije-1943-1944-propaganda.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2020-nebeski-znaci-zemaljske-prilike-srbija-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Celestial Signs and Earth Conditions: Astronomical Phenomena, Meteorological Changes and Geological Activity in Serbia in 1941",
+      "identifier": [
+        "article-2020-nebeski-znaci-zemaljske-prilike-srbija-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20682186"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 35040265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164647652",
+          "url": "https://openalex.org/W7164647652"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139545635",
+        "https://openalex.org/W7164647652",
+        "https://milos-timotijevic.github.io/articles/nebeski-znaci-zemaljske-prilike-srbija-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/nebeski-znaci-zemaljske-prilike-srbija-1941.html",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2019-jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak",
+      "@type": "ScholarlyArticle",
+      "name": "The Yugoslav Army in the Fatherland and American Aviators: An Example of the Rescue and Evacuation of a B-24 Liberator Crew Crashed in the Village of Rakova near Čačak",
+      "identifier": [
+        "article-2019-jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20682771"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 14447625"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164652199",
+          "url": "https://openalex.org/W7164652199"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139413108",
+        "https://openalex.org/W7164652199",
+        "https://milos-timotijevic.github.io/articles/jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/jugoslovenska-vojska-u-otadzbini-americki-avijaticari-b24-liberator-rakova-cacak.html",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2021-the-city-and-occupation-everyday-life-in-cacak-in-1941",
+      "@type": "ScholarlyArticle",
+      "name": "The City and Occupation: Everyday Life in Čačak in 1941",
+      "identifier": [
+        "conference_paper-2021-the-city-and-occupation-everyday-life-in-cacak-in-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20677934"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 54238217"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164655070",
+          "url": "https://openalex.org/W7164655070"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138837172",
+        "https://openalex.org/W7164655070",
+        "https://milos-timotijevic.github.io/conference-papers/grad-i-okupacija-svakodnevni-zivot-cacka-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/conference-papers/grad-i-okupacija-svakodnevni-zivot-cacka-1941.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2015-zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja",
+      "@type": "ScholarlyArticle",
+      "name": "Zvonimir Zvonko Vučković (1916–2004): Biography, Documents, Memories",
+      "identifier": [
+        "article-2015-zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20682561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 227508236"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164656111",
+          "url": "https://openalex.org/W7164656111"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139385765",
+        "https://openalex.org/W7164656111",
+        "https://milos-timotijevic.github.io/articles/zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/zvonimir-zvonko-vuckovic-biografija-dokumenta-secanja.html",
+      "datePublished": "2015",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2003-woman-and-war-the-other-side-of-the-occupation-1941-1945-in-the-cacak",
+      "@type": "ScholarlyArticle",
+      "name": "Woman and War: The “Other Side” of the Occupation (1941–1945) in the Čačak Region",
+      "identifier": [
+        "article-2003-woman-and-war-the-other-side-of-the-occupation-1941-1945-in-the-cacak",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20678225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 120190220"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164658815",
+          "url": "https://openalex.org/W7164658815"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139497183",
+        "https://openalex.org/W7164658815",
+        "https://milos-timotijevic.github.io/articles/zena-i-rat-druga-strana-okupacije-1941-1945-cacanski-kraj.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/zena-i-rat-druga-strana-okupacije-1941-1945-cacanski-kraj.html",
+      "datePublished": "2003",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-deca-svetog-save-zavetna-zajednica",
+      "@type": "ScholarlyArticle",
+      "name": "The Children of Saint Sava: The Origin and Meaning of the Covenantal Community Among Serbs",
+      "identifier": [
+        "article-2021-deca-svetog-save-zavetna-zajednica",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20675171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164677826",
+          "url": "https://openalex.org/W7164677826"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139528747",
+        "https://openalex.org/W7164677826",
+        "https://milos-timotijevic.github.io/articles/deca-svetog-save-zavetna-zajednica.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/deca-svetog-save-zavetna-zajednica.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Scammers, Pickpockets and Prostitutes: Discourse of the Collaborationist Press About “Light” Forms of Crime in the Cities of Occupied Serbia in 1941",
+      "identifier": [
+        "article-2024-varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20688034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 81612297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164739978",
+          "url": "https://openalex.org/W7164739978"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139549448",
+        "https://openalex.org/W7164739978",
+        "https://milos-timotijevic.github.io/articles/varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941.html",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#catalogue-2015-seventy-years-since-the-victory-over-fascism-1945-2015",
+      "@type": "Book",
+      "name": "Seventy Years Since the Victory over Fascism (1945–2015)",
+      "identifier": [
+        "catalogue-2015-seventy-years-since-the-victory-over-fascism-1945-2015",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20687743"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 218287372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164742037",
+          "url": "https://openalex.org/W7164742037"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139378720",
+        "https://openalex.org/W7164742037",
+        "https://milos-timotijevic.github.io/catalogues/sedamdeset-godina-od-pobede-nad-fasizmom-1945-2015.html#catalogue"
+      ],
+      "url": "https://milos-timotijevic.github.io/catalogues/sedamdeset-godina-od-pobede-nad-fasizmom-1945-2015.html",
+      "datePublished": "2015",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-krv-medju-bracom-kriminal-sela-okupirana-srbija-1941",
+      "@type": "ScholarlyArticle",
+      "name": "“Blood Among Brothers”: Articles in Collaborationist Newspapers on Crime in the Villages of Occupied Serbia in 1941",
+      "identifier": [
+        "article-2021-krv-medju-bracom-kriminal-sela-okupirana-srbija-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20688306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 74203913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164751704",
+          "url": "https://openalex.org/W7164751704"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139549372",
+        "https://openalex.org/W7164751704",
+        "https://milos-timotijevic.github.io/articles/krv-medju-bracom-kriminal-sela-okupirana-srbija-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/krv-medju-bracom-kriminal-sela-okupirana-srbija-1941.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941",
+      "@type": "ScholarlyArticle",
+      "name": "The Struggle Against “Bandits”, “Rapists”, and “Beast-Women”: Collaborationist Press Discourse on Communists in Occupied Serbia in 1941",
+      "identifier": [
+        "article-2021-borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20688841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 46450441"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164755710",
+          "url": "https://openalex.org/W7164755710"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139549107",
+        "https://openalex.org/W7164755710",
+        "https://milos-timotijevic.github.io/articles/borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941",
+      "@type": "ScholarlyArticle",
+      "name": "City and Crime: Collaborationist Press Writing on the Most Serious Criminal Offences in the Cities of Occupied Serbia in 1941",
+      "identifier": [
+        "article-2021-grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20688612"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 49991689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164755727",
+          "url": "https://openalex.org/W7164755727"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139549166",
+        "https://openalex.org/W7164755727",
+        "https://milos-timotijevic.github.io/articles/grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941.html",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-permanent-museum-exhibition-uprisings-and-wars-1804-1941-in-the-reside",
+      "@type": "ScholarlyArticle",
+      "name": "Permanent Museum Exhibition “Uprisings and Wars 1804–1941” in the Residence of Jovan Obrenović in Čačak",
+      "identifier": [
+        "article-2024-permanent-museum-exhibition-uprisings-and-wars-1804-1941-in-the-reside",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20699300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 146115337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164824988",
+          "url": "https://openalex.org/W7164824988"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139553899",
+        "https://openalex.org/W7164824988",
+        "https://milos-timotijevic.github.io/articles/stalna-muzejska-postavka-ustanci-ratovi-1804-1941-konak-jovana-obrenovica-cacak.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/stalna-muzejska-postavka-ustanci-ratovi-1804-1941-konak-jovana-obrenovica-cacak.html",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2013-sest-decenija-rada-narodnog-muzeja-cacak-1952-2012",
+      "@type": "Chapter",
+      "name": "Six Decades of Work of the National Museum in Čačak (1952–2012)",
+      "identifier": [
+        "book-chapter-2013-sest-decenija-rada-narodnog-muzeja-cacak-1952-2012",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20698401"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 203965708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164835132",
+          "url": "https://openalex.org/W7164835132"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q138869859",
+        "https://openalex.org/W7164835132",
+        "https://milos-timotijevic.github.io/book-chapters/sest-decenija-rada-narodnog-muzeja-cacak-1952-2012.html#chapter"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-chapters/sest-decenija-rada-narodnog-muzeja-cacak-1952-2012.html",
+      "datePublished": "2013",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-history-department-of-the-national-museum-in-cacak-development-and-str",
+      "@type": "ScholarlyArticle",
+      "name": "History Department of the National Museum in Čačak: History of Heritage and Structure of the Permanent Exhibition (1953–2006)",
+      "identifier": [
+        "article-2016-history-department-of-the-national-museum-in-cacak-development-and-str",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20698727"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 252919308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164848955",
+          "url": "https://openalex.org/W7164848955"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139553851",
+        "https://openalex.org/W7164848955",
+        "https://milos-timotijevic.github.io/articles/istorijsko-odeljenje-narodnog-muzeja-cacak-stalna-postavka-1953-2006.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/istorijsko-odeljenje-narodnog-muzeja-cacak-stalna-postavka-1953-2006.html",
+      "datePublished": "2016",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta",
+      "@type": "ScholarlyArticle",
+      "name": "The Yugoslav Orientation of Nadežda Petrović: Culture, Modernism, and the Construction of Identity",
+      "identifier": [
+        "article-2026-jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.65627/zrnmuc.2026.56.2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 195950857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7166473609",
+          "url": "https://openalex.org/W7166473609"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q140353418",
+        "https://openalex.org/W7166473609",
+        "https://milos-timotijevic.github.io/articles/jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta.html",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941",
+      "@type": "ScholarlyArticle",
+      "name": "Views of Bishop Nikolaj Velimirović on the Need for Sacrifice for the Homeland (1936–1941)",
+      "identifier": [
+        "article-2026-stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.18485/ms_zmsi.2026.113.6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7204914609",
+          "url": "https://openalex.org/W7204914609"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141252379",
+        "https://openalex.org/W7204914609",
+        "https://milos-timotijevic.github.io/articles/stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941.html#work"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941.html",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-icon-halyard-an-example-of-contemporary-construction-of-the-serbian-am",
+      "@type": "ScholarlyArticle",
+      "name": "“Icon Halyard”: An Example of Contemporary Construction of the Serbian-American Alliance in World War II",
+      "identifier": [
+        "article-2024-icon-halyard-an-example-of-contemporary-construction-of-the-serbian-am",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20556136"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 171079945"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7163642177",
+          "url": "https://openalex.org/W7163642177"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139413207",
+        "https://openalex.org/W7163642177",
+        "https://milos-timotijevic.github.io/articles/ikona-halyard.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/ikona-halyard.html",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1998-the-balkan-alliance-1953-1954-and-the-yugoslav-media-image-of-the-poli",
+      "@type": "ScholarlyArticle",
+      "name": "The Balkan Alliance 1953–1954 and the Yugoslav Media Image of the Political and Geographical Environment",
+      "identifier": [
+        "article-1998-the-balkan-alliance-1953-1954-and-the-yugoslav-media-image-of-the-poli",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI repository",
+          "value": "10.5281/zenodo.20696534"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 8293890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7164850765",
+          "url": "https://openalex.org/W7164850765"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139496049",
+        "https://openalex.org/W7164850765",
+        "https://milos-timotijevic.github.io/articles/balkanski-savez-1953-1954-jugoslovenska-medijska-slika.html#article"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/balkanski-savez-1953-1954-jugoslovenska-medijska-slika.html",
+      "datePublished": "1998",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889",
+      "@type": "ScholarlyArticle",
+      "name": "Sacralizing the Monarchy: Royal Anointing and Public Political Rituals in Serbia, 1889",
+      "identifier": [
+        "article-2026-sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI work or edition",
+          "value": "10.21301/eap.v21i3.9",
+          "url": "https://doi.org/10.21301/eap.v21i3.9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "COBISS.SR-ID",
+          "value": "COBISS.SR-ID 205167369",
+          "url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W7238837395",
+          "url": "https://openalex.org/W7238837395"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142166027",
+        "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369",
+        "https://doi.org/10.21301/eap.v21i3.9",
+        "https://milos-timotijevic.github.io/articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html#article",
+        "https://openalex.org/W7238837395"
+      ],
+      "url": "https://milos-timotijevic.github.io/articles/sakralizacija-monarhije-kraljevsko-miropomazanje-politicki-rituali-srbija-1889.html",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-pavlovic-dnevnik",
+      "@type": "Review",
+      "name": "[Приказ] Коста Ст. Павловић, Дневник: 1930–1932",
+      "identifier": [
+        "review-2020-pavlovic-dnevnik",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W3121555071",
+          "url": "https://openalex.org/W3121555071"
+        }
+      ],
+      "sameAs": [
+        "https://openalex.org/W3121555071",
+        "https://milos-timotijevic.github.io/book-reviews/yugoslav-political-intellectual-history.html#review-2020-pavlovic-dnevnik"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-reviews/yugoslav-political-intellectual-history.html#review-2020-pavlovic-dnevnik",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-jastrebov",
+      "@type": "Review",
+      "name": "[Приказ] Иван С. Јастребов, Подаци за историју српске цркве и народа; Стара Србија и Албанија",
+      "identifier": [
+        "review-2020-jastrebov",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W3130367585",
+          "url": "https://openalex.org/W3130367585"
+        }
+      ],
+      "sameAs": [
+        "https://openalex.org/W3130367585",
+        "https://milos-timotijevic.github.io/book-reviews/statehood-historical-heritage.html#review-2020-jastrebov"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-reviews/statehood-historical-heritage.html#review-2020-jastrebov",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2020-kopaonik-zupa-rasina",
+      "@type": "Review",
+      "name": "[Приказ] Копаоник, Жупа, Расина, Трстеничка Морава: насеља, порекло становништва, обичаји",
+      "identifier": [
+        "review-2020-kopaonik-zupa-rasina",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W3136669796",
+          "url": "https://openalex.org/W3136669796"
+        }
+      ],
+      "sameAs": [
+        "https://openalex.org/W3136669796",
+        "https://milos-timotijevic.github.io/book-reviews/local-regional-history.html#review-2020-kopaonik-zupa-rasina"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-reviews/local-regional-history.html#review-2020-kopaonik-zupa-rasina",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
+    },
+    {
+      "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#review-2021-ristanovic-iluzija-moci",
+      "@type": "Review",
+      "name": "[Приказ] Петар Ристановић, Илузија моћи: српски критички интелектуалци и комунистички режим",
+      "identifier": [
+        "review-2021-ristanovic-iluzija-moci",
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "W3206875096",
+          "url": "https://openalex.org/W3206875096"
+        }
+      ],
+      "sameAs": [
+        "https://openalex.org/W3206875096",
+        "https://milos-timotijevic.github.io/book-reviews/yugoslav-crisis-post-yugoslav-wars.html#review-2021-ristanovic-iluzija-moci"
+      ],
+      "url": "https://milos-timotijevic.github.io/book-reviews/yugoslav-crisis-post-yugoslav-wars.html#review-2021-ristanovic-iluzija-moci",
+      "datePublished": "2021",
+      "isPartOf": {
+        "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#dataset"
+      }
     }
   ]
 }

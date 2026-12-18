@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
   "name": "Integrity manifest for the machine-readable data exports",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-18",
   "algorithm": "SHA-256",
   "files": [
     {
       "path": "data/publications.csv",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.csv",
       "encodingFormat": "text/csv",
-      "byteSize": 75330,
-      "sha256": "7f0ac27a7be1a6d3ec793cca7ac50ba5a45a917c76d7515d27b647b14963f8d5",
-      "recordCount": 118
+      "byteSize": 78212,
+      "sha256": "2ddb63316ea1be1345eca0a4f1d29bdca94eb7823eaf2fd8fbe8e772c70d48bd",
+      "recordCount": 122
     },
     {
       "path": "data/publications.json",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.json",
       "encodingFormat": "application/json",
-      "byteSize": 121250,
-      "sha256": "913e987c0a919db8a70816607e2162f78753068649fa7e29b7618b929d97b113",
-      "recordCount": 118
+      "byteSize": 129341,
+      "sha256": "ddf30557c911aef5ab2ad2e7e3865b530c1bcfc27986c495bda4ebce604fcd4c",
+      "recordCount": 122
     },
     {
       "path": "data/publications.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/publications.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 207037,
-      "sha256": "6ba6a5cf0841eb874cee7f91f94add70d8c35793383b07781a26c3a42eeea1bc",
-      "recordCount": 119
+      "byteSize": 232134,
+      "sha256": "3bea55bcc82fe7ec520cebc8eee1cc5b1b87e319f96b839930f79120f18a16c0",
+      "recordCount": 123
     },
     {
       "path": "data/wikidata-items.csv",
@@ -48,9 +48,25 @@
       "path": "data/knowledge-graph.jsonld",
       "contentUrl": "https://milos-timotijevic.github.io/data/knowledge-graph.jsonld",
       "encodingFormat": "application/ld+json",
-      "byteSize": 459873,
-      "sha256": "3345b16ee0bc38b6520cfb2727c7c07b6b245033833386ce7c4d08bf4857a7cc",
-      "recordCount": 337
+      "byteSize": 574898,
+      "sha256": "16592372d4d17140d2f5c5408ffc9363882db83c15ed426335768a62d1450b8d",
+      "recordCount": 411
+    },
+    {
+      "path": "data/openalex-links.csv",
+      "contentUrl": "https://milos-timotijevic.github.io/data/openalex-links.csv",
+      "encodingFormat": "text/csv",
+      "byteSize": 34874,
+      "sha256": "169059fa4555fdea278388866af31b49ba688997761a1224d801ee6772ae4fa8",
+      "recordCount": 74
+    },
+    {
+      "path": "data/openalex-redirects.csv",
+      "contentUrl": "https://milos-timotijevic.github.io/data/openalex-redirects.csv",
+      "encodingFormat": "text/csv",
+      "byteSize": 325,
+      "sha256": "6e73b648ecc190363c83ce01a41590fea7a36fcaa3dce57b0cac2769e77c315b",
+      "recordCount": 8
     }
   ]
 }
