@@ -18827,7 +18827,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/102126348"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162876831"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2007-storm-winds-blew-bishop-nikolaj-velimirovics-attitudes-toward-jews-lib",
@@ -18915,7 +18918,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153334796"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163713999"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-monastery-of-stjenik-at-the-foot-of-jelica-mountain-real-and-invented",
@@ -19009,7 +19015,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/157060620"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163663068"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-predsednici-opstine-cacak-1944-2010",
@@ -19095,7 +19104,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179033868"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163910095"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2009-prvi-gradjanin-male-varosi",
@@ -19177,7 +19189,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/179034124"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163889930"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2010-industrijalizacija-cacka-1944-1956",
@@ -19239,7 +19254,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/186198540"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164121634"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2013-spomen-kosturnica-centralni-trg-cacak-1945-1955",
@@ -19278,7 +19296,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/211321100"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163711798"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-history-department-of-the-national-museum-in-cacak-development-and-str",
@@ -19338,7 +19359,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/252919308"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164848955"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2016-the-cult-of-saints-places-of-remembrance-and-political-myths-example-o",
@@ -19408,7 +19432,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/228923148"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163660889"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-deca-svetog-save-zavetna-zajednica",
@@ -19465,6 +19492,9 @@
       ],
       "kg:repositoryVersion": {
         "@id": "https://doi.org/10.5281/zenodo.20675171"
+      },
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164677826"
       }
     },
     {
@@ -19543,7 +19573,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/146115337"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164824988"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2025-ritual-and-politics-the-register-of-godparenthood-of-king-alexander-i",
@@ -19604,7 +19637,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/167759881"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7135401852"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-heroization-of-the-painter-nadezda-petrovic-1915-1941",
@@ -19686,7 +19722,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/192672521"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7160095980"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-jugoslovensko-opredeljenje-nadezde-petrovic-kultura-modernizam-konstrukcija-identiteta",
@@ -19773,7 +19812,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/195950857"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7166473609"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2026-stavovi-episkopa-nikolaja-velimirovica-potreba-zrtvovanja-za-otadzbinu-1936-1941",
@@ -19852,7 +19894,10 @@
         {
           "@id": "https://milos-timotijevic.github.io/data/entities/#I054"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7204914609"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2008-kulturna-riznica-cacka",
@@ -19964,7 +20009,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148226060"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162425871"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2009-a-century-of-doubt-religious-life-in-the-cacak-district-1886-2008",
@@ -20159,7 +20207,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/168998412"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162859054"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-balkan-city",
@@ -20201,7 +20252,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/189046028"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162452913"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2012-ok-manastiri",
@@ -20380,7 +20434,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/30891017"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162468026"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-nadezda-petrovic-life-art-service-nation",
@@ -20491,7 +20548,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/173602825"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163054231"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2025-usklici-iskrenog-odusevljenja",
@@ -20656,7 +20716,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162860041"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162396569"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2007-grad-u-unutrasnjosti",
@@ -20738,7 +20801,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/144421132"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163588429"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-chapter-2013-sest-decenija-rada-narodnog-muzeja-cacak-1952-2012",
@@ -20805,6 +20871,9 @@
       ],
       "kg:repositoryVersion": {
         "@id": "https://doi.org/10.5281/zenodo.20698401"
+      },
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164835132"
       }
     },
     {
@@ -20887,7 +20956,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/198796556"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162867545"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference-paper-2019-gradski-centar-arhitektonsko-nasledje-socijalizma-cacak",
@@ -20990,7 +21062,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/15226377"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163927563"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2016-battle-of-ljubic-in-official-representative-culture-of-cacak-in-the-19",
@@ -21058,7 +21133,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/225112332"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163648505"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2022-interwar-attitudes-bishop-nikolaj-velimirovic-communists",
@@ -21148,7 +21226,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/122675209"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163535452"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2023-rulers-and-towns-the-press-on-the-visits-of-the-obrenovic-and-karadjor",
@@ -21231,7 +21312,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/119857673"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163541698"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2024-elektrifikacija-srbije-posle-1945-hidroelektrane-ovcarsko-kablarska-klisura",
@@ -21370,7 +21454,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/162265609"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163552302"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2025-osnivanje-rad-preduzeca-sloboda-cacak-1948-1958",
@@ -22077,7 +22164,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/153675785"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162408466"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R001",
@@ -33325,7 +33415,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/116014089"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163674865"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2006-the-sokol-movement-in-cacak-1910-1941",
@@ -33413,7 +33506,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/133083404"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7071298086"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2019-dragisa-vasic-serbian-national-idea",
@@ -33504,7 +33600,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/274061068"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163058158"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2022-myths-of-recent-serbian-history",
@@ -33613,7 +33712,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/59304713"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162934445"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R569",
@@ -37032,7 +37134,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/148784652"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164182990"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-nazivi-ulica-cacka-1893-1992",
@@ -37154,7 +37259,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/93029132"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163696277"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2005-carnival-in-guca-trumpet-festival-1961-2004",
@@ -40225,7 +40333,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/35040265"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164647652"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2018-sudbina-srebra-uzicke-republike",
@@ -40341,7 +40452,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/272156940"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163746082"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2019-finansije-jvuo-u-srbiji-1941-1944",
@@ -40442,7 +40556,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/277493516"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W2964384548"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2018-zlato-cetnika-i-partizana-2018",
@@ -40590,7 +40707,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/264422156"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7162943491"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R770",
@@ -43079,7 +43199,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/88460300"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163991425"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2008-u-lavirintu-unutrasnjih-granica",
@@ -43150,7 +43273,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/170040844"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163867920"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-1997-opstinska-vlast-cacak-izmedju-dva-rata",
@@ -43245,7 +43371,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/64025090"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7163896426"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2003-woman-and-war-the-other-side-of-the-occupation-1941-1945-in-the-cacak",
@@ -43334,7 +43463,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/120190220"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164658815"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2000-cacak-pod-okupacijom-1941-1944-privreda-drustvo",
@@ -43453,7 +43585,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/95980044"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164209364"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-tramvaj-fijaker-bicikl-okupirani-beograd-1941",
@@ -43531,7 +43666,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/44679433"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W3198621285"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#conference_paper-2021-the-city-and-occupation-everyday-life-in-cacak-in-1941",
@@ -43614,7 +43752,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/54238217"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164655070"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R880",
@@ -46769,7 +46910,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/219619340"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W6996858615"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2024-varalice-dzeparosi-prostitutke-kriminal-okupirana-srbija-1941",
@@ -46879,7 +47023,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/81612297"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164739978"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-krv-medju-bracom-kriminal-sela-okupirana-srbija-1941",
@@ -46975,7 +47122,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/74203913"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164751704"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-grad-i-zlocin-kriminal-gradovi-okupirana-srbija-1941",
@@ -47100,7 +47250,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/49991689"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164755727"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#article-2021-borba-protiv-razbojnika-silovatelja-zver-zena-komunisti-okupirana-srbija-1941",
@@ -47225,7 +47378,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/46450441"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7164755710"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R1013",
@@ -50589,7 +50745,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/276209676"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7029133071"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2014-ravna-gora",
@@ -50667,7 +50826,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/207875596"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7049613778"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/publications.jsonld#book-2015-zvonko-vuckovic-ratna-biografija",
@@ -50772,7 +50934,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/216279820"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7025703160"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R1183",
@@ -72967,7 +73132,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/18599689"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7030251711"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#I102",
@@ -74630,7 +74798,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/117395977"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7010664332"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#P515",
@@ -80412,7 +80583,10 @@
         {
           "@id": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/205167369"
         }
-      ]
+      ],
+      "kg:openAlexIndexRecord": {
+        "@id": "https://openalex.org/W7238837395"
+      }
     },
     {
       "@id": "https://milos-timotijevic.github.io/data/entities/#R2205",
@@ -81964,7 +82138,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20465406",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7162875205"
+        "@id": "https://openalex.org/W7071298086"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82006,7 +82180,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20476031",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7162934226"
+        "@id": "https://openalex.org/W7029133071"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82048,7 +82222,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20476860",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7162942743"
+        "@id": "https://openalex.org/W7030251711"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82090,7 +82264,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20474924",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7162959277"
+        "@id": "https://openalex.org/W7025703160"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82111,7 +82285,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20484570",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7163011926"
+        "@id": "https://openalex.org/W7010664332"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82174,7 +82348,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20506528",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7163147420"
+        "@id": "https://openalex.org/W7049613778"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"
@@ -82321,7 +82495,7 @@
       "@id": "https://doi.org/10.5281/zenodo.20561636",
       "@type": "kg:RepositoryConcept",
       "kg:openAlexIndexRecord": {
-        "@id": "https://openalex.org/W7163662316"
+        "@id": "https://openalex.org/W6996858615"
       },
       "kg:crosswalkSource": {
         "@id": "https://milos-timotijevic.github.io/data/openalex-links.csv"

@@ -2,7 +2,7 @@
   "algorithm": "SHA-256",
   "alternateName": "Подаци ентитетског графа — пилотски скуп",
   "datasetUrl": "https://milos-timotijevic.github.io/data/entities/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-18",
   "files": [
     {
       "bytes": 356909,
@@ -47,10 +47,10 @@
       "sha256": "1c534845807e141e7574c8fe1b4965d1985064e5ed1600540d0fa9605a421402"
     },
     {
-      "bytes": 3741655,
+      "bytes": 3747049,
       "path": "entity-graph.jsonld",
       "recordCount": 3429,
-      "sha256": "6cacc5755c69f834ebad08521eb29d0ee315f5b36c3636c30665346040c9af6d"
+      "sha256": "b04dfe9f21307489fd1a98baeff3c04f019b04006bc1b6afef75160606961219"
     }
   ],
   "license": "https://creativecommons.org/licenses/by/4.0/",
