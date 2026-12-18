@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Verify 67 audited links (dry run)
+      - name: Verify audited links (dry run)
         run: python scripts/build_openalex_patch.py
 
       - name: Apply links and refresh manifest
@@ -44,7 +44,7 @@ jobs:
           assert entry['sha256'] == hashlib.sha256(data).hexdigest()
           assert entry['byteSize'] == len(data)
           assert entry['recordCount'] == len(graph['@graph'])
-          print('PASS: 67 OpenAlex links and JSON-LD manifest verified')
+          print('PASS: OpenAlex links and JSON-LD manifest verified')
           PY
           python scripts/validate_site.py .
           git diff --check
@@ -52,7 +52,7 @@ jobs:
       - name: Commit changes to a separate review branch
         run: |
           set -eu
-          BRANCH="review/openalex-jsonld-67"
+          BRANCH="review/openalex-jsonld"
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
             echo "::error::Review branch already exists. Review it instead of overwriting."
             exit 1
@@ -62,6 +62,6 @@ jobs:
           git switch -c "$BRANCH"
           git add data/publications.jsonld data/manifest.json
           git diff --cached --quiet && { echo "::error::No changes to commit"; exit 1; }
-          git commit -m "Add 67 audited OpenAlex work links to publications JSON-LD"
+          git commit -m "Add audited OpenAlex work links to publications JSON-LD"
           git push origin "$BRANCH"
           echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...$BRANCH"
