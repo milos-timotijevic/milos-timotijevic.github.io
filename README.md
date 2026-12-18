@@ -31,6 +31,12 @@ The entity presentation and its data landing page describe one dataset, not two 
 
 The core `publications.csv` is the primary tabular register. Both `publications.json` and `publications.jsonld` cover all publication records, including `checked` and `draft` records. JSON retains the status field; use the CSV or JSON to filter by status rather than assuming JSON-LD membership signifies verification. A draft is a record requiring further work, not necessarily an unpublished publication.
 
+### OpenAlex publication identities
+
+The verified crosswalk is `data/openalex-links.csv`; `publications.csv` carries its synchronized `openalex_work_id` projection. The latter includes four already-present book reviews as individual bibliographic records. Do not match reviews to the books they review, or equate distinct editions. `data/openalex-redirects.csv` preserves old and canonical IDs. The fixed Harvard Dataverse release is indexed independently as W7240247442, not as the evolving website. The OpenAlex identifier in the core entity graph is an index-record link, not a new historical assertion.
+
+Before regenerating the bibliography, reconcile and review the register and its CSV projection; the generator refuses mismatched values. Run `python scripts/validate_openalex_integration.py .` after any change, alongside existing checks. The register and redirects are included in the core integrity manifest.
+
 Consult each module's landing page, dictionary and manifest for current scope and release status. The main manifest covers the core exports; separate module manifests have different structures and coverage. A checksum verifies file integrity, not the historical accuracy of a statement. Evidence locators and confidence labels do not imply independent archival verification. Absence of a record is not evidence of historical absence.
 
 ## Published academic release
